@@ -5,7 +5,7 @@ Run this check on every How-to guide and Tutorial that passed the format check i
 Reference pages and Explanations are not checked here.
 
 ## Code location
-- Code repo path: `TODO: add the path to the code repo`
+- Code repo path: `/Users/brentonscott/Documents/Development/cc-site/create-content` (temporary test path)
 - Until the path is filled in, don't run this check. Tell the user it is blocked and stop.
 
 ## Setup
