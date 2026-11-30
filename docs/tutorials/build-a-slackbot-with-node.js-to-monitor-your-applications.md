@@ -5,11 +5,12 @@ description: >-
   Deploy a Node.js Slackbot on Code Capsules that posts a message when it starts and reports app stats when you run the `/stats` command.
 sidebar_label: "Build a Monitoring Slackbot"
 doc_version: drift
+doc_type: tutorial
 ---
 
 import DocCardList from '@theme/DocCardList';
 
-# Build a Slackbot with Node.js to Monitor your Applications
+# Build a Monitoring Slackbot
 
 Deploy a Node.js Slackbot on Code Capsules that posts a message when it starts and reports app stats when you run the `/stats` command.
 
@@ -26,7 +27,7 @@ A Node.js Express app on Code Capsules that posts a message to a Slack channel w
     {type: 'link', href: '/docs/shared/configure-git-for-code-capsules', label: '🔌 GitHub connected', description: 'Link GitHub so repos appear in the wizard.'},
     {type: 'link', href: 'https://git-scm.com/downloads', label: '💻 Git installed', description: 'Commit and push your code.'},
     {type: 'link', href: 'https://nodejs.org/en/download/', label: '💻 Node.js installed', description: 'Run and install the project packages.'},
-    {type: 'link', href: 'https://slack.com', label: '💬 Slack workspace', description: 'Use a workspace you can safely send many test messages to.'},
+    {type: 'link', href: 'https://slack.com', label: '💻 Slack workspace', description: 'Use a workspace you can safely send many test messages to.'},
   ]}
 />
 
@@ -88,7 +89,7 @@ In this part, you'll create the Code Capsules capsule and register the Slack app
 
 6. **Create a Backend Capsule**
 
-   In your Space, create a **Backend Capsule**. Choose your payment plan, give Code Capsules access to the _slackbot_ repository on GitHub, choose it, and press **Next**. Leave **Run Command** blank and click **Create Capsule**.
+   In your Space, click **+** and select **New Capsule**. On **Capsule Details**, choose **Backend Capsule**, your Team, and your Space, then click **Next**. On **Plan**, choose **Basic** and click **Next**. On **Source Code**, choose your _slackbot_ repository and the `main` branch, then click **Next**. On **Build and Deploy Settings**, leave **Run Command** blank and click **Create Capsule**.
 
 7. **Create the Slack app**
 
@@ -100,7 +101,7 @@ In this part, you'll create the Code Capsules capsule and register the Slack app
 
 9. **Create the slash command**
 
-   Under **Features**, click **Slash Commands**, then **Create a new Command**. Name it _/stats_, enter a description such as _Returns key stats from the app_, and set **Request URL** to the **Domain** from your capsule **Details** tab followed by `/slack/command/stats`. Click **Save**.
+   Under **Features**, click **Slash Commands**, then **Create a new Command**. Name it _/stats_, enter the description _Returns key stats from the app_, and set **Request URL** to the **Domain** from your capsule **Details** tab followed by `/slack/command/stats`. Click **Save**.
 
 :::tip[Checkpoint]
 
@@ -130,7 +131,7 @@ In this part, you'll connect the bot to Slack and deploy code that posts a messa
 
 14. **Invite the bot**
 
-    In the channel, @ mention the name you gave the bot and click **Invite Them**.
+    In the channel, type `@Serverbot` and click **Invite Them**.
 
 15. **Add the startup code**
 
@@ -375,8 +376,8 @@ You built a Node.js Slackbot and deployed it on Code Capsules. It posts a startu
 <DocCardList
   items={[
     {type: 'link', href: '/docs/tutorials/build-a-mern-job-board', label: '🎓 Build a MERN Job Board', description: 'Build and deploy another full-stack app.'},
-    {type: 'link', href: '/docs/full-stack', label: '📋 Full-stack guides', description: 'Deploy other full-stack applications.'},
-    {type: 'link', href: '/docs/products/frontend-capsule/deploy', label: '📋 Frontend guides', description: 'Deploy a frontend for your app.'},
+    {type: 'link', href: '/docs/full-stack', label: '🛠️ Full-stack guides', description: 'Deploy other full-stack applications.'},
+    {type: 'link', href: '/docs/products/frontend-capsule/deploy', label: '🛠️ Frontend guides', description: 'Deploy a frontend for your app.'},
   ]}
 />
 
