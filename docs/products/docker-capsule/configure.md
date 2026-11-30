@@ -56,13 +56,13 @@ Update the capsule parameters and environment variables of a Docker Capsule on C
    - **Name**: the variable name.
    - **Value**: the variable value.
 
-   Click **Save**. The capsule restarts with the new values.
+   Click **Save**. The capsule restarts, and on **Config**, **Capsule Parameters** shows your new **Build** and **Runtime** values and the environment variables list shows your new names and values.
 
 ## Troubleshooting
 
 <details>
 <summary>Changes did not save</summary>
 
-Refresh the Capsule page and confirm you clicked **Save** on the correct section. Some changes start a rebuild or redeploy that takes a few minutes.
+Some changes start a rebuild or redeploy that takes a few minutes. Refresh the Capsule page and confirm you clicked **Save** on the correct section.
 
 </details>
