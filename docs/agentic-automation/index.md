@@ -4,6 +4,7 @@ description: "A framework for building reliable agentic automation with git, sim
 title: "Agentic Automation for Business Processes"
 sidebar_label: "Agentic Automation"
 doc_version: drift
+doc_type: explanation
 ---
 
 import DocCardList from '@theme/DocCardList';

@@ -1,6 +1,6 @@
 # Run summary — 2026-11-30-0835
 
-Check: format only (`formats/FORMAT.MD`). Docs checked: 36. Passed: 6. Failed: 30.
+Check: format only (`formats/FORMAT.MD`). Docs checked: 36. Passed: 7. Failed: 29.
 No doc has `doc_type` frontmatter, so every doc has an **Add doc type** ticket.
 `DOCUMENTED_FEATURES.md` was not available; goals came from each doc and the 2026-11-25-0828 reports.
 
