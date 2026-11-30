@@ -5,6 +5,7 @@ description: >-
   View Capsule logs, Build logs, and Access logs for your PostgreSQL Capsule on Code Capsules.
 sidebar_label: Logs
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -19,6 +20,7 @@ View **Capsule logs**, **Build logs**, and **Access logs** for your PostgreSQL C
   items={[
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
+    {type: 'link', href: '/docs/shared/create-a-postgresql-capsule', label: '🛠️ PostgreSQL Capsule', description: 'Create the Capsule first.'},
   ]}
 />
 

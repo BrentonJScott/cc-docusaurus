@@ -5,6 +5,7 @@ description: >-
   Supported MongoDB major versions on Dedicated and Shared MongoDB Capsules, default provisioning, and allowed upgrade paths on Code Capsules.
 sidebar_label: Versions
 doc_version: drift
+doc_type: reference
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -46,8 +47,6 @@ MongoDB Capsules run on MongoDB Atlas. Major-version rules differ for **Dedicate
 
 - Major upgrades happen one step at a time.
 - Manual major upgrades are available only on **Dedicated** clusters.
-- Major upgrades are difficult to reverse, so take a manual backup first.
-- The capsule status shows **Updating** while the new version is applied. Applications may see short connection interruptions.
 - Patch releases within a major version are applied by MongoDB Atlas without any action from you.
 
 ## Related

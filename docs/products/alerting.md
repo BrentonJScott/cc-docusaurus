@@ -5,6 +5,7 @@ description: >-
 title: "How to Set Up Deployment Notifications"
 sidebar_label: "Notifications"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -25,11 +26,11 @@ Enable deployment-completion alerts. When you finish, you receive a notification
 
 1. **Open notifications**
 
-   Open **Alerting** or **Notifications** in the dashboard menu.
+   Open **Notifications** in the dashboard menu.
 
 2. **Enable deployment notifications**
 
-   Turn on in-app alerts, email alerts, or both for the deployment-completion event. You can also enable alerts for **Capsule Not Running**, **High CPU Usage**, and **High Memory Usage**.
+   Turn on both the in-app alert and the email alert for the deployment-completion event.
 
 3. **Save preferences**
 
@@ -37,7 +38,7 @@ Enable deployment-completion alerts. When you finish, you receive a notification
 
 4. **Verify a deployment notification**
 
-   Run a deployment, or wait for one to finish. You receive a notification in the channel you chose, in the app, by email, or both.
+   Deploy a capsule. When the deployment completes, you receive a notification in the app and by email.
 
 ## Troubleshooting
 

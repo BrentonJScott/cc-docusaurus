@@ -5,6 +5,7 @@ description: >-
   Scale your WordPress Capsule on Code Capsules by allocating more CPU and memory as traffic to your WordPress site grows.
 sidebar_label: Scale
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -19,9 +20,9 @@ Scale your WordPress Capsule on Code Capsules by allocating more CPU and memory 
   items={[
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
+    {type: 'link', href: '/docs/shared/create-a-wordpress-capsule', label: '🛠️ WordPress Capsule', description: 'Create the Capsule first.'},
   ]}
 />
-
 
 ## Scale your WordPress site
 

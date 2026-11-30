@@ -5,6 +5,7 @@ description: >-
   Scale your Docker Capsule on Code Capsules by adding replicas or allocating more CPU, memory, and GPU as your application traffic grows.
 sidebar_label: Scale
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -19,7 +20,7 @@ Scale your Docker Capsule on Code Capsules by adding replicas or allocating more
   items={[
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
-    {type: 'link', href: '/docs/products/docker-capsule/git/deploy', label: '🛠️ Docker Capsule', description: 'Create the Capsule first.'},
+    {type: 'link', href: '/docs/shared/deploy-a-docker-capsule', label: '🛠️ Docker Capsule', description: 'Create the Capsule first.'},
   ]}
 />
 

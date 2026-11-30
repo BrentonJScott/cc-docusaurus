@@ -5,6 +5,7 @@ description: >-
   View usage metrics for your MongoDB Capsule on Code Capsules. When you finish, CPU, memory, and request charts on **Metrics** show usage for your database capsule.
 sidebar_label: Monitor
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -19,15 +20,15 @@ View usage metrics for your MongoDB Capsule on Code Capsules. When you finish, C
   items={[
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
+    {type: 'link', href: '/docs/shared/create-a-mongodb-capsule', label: '🛠️ MongoDB Capsule', description: 'Create the Capsule first.'},
   ]}
 />
-
 
 ## Monitor your MongoDB database
 
 1. **Open the Capsule**
 
-   On your Space, select the MongoDB Capsule.
+   On your **Space**, select the MongoDB Capsule.
 
 2. **Open Metrics**
 
@@ -35,7 +36,7 @@ View usage metrics for your MongoDB Capsule on Code Capsules. When you finish, C
 
 3. **Confirm usage metrics**
 
-   Change the time range if the UI offers one. The CPU, memory, and request usage charts on **Metrics** are visible for the selected period.
+   On **Metrics**, the CPU, memory, and request usage charts are visible.
 
 ## Troubleshooting
 

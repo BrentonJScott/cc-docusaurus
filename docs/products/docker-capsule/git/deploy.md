@@ -5,6 +5,7 @@ description: >-
   Deploy a Docker Capsule from a Dockerfile in Git. When you finish, the first build is running on the Deploy tab Builds section.
 sidebar_label: Deploy
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -43,7 +44,7 @@ Deploy a Docker Capsule from a Dockerfile in Git. When you finish, the first bui
 
 5. **Set build paths**
 
-   On **Deploy**, set **Dockerfile location** and **Docker build context** if the Dockerfile is not at the repository root, then enter **Capsule Name**.
+   On **Deploy**, set **Dockerfile location** to `/Dockerfile` and **Docker build context** to `/`, then enter a **Capsule Name**, such as `my-docker-app`.
 
 6. **Create the capsule**
 
@@ -63,8 +64,8 @@ Open **Builds** and read the log. Confirm the Dockerfile path and container requ
 </details>
 
 <details>
-<summary>Changes did not save</summary>
+<summary>The Git Repository dropdown is empty</summary>
 
-Refresh the Capsule page and confirm you clicked **Save** on the correct section.
+GitHub isn't connected, or your repository isn't among those you granted access to. Connect GitHub again and grant access to the repository.
 
 </details>

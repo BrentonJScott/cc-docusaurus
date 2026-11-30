@@ -5,6 +5,7 @@ description: >-
   Step-by-step guides for deploying React, Angular, Vue, Next.js, Svelte, and static HTML sites on Code Capsules Frontend Capsules.
 sidebar_label: "Framework Guides"
 doc_version: drift
+doc_type: explanation
 ---
 
 import DocCardList from '@theme/DocCardList';

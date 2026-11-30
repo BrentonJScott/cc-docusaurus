@@ -2,16 +2,17 @@
 slug: "/products/database-capsule/documentdb/configure"
 title: "How to Configure a DocumentDB Database"
 description: >-
-  Update connection details and database settings for a DocumentDB Capsule on the Details and Config tabs. When you finish, your updated settings are saved.
+  Update database settings for a DocumentDB Capsule on the Config tab. When you finish, your updated settings are saved.
 sidebar_label: Configure
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
 
 # Configure Your DocumentDB Database
 
-Update connection details and database settings for a DocumentDB Capsule on the Details and Config tabs. When you finish, your updated settings are saved.
+Update database settings for a DocumentDB Capsule on the Config tab. When you finish, your updated settings are saved.
 
 ## Prerequisites
 
@@ -19,33 +20,21 @@ Update connection details and database settings for a DocumentDB Capsule on the 
   items={[
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
-    {type: 'link', href: '/docs/products/database-capsule/documentdb/deploy', label: '🛠️ DocumentDB Capsule', description: 'Create the Capsule first.'},
+    {type: 'link', href: '/docs/shared/create-a-documentdb-capsule', label: '🛠️ DocumentDB Capsule', description: 'Create the Capsule first.'},
   ]}
 />
 
-## Configure your documentdb database
+## Configure your DocumentDB database
 
-1. **Open Details**
+1. **Open Config**
 
-   Open the DocumentDB Capsule and select the **Details** tab.
+   Open the DocumentDB Capsule and select the **Config** tab.
 
-2. **View connection details**
+2. **Edit database settings**
 
-   Click **show** in **Connection Details** to reveal host, port, database name, username, password, and connection string.
+   On **Config**, click **Edit**, change the database settings you need, and click **Save**.
 
-3. **Rename the capsule**
-
-   To change the display name, click **Edit** next to the capsule name in **Capsule Details**, then click **Save**.
-
-4. **Open Config**
-
-   Select the **Config** tab.
-
-5. **Edit database settings**
-
-   Click **Edit**, change the database settings you need, and click **Save**.
-
-6. **Confirm the saved settings**
+3. **Confirm the saved settings**
 
    Reload the page and return to **Config**. The updated database settings are saved.
 

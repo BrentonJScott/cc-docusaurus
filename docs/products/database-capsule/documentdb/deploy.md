@@ -5,6 +5,7 @@ description: >-
   Create a MongoDB-compatible DocumentDB Capsule on Code Capsules. When you finish, the capsule build is in progress on **Builds**.
 sidebar_label: Deploy
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -26,11 +27,11 @@ Create a MongoDB-compatible DocumentDB Capsule on Code Capsules. When you finish
 
 1. **Start the capsule wizard**
 
-   Open your Space. Click **+** and select **New Capsule**.
+   In your Space, click **+** and select **New Capsule**.
 
 2. **Choose MongoDB Compatible**
 
-   Select **MongoDB Compatible**, your Team, and Space. Click **Next**.
+   On **Capsule Details**, select **MongoDB Compatible**, your Team, and Space. Click **Next**.
 
 3. **Choose plan and resources**
 
@@ -38,7 +39,7 @@ Create a MongoDB-compatible DocumentDB Capsule on Code Capsules. When you finish
 
 4. **Create the capsule**
 
-   Enter a **Capsule Name** and click **Create Capsule**.
+   On **Plan & Deploy**, enter a **Capsule Name**, such as `my-documentdb`, and click **Create Capsule**.
 
 5. **Check the build**
 
@@ -47,9 +48,8 @@ Create a MongoDB-compatible DocumentDB Capsule on Code Capsules. When you finish
 ## Troubleshooting
 
 <details>
-<summary>Changes did not save</summary>
+<summary>The build does not appear on Builds</summary>
 
-Refresh the Capsule page and confirm you clicked **Save** on the correct section. Some changes start a rebuild or redeploy that takes a few minutes.
+The capsule was not created. Return to **Plan & Deploy**, confirm you entered a **Capsule Name**, and click **Create Capsule**.
 
 </details>
-

@@ -6,6 +6,7 @@ description: >-
   settings are saved on the Capsule.
 sidebar_label: "Health checks"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -19,27 +20,27 @@ Turn on an HTTP health check for a Capsule. When you finish, the health check se
 <DocCardList
   items={[
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
-    {type: 'link', href: '/docs/products/docker-capsule/git/deploy', label: '🛠️ A Docker Capsule', description: 'Deploy a server Capsule first.'},
+    {type: 'link', href: '/docs/shared/deploy-a-docker-capsule', label: '🛠️ A Docker Capsule', description: 'Deploy a Docker Capsule first.'},
   ]}
 />
 
 ## Configure your health check
 
-1. **Open Configure**
+1. **Open Config**
 
-   Open the Capsule and select the **Configure** tab (or **Config**, depending on Capsule type).
+   Open the Docker Capsule and click the **Config** tab.
 
-2. **Set Automatic health check**
+2. **Set the health check**
 
-   Set **Health Check** to **Automatic**. Set **Endpoint** to `/health`. Your application must respond with HTTP status `200`–`399` on that path.
+   In **Capsule Parameters**, click **Edit** next to **Runtime**. Set **Health Check** to **Automatic** and **Endpoint** to `/health`. Your application must respond with HTTP status `200`–`399` on that path.
 
-3. **Apply**
+3. **Save the settings**
 
-   Save or redeploy if prompted. Changing the health check redeploys the Capsule without a new build.
+   Click **Save**, then confirm. The capsule redeploys without a new build.
 
 4. **Confirm the saved settings**
 
-   Reopen the **Configure** tab (or **Config**). **Health Check** shows **Automatic** and **Endpoint** shows `/health`.
+   In **Capsule Parameters**, **Runtime** shows **Health Check** as **Automatic** and **Endpoint** as `/health`.
 
 ## Troubleshooting
 

@@ -6,6 +6,7 @@ description: >-
 title: "How to Host a Static HTML Website"
 sidebar_label: "Static HTML"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';

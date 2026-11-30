@@ -6,6 +6,7 @@ description: >-
 title: "Full-Stack Application Hosting"
 sidebar_label: "Full Stack"
 doc_version: drift
+doc_type: explanation
 ---
 
 import DocCardList from '@theme/DocCardList';

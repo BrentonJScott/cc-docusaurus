@@ -6,6 +6,7 @@ description: >-
   details match what you entered.
 sidebar_label: "Change billing details"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
