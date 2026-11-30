@@ -22,7 +22,7 @@ Deploy a static HTML site on Code Capsules. When you finish, the first build is 
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/fork-a-demo-repo', label: '🍴 Fork demo-html', description: 'Fork codecapsules-io/demo-html on GitHub.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
-    {type: 'link', href: '/docs/shared/configure-git-for-code-capsules', label: '🔌 GitHub connected', description: 'Link GitHub so the fork appears in the wizard.'},
+    {type: 'link', href: '/docs/shared/connect-github', label: '🔌 GitHub connected', description: 'Link GitHub so the fork appears in the wizard.'},
   ]}
 />
 
@@ -61,7 +61,7 @@ Deploy a static HTML site on Code Capsules. When you finish, the first build is 
 <details>
 <summary>The Git Repository dropdown is empty</summary>
 
-You have not connected GitHub, or the fork is missing from the granted repositories. Follow [Configure Git for Code Capsules](/docs/shared/configure-git-for-code-capsules) and confirm `codecapsules-io/demo-html` is listed.
+You have not connected GitHub, or the fork is missing from the granted repositories. Follow [Connect GitHub to Code Capsules](/docs/shared/connect-github) and confirm `codecapsules-io/demo-html` is listed.
 
 </details>
 

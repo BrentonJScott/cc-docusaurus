@@ -5,6 +5,7 @@ description: >-
   Create a Space to deploy your capsules into.
 sidebar_label: "Create a Space"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';

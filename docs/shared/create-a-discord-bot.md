@@ -5,6 +5,7 @@ description: >-
   Create a Discord bot, copy its token, and invite it to your server.
 sidebar_label: "Create a Discord Bot"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -17,7 +18,7 @@ Create a Discord bot, copy its token, and invite it to your server.
 
 <DocCardList
   items={[
-    {type: 'link', href: 'https://discord.com/register', label: '💻 A Discord account', description: 'Sign up for Discord to own the bot.'},
+    {type: 'link', href: '/docs/shared/create-a-discord-account', label: '🛠️ A Discord account', description: 'Sign up for Discord to own the bot.'},
   ]}
 />
 
@@ -25,19 +26,19 @@ Create a Discord bot, copy its token, and invite it to your server.
 
 1. **Create the application**
 
-   In the Discord Developer Portal, create a new application.
+   Open the [Discord Developer Portal](https://discord.com/developers/applications). On **Applications**, click **New Application**, enter the name `Echobot`, accept the terms, and click **Create**.
 
 2. **Enable Message Content Intent**
 
-   On the **Bot** tab, enable **Message Content Intent**.
+   On the **Bot** tab, turn on **Message Content Intent** and click **Save Changes**.
 
 3. **Copy the token**
 
-   On the **Bot** tab, copy the bot token and keep it for your capsule.
+   On the **Bot** tab, click **Reset Token**, confirm, and copy the token. Keep it for your capsule.
 
 4. **Invite the bot**
 
-   Invite the bot to your Discord server.
+   On the **OAuth2** tab, under **OAuth2 URL Generator**, select the `bot` scope. Under **Bot Permissions**, select **Send Messages** and **Read Message History**. Open the **Generated URL** in your browser, choose your server, and click **Authorize**. `Echobot` appears in your server's member list.
 
 ## Troubleshooting
 

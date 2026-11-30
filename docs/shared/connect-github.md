@@ -5,6 +5,7 @@ description: >-
   Install the Code Capsules GitHub app and grant it access so your fork appears in the capsule wizard's Repository dropdown.
 sidebar_label: "Connect GitHub"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';

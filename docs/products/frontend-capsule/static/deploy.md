@@ -21,7 +21,7 @@ Deploy a static site or SPA on Code Capsules with Static hosting. When you finis
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/fork-a-demo-repo', label: '🍴 Fork demo-html', description: 'Fork codecapsules-io/demo-html on GitHub.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
-    {type: 'link', href: '/docs/shared/configure-git-for-code-capsules', label: '🔌 GitHub connected', description: 'Link GitHub so repos appear in the wizard.'},
+    {type: 'link', href: '/docs/shared/connect-github', label: '🔌 GitHub connected', description: 'Link GitHub so repos appear in the wizard.'},
   ]}
 />
 
@@ -67,6 +67,6 @@ Open **Deploy** and confirm **Path to static content** points to the folder that
 <details>
 <summary>The Git Repository dropdown is empty</summary>
 
-GitHub isn't connected, or the fork isn't among the repositories you granted access to. Connect GitHub again and grant access to the fork, as described in [Configure Git for Code Capsules](/docs/shared/configure-git-for-code-capsules).
+GitHub isn't connected, or the fork isn't among the repositories you granted access to. Connect GitHub again and grant access to the fork, as described in [Configure Git for Code Capsules](/docs/shared/connect-github).
 
 </details>

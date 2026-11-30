@@ -22,7 +22,7 @@ Deploy a Django app with a MySQL database on Code Capsules from GitHub. When you
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/fork-a-demo-repo', label: '🍴 Fork django-demo', description: 'Fork codecapsules-io/django-demo on GitHub.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
-    {type: 'link', href: '/docs/shared/configure-git-for-code-capsules', label: '🔌 GitHub connected', description: 'Link GitHub so the fork appears in the wizard.'},
+    {type: 'link', href: '/docs/shared/connect-github', label: '🔌 GitHub connected', description: 'Link GitHub so the fork appears in the wizard.'},
   ]}
 />
 

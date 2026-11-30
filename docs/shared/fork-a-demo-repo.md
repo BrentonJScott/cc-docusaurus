@@ -5,6 +5,7 @@ description: >-
   Fork a Code Capsules demo repository into your GitHub account so you can deploy it.
 sidebar_label: "Fork a Demo Repo"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -17,7 +18,7 @@ Fork a Code Capsules demo repository into your GitHub account so you can deploy 
 
 <DocCardList
   items={[
-    {type: 'link', href: 'https://github.com/signup', label: '💻 A GitHub account', description: 'Sign up for GitHub to hold your fork.'},
+    {type: 'link', href: '/docs/shared/create-a-github-account', label: '🛠️ A GitHub account', description: 'Sign up for GitHub to hold your fork.'},
   ]}
 />
 
@@ -25,7 +26,7 @@ Fork a Code Capsules demo repository into your GitHub account so you can deploy 
 
 1. **Open the demo repository**
 
-   On GitHub, open the demo repository named in the guide you're following, such as `codecapsules-io/demo-html`.
+   Open `https://github.com/codecapsules-io/<demo-repo>`, where `<demo-repo>` is the repository named on the **Fork** prerequisite card of the guide you're following.
 
 2. **Fork it**
 

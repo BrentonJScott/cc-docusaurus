@@ -5,6 +5,7 @@ description: >-
   Sign up for Code Capsules and open your Personal Team.
 sidebar_label: "Create an Account"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -17,7 +18,7 @@ Sign up for Code Capsules and open your Personal Team.
 
 <DocCardList
   items={[
-    {type: 'link', href: 'https://github.com/signup', label: '💻 A GitHub account', description: 'Sign up for GitHub to store the code you deploy.'},
+    {type: 'link', href: '/docs/shared/create-a-github-account', label: '🛠️ A GitHub account', description: 'Sign up for GitHub to store the code you deploy.'},
   ]}
 />
 
@@ -25,7 +26,7 @@ Sign up for Code Capsules and open your Personal Team.
 
 1. **Sign up**
 
-   Open Code Capsules and sign up with your name, email address, and a password.
+   Open the Code Capsules login page and click **Create an account**. On **Create your account**, enter your **First name**, **Last name**, **Email**, and **Password**, and choose a **Primary role** and **How did you find us?**. Select the terms and conditions checkbox and click **Create account**.
 
 2. **Open your Personal Team**
 
