@@ -1,8 +1,8 @@
 # Doc Format Check Instructions
 
-Run this check on every doc **before** the walkthrough in `WALKTHROUGH.md`. It is a read-only review of the doc file. Don't open the browser or Playwright for this check.
+Run this check on every doc. It is a read-only review of the doc file. Don't open the browser or Playwright for this check.
 
-Every doc is checked against the template for its type. A doc that fails is not walked through. Instead, you write a format report with tickets that describe how to fix it, and that report goes into the run's pull request.
+Every doc is checked against the template for its type. A doc that fails gets a format report with tickets that describe how to fix it, and that report goes into the run's pull request.
 
 ## Templates
 There are four doc types. Each has its own template.
@@ -17,8 +17,8 @@ There are four doc types. Each has its own template.
 A doc of any type can live in any folder inside `docs/`. The folder is never part of the check.
 
 ## Setup
-- Follow the Setup section of `WALKTHROUGH.md` first (git sync, then read `DOCUMENTED_FEATURES.md`).
-- Build the feature list and match each feature to its doc as `WALKTHROUGH.md` describes.
+- Sync git, then read `DOCUMENTED_FEATURES.md`.
+- Build the feature list and match each feature to its doc.
 - Read all four templates in full before checking any doc.
 
 ## Ground rules
@@ -30,6 +30,8 @@ A doc of any type can live in any folder inside `docs/`. The folder is never par
 ## Step 1: Decide the doc type
 Decide the type from what the page does, not which folder it's in.
 
+- First check the doc's frontmatter for `doc_type`. If it's there and matches what the page does, use it and skip the rest of this step's type decision. If it's there but doesn't match the page, raise a **Wrong doc type** ticket.
+- If `doc_type` is missing, decide the type yourself and raise an **Add doc type** ticket (see Tickets), so the next review can read the type instead of working it out.
 - Read the page and choose the type from the "reader wants to" column above. A page that walks through one task to one goal is a How-to guide, whatever folder it's in.
 - Write down the type and its template. Every later check uses that template.
 - The doc fails this step if:
@@ -44,7 +46,6 @@ Decide the type from what the page does, not which folder it's in.
 | Check 2: Prerequisites | yes | yes | no | no |
 | Check 3: Links | yes | yes | yes | yes |
 | Check 4: Format and style | `how_to_format.md` | `tutorial_format.md` | `reference_format.md` | `explanation_format.md` |
-| Walkthrough in `WALKTHROUGH.md` | yes | yes | no | no |
 
 ## Check 1: Content
 Read the doc top to bottom and list every instruction or statement it gives the reader, numbered in order, with the heading it sits under. Then check it for its type.
@@ -120,18 +121,28 @@ Check the doc against every rule in the template for its type from Step 1.
   - Each section follows the template's rules for it, such as `### Step N: Title` in a How-to guide, a `### Checkpoint` at the end of each Tutorial part, tables with units in a Reference, and no steps in an Explanation.
 
 ## If the doc fails
-- Stop work on that doc. Don't run the `WALKTHROUGH.md` walkthrough for it.
 - Write a format report for it (see below) with one ticket per fix.
-- In the run summary, mark the doc `Format check: fail` and, for How-to guides and Tutorials, `Walkthrough: not run (format fail)`. Link the format report.
+- In the run summary, mark the doc `Format check: fail` and link the format report.
 
 ## If the doc passes
-- Don't write a format report. A doc with no failed checks and no tickets doesn't get one. Record the pass, and the doc type, only as a row in the run summary.
-- How-to guides and Tutorials continue to the `WALKTHROUGH.md` walkthrough. Reference pages and Explanations are done; mark them `Walkthrough: not applicable`.
+- Don't write a format report. A doc with no failed checks and no tickets doesn't get one. A missing `doc_type` is a ticket, so such a doc still gets a report, with the **Add doc type** ticket and `Format check: pass`. Record the pass, and the doc type, only as a row in the run summary.
+
+## Doc type frontmatter
+Every doc must declare its type in its frontmatter so later reviews don't have to work it out:
+
+```yaml
+---
+doc_type: how-to
+---
+```
+
+Allowed values: `how-to`, `tutorial`, `reference`, `explanation`. An **Add doc type** ticket uses the type decided in Step 1 as the value, and is done when the doc's frontmatter contains `doc_type` with that value. Don't edit the doc yourself; the ticket is the deliverable.
 
 ## Tickets
 Each ticket is one piece of work someone can pick up on its own. Use these types:
 
 - **Format fix**: change the doc to meet its template. One ticket per doc, with a checklist of every change.
+- **Add doc type**: add `doc_type` to the doc's frontmatter. Raise it for every doc that doesn't have it, even if the doc passes every other check.
 - **Wrong doc type**: rewrite the doc to the right template, or split it into one doc per type.
 - **Move to prerequisites**: move a non-goal instruction out of the steps or parts into `## Prerequisites` and replace it with a link.
 - **Move to another doc**: move an instruction out of a Reference or Explanation into a How-to guide, or a list of values into a Reference page, and link it from `## Related`.
@@ -160,8 +171,11 @@ Each ticket must have:
 - Only write a report for a doc that failed a check or has tickets. Save each one as `reports/<datetime>/<doc folder>/format-<doc-name>.md`.
 - `<datetime>` is the run's start time as `YYYY-MM-DD-HHmm`. Use the same value for every report in the run, so one run is one folder and file names don't need a date.
 - `<doc folder>` is the doc's folder under `docs/`, so the reports mirror the docs structure. A report for `docs/cli/readme/commands/<doc-name>.md` goes in `reports/<datetime>/cli/readme/commands/`. Create the folders if they don't exist.
-- Add a format column to the run summary report so each doc shows its type, `Format check`, and `Walkthrough` results side by side.
+- Add a format column to the run summary report so each doc shows its type and `Format check` result side by side.
 
 ## Deliver
-- Put all format reports in the same pull request as the run's walkthrough reports. If only the format check was run, open one pull request with all the format reports.
+- Put all format reports in one pull request.
 - List the shared page tickets in the pull request description so they can be picked up first. Docs that depend on a shared page can't pass Check 2 until it exists.
+
+## Next check
+How-to guides and Tutorials that pass this check continue to the doc vs code check in `CODE_COMPARE.md`. Reference pages and Explanations are done.
