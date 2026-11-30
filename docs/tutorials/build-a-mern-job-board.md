@@ -26,6 +26,7 @@ A job board where users can submit jobs and browse the available listings. You'l
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
     {type: 'link', href: '/docs/shared/connect-github', label: '🔌 GitHub connected', description: 'Link GitHub for deploy.'},
     {type: 'link', href: '/docs/shared/fork-a-demo-repo', label: '🍴 Fork the MERN boilerplate', description: 'Fork the MERN boilerplate repository on GitHub.'},
+    {type: 'link', href: '/docs/shared/deploy-the-mern-boilerplate', label: '🛠️ Deployed MERN boilerplate', description: 'Deploy the boilerplate from your fork as a Backend Capsule.'},
     {type: 'link', href: '/docs/shared/create-a-mongodb-capsule', label: '🛠️ MongoDB Capsule', description: 'The database your job board stores jobs in.'},
     {type: 'link', href: 'https://git-scm.com/downloads', label: '💻 Git installed', description: 'Commit and push your code.'},
     {type: 'link', href: 'https://nodejs.org', label: '💻 Node.js installed', description: 'Run the app on your computer.'},
