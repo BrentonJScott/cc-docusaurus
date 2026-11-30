@@ -18,9 +18,9 @@ These rules apply to every doc type: How-to guides (`how_to_format.md`), Tutoria
 ## Words
 - Address the reader as "you." Write steps in the imperative ("Click **Next**").
 - Use short sentences and plain words. Don't use "simply," "just," or "easy."
-- Put UI labels in bold, exactly as they appear on screen: **Create Capsule**, **Build Command**.
+- Put UI labels in bold, exactly as they appear on screen: **Create App**, **Build Command**.
 - Put values the reader types or selects in code format: `npm run build`, `main`.
-- Name UI controls by what they say or do, not by colour or position alone ("click **New Space**," not "click the yellow `+` on the bottom left").
+- Name UI controls by what they say or do, not by colour or position alone ("click **New Project**," not "click the yellow `+` on the bottom left").
 - Don't name UI frameworks. Say "dropdown," not "ng-select."
 
 ## Page pieces
@@ -34,8 +34,8 @@ Every doc type uses the same built-in Docusaurus pieces, so all pages feel the s
     |---|---|
     | 👤 | Create an account |
     | 🍴 | Fork a demo repo |
-    | 📦 | Create a Space |
-    | 🔌 | Connect GitHub |
+    | 📦 | Create a project or workspace |
+    | 🔌 | Connect a service, such as GitHub |
     | 🛠️ | How-to guide |
     | 🎓 | Tutorial |
     | 📋 | Reference page |
@@ -62,6 +62,6 @@ Every doc type uses the same built-in Docusaurus pieces, so all pages feel the s
   ```
 
 ## Links and images
-- Internal links use the docs path, such as `/docs/shared/create-a-space`, never a `codecapsules.io` URL.
+- Internal links use the docs path, such as `/docs/shared/create-an-account`, never a URL on the live product site.
 - Link text says where the link goes, never "here."
 - No screenshots or other images in docs for now. They'll be added back later.

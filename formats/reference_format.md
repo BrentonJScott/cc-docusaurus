@@ -19,11 +19,11 @@ A Reference page **must** have these sections, in this order:
 | 5 | `## Related` | Links to the How-to guides and Explanations that use this information. |
 
 ## Overview
-- State the rules that apply to every entry, such as "Billing is hourly. You pay only for the hours a capsule runs."
+- State the rules that apply to every entry, such as "Billing is hourly. You pay only for the hours an app runs."
 - No steps, no opinions, no marketing.
 
 ## Subject sections
-- One `##` section per subject the reader looks up, such as one per plan type or one per capsule type.
+- One `##` section per subject the reader looks up, such as one per plan type or one per app type.
 - Put the values in a table. Every table on the page uses the same columns in the same order where the subjects allow it, such as **Plan**, **CPU**, **RAM**, **Price per month**.
 - Each value **must** have its unit: `$3/month`, `512 MB`, `0.25 vCPU`.
 - A short sentence before the table can say what the table covers. Any detail that doesn't fit the table goes in a bullet under it.

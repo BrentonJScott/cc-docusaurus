@@ -49,7 +49,7 @@ Each ticket is one piece of work someone can pick up on its own. Use these types
 - **Verify claim**: a `not found` claim that someone must confirm.
 
 Each ticket must have:
-- **ID**: `<doc-name>-code-<n>`, for example `angular-code-1`.
+- **ID**: `<doc-name>-code-<n>`, for example `deploy-web-app-code-1`.
 - **Type**: one of the types above.
 - **Title**: a short imperative summary, such as "Change default Node version to 20."
 - **Problem**: what the doc says, quoting its text and heading.

@@ -51,10 +51,10 @@ Decide the type from what the page does, not which folder it's in.
 Read the doc top to bottom and list every instruction or statement it gives the reader, numbered in order, with the heading it sits under. Then check it for its type.
 
 ### How-to guide: goal steps
-- Write down the feature's goal from `DOCUMENTED_FEATURES.md`, for example: Create an Angular Frontend Capsule (GOAL: Expect to see capsule building in builds tab).
+- Write down the feature's goal from `DOCUMENTED_FEATURES.md`, for example: Deploy the demo web app (GOAL: Expect to see the first build in progress).
 - Label each instruction:
-  - `goal`: needed to reach the goal, for a reader who already has every prerequisite. For the Angular guide, that is choosing the Frontend Capsule type, team, Space, plan, repo and branch, build settings, creating the capsule, and checking the build.
-  - `prerequisite`: something the reader must have or do first that isn't part of the goal, such as signing up, forking the demo repo, or creating a Space.
+  - `goal`: needed to reach the goal, for a reader who already has every prerequisite. For the web app guide, that is starting a new app, choosing the repo and branch, entering the build settings, creating the app, and checking the build.
+  - `prerequisite`: something the reader must have or do first that isn't part of the goal, such as signing up, forking the demo repo, or connecting a Git provider.
   - `remove`: not needed for the goal or as a prerequisite, such as links to other guides, video tips, or explanations of platform concepts.
 - This check fails if:
   - Any `goal` instruction is outside `## Steps`.
@@ -73,7 +73,7 @@ Read the doc top to bottom and list every instruction or statement it gives the 
   - Any `prerequisite` or `remove` instruction is inside a part.
   - A part has no `### Checkpoint`, or a checkpoint doesn't say what the reader should see.
   - Code the reader must add is missing, or has no file path.
-  - The last part doesn't end with the result deployed on Code Capsules.
+  - The last part doesn't end with the result deployed or running where the tutorial says it will.
   - A step offers alternatives or options instead of one path.
   - A step explains for more than a sentence instead of linking an Explanation page.
 
@@ -96,7 +96,7 @@ Read the doc top to bottom and list every instruction or statement it gives the 
 ## Check 2: Prerequisites
 **How-to guides and Tutorials only.** Check that every `prerequisite` from Check 1 is in `## Prerequisites` and linked out, not explained.
 
-- Each prerequisite must be one bullet with a link, as the template describes. A How-to guide links to a shared page in `docs/shared/`. A Tutorial can also link to a How-to guide. Links to the live Code Capsules site don't count.
+- Each prerequisite must be one bullet with a link, as the template describes. A How-to guide links to a shared page in `docs/shared/`. A Tutorial can also link to a How-to guide. Links to the live product site don't count.
 - This check fails if:
   - A prerequisite is missing from `## Prerequisites`.
   - A prerequisite is explained step by step on the page instead of linked.
@@ -108,7 +108,7 @@ Read the doc top to bottom and list every instruction or statement it gives the 
 
 - For every internal link, in any section, confirm the target page exists in `docs/` by matching its slug or file path. Don't assume a page exists because the link looks right.
 - For every image, confirm the file exists in `static/`.
-- This check fails if any internal link or image points to something that doesn't exist, or if a link points to the live Code Capsules site instead of a page in `docs/`.
+- This check fails if any internal link or image points to something that doesn't exist, or if a link points to the live product site instead of a page in `docs/`.
 - For Reference pages and Explanations, `## Related` must have at least two links, and every one must exist.
 
 ## Check 4: Format and style
@@ -151,7 +151,7 @@ Each ticket is one piece of work someone can pick up on its own. Use these types
 - **Shared page**: create a shared page in `docs/shared/` that doesn't exist yet, so docs can link to it.
 
 Each ticket must have:
-- **ID**: `<doc-name>-<n>`, for example `angular-1`. Shared page tickets use `shared-<page-name>`, for example `shared-create-a-space`, so every doc that needs the page points to the same ticket.
+- **ID**: `<doc-name>-<n>`, for example `deploy-web-app-1`. Shared page tickets use `shared-<page-name>`, for example `shared-create-an-account`, so every doc that needs the page points to the same ticket.
 - **Type**: one of the types above.
 - **Title**: a short imperative summary, such as "Move account sign-up to Prerequisites."
 - **Problem**: what the doc does now, quoting its text and heading.

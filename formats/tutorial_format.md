@@ -73,7 +73,7 @@ A Tutorial **must** have these sections, in this order:
 - Keep explanation to one sentence at most per step, such as "This model tells MongoDB what a job looks like." For anything longer, link an Explanation page.
 - Give one path only. Don't offer alternatives, options, or "you could also…". Choose for the reader.
 - Each part **must** end with a checkpoint: a `:::tip[Checkpoint]` box after the list that says what the reader should see now, such as "Run `npm start` and open `localhost:3000`. The form shows **Title** and **Company** fields." No screenshots.
-- The last part ends with the app deployed on Code Capsules.
+- The last part ends with the result deployed or running where the tutorial says it will.
 
 ## Summary
 - Two to four sentences on what the reader built and what it now does. Don't introduce anything new.

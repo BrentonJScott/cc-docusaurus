@@ -2,7 +2,7 @@
 
 An Explanation helps the reader understand a topic: what it is, why it exists, how it works, and when to choose it. It's read away from the dashboard, so it has no steps. `FORMAT.MD` checks Explanations against this file. A doc that breaks any rule marked **must** fails the format check.
 
-- **Use it for:** concepts and options, such as Enterprise deployment on your own cloud, what a Space is, or how persistent storage keeps state.
+- **Use it for:** concepts and options, such as self-hosted deployment on your own cloud, what a workspace is, or how persistent storage keeps state.
 - **Location:** An Explanation can live in any folder inside `docs/`. The format check identifies it by its structure, not by the folder it's in.
 - **Example in this repo:** `docs/a/enterprise-aws.md`.
 
@@ -20,15 +20,15 @@ An Explanation **must** have these sections, in this order:
 | 6 | `## Related` | Links to the How-to guides, Tutorials, and Reference pages for this topic. |
 
 ## Overview
-- Two to four sentences a reader new to the topic can follow, such as "Enterprise on AWS runs the Code Capsules platform inside your own AWS account, so your apps and data stay in your cloud."
-- If the feature isn't available yet, say so here in one sentence, such as "Enterprise on AWS is coming soon." The other sections still describe what it will be.
+- Two to four sentences a reader new to the topic can follow, such as "Self-hosted mode runs the platform inside your own cloud account, so your apps and data stay in your cloud."
+- If the feature isn't available yet, say so here in one sentence, such as "Self-hosted mode is coming soon." The other sections still describe what it will be.
 
 ## Why it matters
 - Name the problem from the reader's side, such as data residency, compliance, or using existing cloud spend.
 - Say who it's for.
 
 ## How it works
-- Describe the parts and how they connect, such as which parts run in your AWS account and which Code Capsules manages.
+- Describe the parts and how they connect, such as which parts run in your cloud account and which the platform manages.
 - Use subheadings (`###`) for each part if there are more than two. A diagram is allowed.
 - No steps. Link the How-to guide in **Related** instead.
 
