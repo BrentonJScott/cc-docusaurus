@@ -5,6 +5,7 @@ description: >-
   Extend the MERN boilerplate into a job board where users view and submit jobs, then deploy it on Code Capsules.
 sidebar_label: "Build a MERN Job Board"
 doc_version: drift
+doc_type: tutorial
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -25,7 +26,7 @@ A job board where users can submit jobs and browse the available listings. You'l
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
     {type: 'link', href: '/docs/shared/connect-github', label: '🔌 GitHub connected', description: 'Link GitHub for deploy.'},
     {type: 'link', href: '/docs/full-stack', label: '🛠️ Deployed MERN boilerplate', description: 'Deploy the MERN stack boilerplate from your forked repository.'},
-    {type: 'link', href: '/docs/products/database-capsule/mongodb/monitor', label: '🍃 MongoDB Capsule', description: 'The database your job board stores jobs in.'},
+    {type: 'link', href: '/docs/products/database-capsule/mongodb/monitor', label: '🛠️ MongoDB Capsule', description: 'The database your job board stores jobs in.'},
     {type: 'link', href: 'https://nodejs.org', label: '💻 Node.js installed', description: 'Run the app on your computer.'},
   ]}
 />
@@ -68,7 +69,7 @@ In this part, you'll clone your forked boilerplate repository and run it on your
 
 4. **Build and start the app**
 
-   In the `client` folder, run `npm install`, then `npm run build`. The frontend source is in `client/src`, and `npm run build` creates the optimized `client/build` folder that the Express backend serves. Back in the root folder, run `node index.js`.
+   In the `client` folder, run `npm install`, then `npm run build`. Back in the root folder, run `node index.js`. The build creates the `client/build` folder that the Express backend serves.
 
 :::tip[Checkpoint]
 
@@ -82,7 +83,7 @@ In this part, you'll add the components that submit and list jobs.
 
 5. **Add the SubmitJob component**
 
-   Create a `components` folder in `client/src`. This component keeps the job fields in state and posts them to `/api/jobs/`, a relative URL because the frontend is hosted at the same URL as the backend.
+   Create a `components` folder in `client/src`, then add this component, which posts the job fields to `/api/jobs/`.
 
    `client/src/components/submitJob.js`
 
@@ -196,7 +197,103 @@ In this part, you'll add the components that submit and list jobs.
 
 8. **Style the job board**
 
-   Copy the contents of [this CSS file](https://github.com/ritza-co/mern-job-board/blob/main/client/src/App.css) into `client/src/App.css`.
+   Replace the contents of `App.css` with this code.
+
+   `client/src/App.css`
+
+   ```css
+   .App {
+     text-align: center;
+   }
+
+   .App-logo {
+     height: 10vmin;
+     pointer-events: none;
+   }
+
+   @media (prefers-reduced-motion: no-preference) {
+     .App-logo {
+       animation: App-logo-spin infinite 20s linear;
+     }
+   }
+
+   .App-header {
+     background-color: #282c34;
+     min-height: 10vh;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     font-size: calc(10px + 2vmin);
+     color: white;
+   }
+
+   .App-link {
+     color: #61dafb;
+   }
+
+   @keyframes App-logo-spin {
+     from {
+       transform: rotate(0deg);
+     }
+     to {
+       transform: rotate(360deg);
+     }
+   }
+
+   input{
+     padding: 5px;
+     margin-right: 15px;
+   }
+
+   body {
+     background-color: #282c34;
+   }
+
+   h3{
+       color: #ffffff;
+   }
+
+   .formContainer{
+     display: flex;
+     flex-direction: column;
+   }
+
+   input {
+     width: 45%;
+     margin: auto;
+     margin-bottom: 15px;
+     border-radius: 10px;
+     border: none;
+   }
+
+   button {
+     width: 20%;
+     max-width: 150px;
+     margin: auto;
+     padding: 10px;
+     color: #282c34;
+   }
+
+   .submitButton {
+     margin-top: 25px;
+   }
+
+   .jobCard{
+     width: 50%;
+     margin: auto;
+     padding: 20px;
+     background-color: #ebe7e7;
+     box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+     transition: 0.3s;
+     margin-bottom: 20px;
+     text-align: left;
+   }
+
+   .jobCard:hover{
+     box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+   }
+   ```
 
 9. **Rebuild the frontend**
 
@@ -370,17 +467,22 @@ Restart `node index.js` and open `http://localhost:8080`. Submit a job in the fo
 
 In this part, you'll push your changes and open the live job board.
 
-15. **Ignore the build folder**
+15. **Ignore the build folder and `.env` file**
 
-    The frontend rebuilds when you deploy, so add this line to the `.gitignore` file in the root folder.
+    Add these lines to the `.gitignore` file in the root folder so the build folder and your database connection string stay out of Git.
 
     `.gitignore`
 
     ```
     /client/build
+    .env
     ```
 
-16. **Commit your changes**
+16. **Set the database connection on the capsule**
+
+    In your Space, open the capsule. On the **Config** tab, under **Environment Variables**, add `DATABASE_URL` with the same MongoDB connection string you used in your `.env` file. Click **Save**.
+
+17. **Commit your changes**
 
     Run these commands in the root folder.
 
@@ -392,7 +494,7 @@ In this part, you'll push your changes and open the live job board.
     git commit -m "Added job board files"
     ```
 
-17. **Push to GitHub**
+18. **Push to GitHub**
 
     Code Capsules deploys the new version as soon as you push to the deploy branch, which is `main` here.
 
@@ -400,7 +502,7 @@ In this part, you'll push your changes and open the live job board.
     git push origin main
     ```
 
-18. **Open the live job board**
+19. **Open the live job board**
 
     In your Space, open the capsule and wait for the build to finish. On **Details**, open the capsule URL.
 
@@ -419,8 +521,8 @@ You extended the MERN boilerplate into a job board. The React frontend has a for
 <DocCardList
   items={[
     {type: 'link', href: '/docs/full-stack', label: '🛠️ Full-stack guides', description: 'Deploy other full-stack applications.'},
-    {type: 'link', href: '/docs/products/frontend-capsule/deploy', label: '📋 Frontend guides', description: 'Deploy another frontend.'},
-    {type: 'link', href: '/docs/products/database-capsule/mongodb/monitor', label: '🍃 Monitor MongoDB', description: 'Keep an eye on your job board database.'},
+    {type: 'link', href: '/docs/products/frontend-capsule/deploy', label: '🛠️ Frontend guides', description: 'Deploy another frontend.'},
+    {type: 'link', href: '/docs/products/database-capsule/mongodb/monitor', label: '🛠️ Monitor MongoDB', description: 'Keep an eye on your job board database.'},
   ]}
 />
 

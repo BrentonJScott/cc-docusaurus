@@ -5,6 +5,7 @@ description: >-
   Deploy the Express.js demo app to a Backend Capsule and see it building in the Builds tab.
 sidebar_label: "Express.js"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';

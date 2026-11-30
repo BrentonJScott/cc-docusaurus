@@ -5,6 +5,7 @@ description: >-
   Deploy the Node.js Discord echo bot to a Backend Capsule and see the bot come online in Discord.
 sidebar_label: "Node.js Discord Bot"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -21,7 +22,7 @@ Deploy the Node.js Discord echo bot to a Backend Capsule and see the bot come on
     {type: 'link', href: '/docs/shared/fork-a-demo-repo', label: '🍴 Fork nodejs-discord-echobot', description: 'Fork codecapsules-io/nodejs-discord-echobot to your GitHub account.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
     {type: 'link', href: '/docs/shared/connect-github', label: '🔌 GitHub connected', description: 'Give Code Capsules access to your nodejs-discord-echobot fork.'},
-    {type: 'link', href: '/docs/shared/create-a-discord-bot', label: '🤖 A Discord bot', description: 'Create a bot, copy its token, and add it to your server.'},
+    {type: 'link', href: '/docs/shared/create-a-discord-bot', label: '🛠️ A Discord bot', description: 'Create a bot, copy its token, and add it to your server.'},
   ]}
 />
 
