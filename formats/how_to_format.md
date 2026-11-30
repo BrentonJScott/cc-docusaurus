@@ -91,7 +91,6 @@ Older guides are laid out as a run of task sections, such as **Setup**, **Create
   - A description under it, indented to the list item: one to three short sentences, or a short bulleted list when the reader enters several values on one screen.
 - Steps contain only the actions needed to reach the goal, starting from a reader who has every prerequisite and is logged in.
 - One step covers one wizard screen. Start the description with the screen's name in bold, such as "On **Plan**, …".
-- Every value the goal depends on **must** be stated exactly: plan, repository, branch, build command, output folder. Don't write "your plan" or "such as `master`".
 - Steps **must not** contain images, tips, or admonitions.
 - The last step **must** end with the reader seeing the goal.
 

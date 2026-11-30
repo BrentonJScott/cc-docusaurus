@@ -39,7 +39,7 @@ Create a MongoDB-compatible DocumentDB Capsule on Code Capsules. When you finish
 
 4. **Create the capsule**
 
-   On **Plan & Deploy**, enter a **Capsule Name**, such as `my-documentdb`, and click **Create Capsule**.
+   On **Plan & Deploy**, enter a **Capsule Name** and click **Create Capsule**.
 
 5. **Check the build**
 

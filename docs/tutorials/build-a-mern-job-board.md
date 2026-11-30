@@ -25,8 +25,9 @@ A job board where users can submit jobs and browse the available listings. You'l
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
     {type: 'link', href: '/docs/shared/connect-github', label: '🔌 GitHub connected', description: 'Link GitHub for deploy.'},
-    {type: 'link', href: '/docs/full-stack', label: '🛠️ Deployed MERN boilerplate', description: 'Deploy the MERN stack boilerplate from your forked repository.'},
-    {type: 'link', href: '/docs/products/database-capsule/mongodb/monitor', label: '🛠️ MongoDB Capsule', description: 'The database your job board stores jobs in.'},
+    {type: 'link', href: '/docs/shared/fork-a-demo-repo', label: '🍴 Fork the MERN boilerplate', description: 'Fork the MERN boilerplate repository on GitHub.'},
+    {type: 'link', href: '/docs/shared/create-a-mongodb-capsule', label: '🛠️ MongoDB Capsule', description: 'The database your job board stores jobs in.'},
+    {type: 'link', href: 'https://git-scm.com/downloads', label: '💻 Git installed', description: 'Commit and push your code.'},
     {type: 'link', href: 'https://nodejs.org', label: '💻 Node.js installed', description: 'Run the app on your computer.'},
   ]}
 />
@@ -445,13 +446,17 @@ In this part, you'll add the job model, controller, and routes that save and ret
 
 14. **Use the job routes**
 
-    In `index.js` in the root folder, find this line:
+    In the root folder, find this line:
+
+    `index.js`
 
     ```
     require("./app/routes/person.routes")(app);
     ```
 
     Change it to:
+
+    `index.js`
 
     ```
     require("./app/routes/job.routes")(app);

@@ -43,6 +43,6 @@ Scale your Agent Capsule on Code Capsules by allocating more CPU and memory as y
 <details>
 <summary>Save is disabled</summary>
 
-Some capsule types require the capsule to be on a paid plan or to be stopped before scaling storage. Read the message on the **Scale** tab, which names the requirement that blocks saving.
+Some capsule types require the capsule to be on a paid plan or to be stopped before scaling storage. Check the message on the **Scale** tab.
 
 </details>

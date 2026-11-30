@@ -16,7 +16,7 @@ Sign up for GitHub so you can fork and store the code you deploy.
 
 ## Prerequisites
 
-You need an email address you can open to receive GitHub's verification code.
+<DocCardList items={[]} />
 
 ## Create your GitHub account
 

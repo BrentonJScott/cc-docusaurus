@@ -19,7 +19,7 @@ Deploy a static site or SPA on Code Capsules with Container hosting. When you fi
 <DocCardList
   items={[
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
-    {type: 'link', href: '/docs/shared/fork-a-demo-repo', label: '🍴 Fork demo-html', description: 'Fork codecapsules-io/demo-html on GitHub.'},
+    {type: 'link', href: '/docs/shared/fork-a-demo-repo', label: '🍴 Fork a demo repo', description: 'Fork the demo repository on GitHub.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
     {type: 'link', href: '/docs/shared/connect-github', label: '🔌 GitHub connected', description: 'Link GitHub so repos appear in the wizard.'},
   ]}
@@ -45,11 +45,11 @@ Deploy a static site or SPA on Code Capsules with Container hosting. When you fi
 
 5. **Connect the repository**
 
-   On **Configure**, select the **Git Repository** `codecapsules-io/demo-html` and the branch `main`. Leave **Repo subpath** empty. Click **Next**.
+   On **Configure**, select a **Git Repository** and **Branch**. Enter **Repo subpath** if the site is not at the repository root. Click **Next**.
 
 6. **Set build settings**
 
-   On **Deploy**, leave **Build Command** empty, set **Path to static content** to `/`, and enter `my-container-site` as the **Capsule Name**. Click **Build & Deploy**.
+   On **Deploy**, set **Build Command**, **Path to static content** (the folder that contains `index.html`), and **Capsule Name**. Click **Build & Deploy**.
 
 7. **Check the build**
 

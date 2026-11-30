@@ -32,15 +32,15 @@ Update the capsule parameters and environment variables of a Docker Capsule on C
 
 2. **Save the build parameters**
 
-   In **Capsule Parameters**, click **Edit** next to **Build**. Set **Docker File** to `/Dockerfile` and **Docker Build Context** to `/`. Click **Save**, then confirm. Saving rebuilds and deploys the capsule.
+   In **Capsule Parameters**, click **Edit** next to **Build**. Set **Docker File** to the path of your Dockerfile from the repository root (the default is `/Dockerfile`) and **Docker Build Context** to the directory used as the build context (the default is `/`). Click **Save**, then confirm. Saving rebuilds and deploys the capsule.
 
 3. **Save the runtime parameters**
 
-   In **Capsule Parameters**, click **Edit** next to **Runtime**. Set **Network port** to `3000`, **Health Check** to **Automatic**, and **Endpoint** to `/health`. Click **Save**, then confirm. Saving redeploys the capsule without a new build.
+   In **Capsule Parameters**, click **Edit** next to **Runtime**. Set **Network port** to the port your application listens on (the default is `3000`). Set **Health Check** and enter the **Endpoint** your application responds to. Click **Save**, then confirm. Saving redeploys the capsule without a new build.
 
 4. **Save the environment variables**
 
-   In the environment variables section of **Config**, click **Key/Val Editor**. Enter `NODE_ENV` as the **Name** and `production` as the **Value**, then click **Save**. The capsule restarts with the new values. **Capsule Parameters** and the environment variables now show the values you saved.
+   In the environment variables section of **Config**, click **Key/Val Editor**. Enter the variable **Name** and **Value**, then click **Save**. The capsule restarts with the new values. **Capsule Parameters** and the environment variables now show the values you saved.
 
 ## Troubleshooting
 

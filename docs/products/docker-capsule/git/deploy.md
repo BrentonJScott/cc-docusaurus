@@ -44,7 +44,7 @@ Deploy a Docker Capsule from a Dockerfile in Git. When you finish, the first bui
 
 5. **Set build paths**
 
-   On **Deploy**, set **Dockerfile location** to `/Dockerfile` and **Docker build context** to `/`, then enter a **Capsule Name**, such as `my-docker-app`.
+   On **Deploy**, set **Dockerfile location** and **Docker build context** if the Dockerfile is not at the repository root, then enter **Capsule Name**.
 
 6. **Create the capsule**
 

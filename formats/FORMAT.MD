@@ -61,7 +61,6 @@ Read the doc top to bottom and list every instruction or statement it gives the 
   - Any `prerequisite` or `remove` instruction is inside `## Steps`.
   - The steps, as written, stop before the goal, or the last step doesn't say what the reader should see when the goal is reached.
   - `## Goal` doesn't match the feature's goal.
-  - A value the goal depends on (repo, branch, plan, build command, output directory) is missing or unclear.
 
 ### Tutorial: build steps
 - Write down what the reader builds, from `## What you'll build` (or from the intro, if that section is missing).

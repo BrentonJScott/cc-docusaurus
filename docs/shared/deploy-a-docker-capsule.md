@@ -26,13 +26,33 @@ Deploy a Docker Capsule so you have a running capsule to configure.
 
 ## Deploy your Docker Capsule
 
-1. **Deploy the capsule**
+1. **Open the capsule wizard**
 
-   Follow [Host Your Dockerfile From Git](/docs/products/docker-capsule/git/deploy) from the first step to the last.
+   Open your Space. Click **+** and select **New Capsule**.
 
-2. **Confirm the capsule is running**
+2. **Choose Docker Capsule**
 
-   Open the Docker Capsule in your Space. On the **Deploy** tab, open **Builds** and confirm the latest build has finished.
+   On **Capsule Details**, select **Docker Capsule**, your Team, and Space. Click **Next**.
+
+3. **Choose plan**
+
+   On **Plan**, select a plan. Click **Next**.
+
+4. **Select Git source**
+
+   On **Source**, select the **Git Repository** and **Branch** that contain your Dockerfile. Click **Next**.
+
+5. **Set build paths**
+
+   On **Deploy**, set **Dockerfile location** and **Docker build context** if the Dockerfile is not at the repository root, then enter **Capsule Name**.
+
+6. **Create the capsule**
+
+   Click **Create Capsule**.
+
+7. **Confirm the first build**
+
+   Open the **Builds** section of the **Deploy** tab. The first build for the new capsule is in progress.
 
 ## Troubleshooting
 

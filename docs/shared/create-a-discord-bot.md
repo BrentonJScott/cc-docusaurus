@@ -19,6 +19,7 @@ Create a Discord bot, copy its token, and invite it to your server.
 <DocCardList
   items={[
     {type: 'link', href: '/docs/shared/create-a-discord-account', label: '🛠️ A Discord account', description: 'Sign up for Discord to own the bot.'},
+    {type: 'link', href: '/docs/shared/create-a-discord-server', label: '🛠️ A Discord server', description: 'Create a server to add the bot to.'},
   ]}
 />
 

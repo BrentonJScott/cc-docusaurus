@@ -16,7 +16,7 @@ Sign up for Discord so you can own a bot and add it to a server.
 
 ## Prerequisites
 
-You need an email address you can open to receive Discord's verification email.
+<DocCardList items={[]} />
 
 ## Create your Discord account
 

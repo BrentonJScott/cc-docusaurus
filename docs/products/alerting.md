@@ -19,6 +19,8 @@ Enable deployment-completion alerts. When you finish, you receive a notification
 <DocCardList
   items={[
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
+    {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
+    {type: 'link', href: '/docs/shared/deploy-a-docker-capsule', label: '🛠️ A deployed Capsule', description: 'Deploy a Capsule to receive notifications for.'},
   ]}
 />
 
@@ -26,11 +28,11 @@ Enable deployment-completion alerts. When you finish, you receive a notification
 
 1. **Open notifications**
 
-   Open **Notifications** in the dashboard menu.
+   Open **Alerting** or **Notifications** in the dashboard menu.
 
 2. **Enable deployment notifications**
 
-   Turn on both the in-app alert and the email alert for the deployment-completion event.
+   Turn on in-app alerts, email alerts, or both for the deployment-completion event.
 
 3. **Save preferences**
 
@@ -38,7 +40,7 @@ Enable deployment-completion alerts. When you finish, you receive a notification
 
 4. **Verify a deployment notification**
 
-   Deploy a capsule. When the deployment completes, you receive a notification in the app and by email.
+   When your next deployment completes, you receive a notification.
 
 ## Troubleshooting
 

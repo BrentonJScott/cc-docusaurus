@@ -24,6 +24,7 @@ A Node.js Express app on Code Capsules that posts a message to a Slack channel w
   items={[
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
+    {type: 'link', href: '/docs/shared/create-a-github-account', label: '🐙 GitHub account', description: 'Sign up for a GitHub account.'},
     {type: 'link', href: '/docs/shared/connect-github', label: '🔌 GitHub connected', description: 'Link GitHub so repos appear in the wizard.'},
     {type: 'link', href: 'https://git-scm.com/downloads', label: '💻 Git installed', description: 'Commit and push your code.'},
     {type: 'link', href: 'https://nodejs.org/en/download/', label: '💻 Node.js installed', description: 'Run and install the project packages.'},
