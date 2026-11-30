@@ -112,12 +112,29 @@ Read the doc top to bottom and list every instruction or statement it gives the 
 - For Reference pages and Explanations, `## Related` must have at least two links, and every one must exist.
 
 ## Check 4: Format and style
-Check the doc against every rule in the template for its type from Step 1.
+Check the doc against the template for its type from Step 1, using a fixed rule checklist so two reviewers get the same result.
 
-- Go through the template section by section and record each rule the doc breaks, quoting the doc's text or heading and naming the rule.
-- At minimum, confirm:
-  - The `##` headings are exactly the ones in the template's section table, in that order. Optional sections can be missing, but not reordered.
-  - Each section follows the template's rules for it, such as `### Step N: Title` in a How-to guide, a `### Checkpoint` at the end of each Tutorial part, tables with units in a Reference, and no steps in an Explanation.
+### How to run it
+1. Before reading the doc, open the template and write the checklist: one line per rule, numbered `R1, R2, …`. A rule is any sentence in the template or in `writing_style.md` that says **must**, **must not**, "always", "never", "exactly", gives a count or length, or fixes a name, order, or format. Each template and `writing_style.md` rule gets a line. Don't invent rules that aren't in those files.
+2. Go through the doc once per rule, in order. For every rule, write `Rn: pass` or `Rn: fail` plus the exact doc text (or "text absent") that decided it. Don't skip a rule because an earlier one failed.
+3. Only a rule marked `fail` becomes a finding. Don't raise a finding about anything that isn't on the checklist, and don't add taste, preference, or "could be clearer" findings.
+4. Put the full checklist, with its pass/fail lines, in the format report under **Check results** so the next reviewer can compare against it.
+
+### Decision tests (use these, not judgment)
+- **Sentence count:** count sentences by terminal punctuation (`.`, `?`, `!`) outside code and inline code. A rule of "one to three sentences" fails at four or more. A bulleted list of values is allowed in place of sentences only when the step has more than one value to enter on one screen.
+- **Heading order and names:** compare the doc's `##` headings with the template's section table, in order. A heading fails only if it is missing, extra, out of order, or doesn't match the pattern the template gives (for example `## <Verb> your <Thing>`).
+- **Description matches the goal:** it fails only if it doesn't state what the reader sees or has at the end, or contradicts the goal line. Don't fail it for wording.
+- **Frontmatter:** present and non-empty for every key the template lists. Don't judge the values.
+- **Steps:** each step needs a bold title alone on its line and a description. No "Step N:". Each step's description either exists or it doesn't; don't fail it for being brief.
+- **Troubleshooting:** each entry is a `<details>` block with a one-line `<summary>` and a body of one or two sentences.
+- **Not checked:** card emoji. Don't build a checklist rule for it, and don't raise a finding about which emoji a card uses, even though the templates mention the emoji table.
+- **Subjective rules:** if a rule can't be settled by one of the tests above or by reading the quoted text, mark it `pass`. A doubtful rule is never a finding.
+
+### Stability
+- A finding must name the rule number, the template line it comes from, and the exact doc text. If you can't quote both, drop the finding.
+- Report every failing rule in this run. Don't hold findings back for a later run, and don't raise new kinds of finding because a doc was fixed since the last run.
+- A doc that passes every checklist rule passes Check 4, whatever else you notice.
+- Content gaps, such as a page that lists items with no guide yet, belong to Check 3 (Links) or are not findings. They are never a Format fix.
 
 ## If the doc fails
 - Write a format report for it (see below) with one ticket per fix.
