@@ -6,6 +6,7 @@ description: >-
   you finish, the demo app loads at the capsule public URL.
 sidebar_label: "Django + MySQL"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -29,45 +30,60 @@ Deploy a Django app with a MySQL database on Code Capsules from GitHub. When you
 
 1. **Start the MySQL capsule**
 
-   In your Space, click **+** and select **New Capsule**. On **Capsule Details**, choose **Data Capsule**, select **MySQL Database Cluster**, and choose your Team and Space.
+   In your Space, click **+** and select **New Capsule**.
 
-2. **Create the MySQL capsule**
+2. **Choose the MySQL capsule type, Team, and Space**
+
+   On **Capsule Details**, choose **Data Capsule**, select **MySQL Database Cluster**, and choose your Team and Space.
+
+3. **Create the MySQL capsule**
 
    Click **Create Capsule**.
 
-3. **Start the Backend capsule**
+4. **Start the Backend capsule**
 
-   In your Space, click **+** and select **New Capsule**. On **Capsule Details**, choose **Backend Capsule**, your Team, and your Space. Click **Next**.
+   In your Space, click **+** and select **New Capsule**.
 
-4. **Choose the plan**
+5. **Choose the Backend capsule type, Team, and Space**
+
+   On **Capsule Details**, choose **Backend Capsule**, your Team, and your Space. Click **Next**.
+
+6. **Choose the plan**
 
    On **Plan**, choose **Basic**. Click **Next**.
 
-5. **Configure the repository**
+7. **Configure the repository**
 
    On **Configure**, select `codecapsules-io/django-demo` as the repository and `main` as the branch. Leave **Run Command** blank.
 
-6. **Create the Backend capsule**
+8. **Create the Backend capsule**
 
    Click **Create Capsule**.
 
-7. **Wait for the build**
+9. **Check the build**
 
-   On the Backend Capsule **Deploy** tab, open **Builds**. The first build runs when the capsule is created.
+   On the Backend Capsule **Deploy** tab, open **Builds**. The first build is in progress or queued.
 
-8. **Connect the capsules**
+10. **Connect the capsules**
 
-   On the Backend Capsule **Config** tab, under **Data capsules**, click **View**. Click **+** next to **Connection string** to add `DATABASE_URL`. Click **Save**.
+    On the Backend Capsule **Config** tab, under **Data capsules**, click **View**. Click **+** next to **Connection string** to add `DATABASE_URL`. Click **Save**.
 
-9. **Open the application**
+11. **Open the application**
 
-   On the Backend Capsule **Details** tab, open the public URL. The Django demo loads.
+    On the Backend Capsule **Details** tab, open the public URL. The Django demo loads.
 
 ## Troubleshooting
 
 <details>
-<summary>The UI does not match these steps</summary>
+<summary>The Repository dropdown doesn't list django-demo</summary>
 
-Confirm you are signed in to the correct Team and Space, then run through the steps again from the start.
+GitHub isn't connected, or the fork isn't among the repositories you granted access to. Connect GitHub again and grant access to the fork.
+
+</details>
+
+<details>
+<summary>The Django demo doesn't load or can't reach the database</summary>
+
+The Backend capsule has no `DATABASE_URL`. On the Backend Capsule **Config** tab, add `DATABASE_URL` from the MySQL capsule connection string and click **Save**.
 
 </details>
