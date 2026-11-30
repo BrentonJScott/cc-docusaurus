@@ -32,7 +32,7 @@ Turn on an HTTP health check for a Capsule. When you finish, the health check se
 
 2. **Set the health check**
 
-   In **Capsule Parameters**, click **Edit** next to **Runtime**. Set **Health Check** to **Automatic** and **Endpoint** to `/health`. Your application must respond with HTTP status `200`–`399` on that path.
+   In **Capsule Parameters**, click **Edit** next to **Runtime**. Set **Health Check** to `Automatic` and **Endpoint** to `/health`.
 
 3. **Save the settings**
 
@@ -47,6 +47,6 @@ Turn on an HTTP health check for a Capsule. When you finish, the health check se
 <details>
 <summary>Replicas never become healthy</summary>
 
-Add a `GET /health` route that returns `200` quickly. Do not protect `/health` with application login. See [Configure a Docker Capsule](/docs/products/docker-capsule/configure) for Manual timeout settings if startup takes longer than 10 seconds.
+Add a `GET /health` route that returns `200`–`399` quickly, and do not protect it with application login. See [Configure a Docker Capsule](/docs/products/docker-capsule/configure) for Manual timeout settings if startup takes longer than 10 seconds.
 
 </details>

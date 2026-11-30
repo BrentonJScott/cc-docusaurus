@@ -12,7 +12,7 @@ import DocCardList from '@theme/DocCardList';
 
 # Configure Your Redis Database
 
-Update database settings for a Redis Capsule on the Config tab. When you finish, your saved settings are visible on the capsule.
+Update database settings for a Redis Capsule on the **Config** tab. When you finish, your saved settings are visible on the capsule.
 
 ## Prerequisites
 

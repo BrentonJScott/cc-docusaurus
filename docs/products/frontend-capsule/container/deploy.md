@@ -65,7 +65,7 @@ Confirm **Path to static content** matches the build output folder.
 </details>
 
 <details>
-<summary>The Git Repository dropdown is empty</summary>
+<summary>The **Git Repository** dropdown is empty</summary>
 
 GitHub isn't connected, or the fork isn't among the repositories you granted access to. Connect GitHub again and grant access to the fork, as described in [Configure Git for Code Capsules](/docs/shared/connect-github).
 

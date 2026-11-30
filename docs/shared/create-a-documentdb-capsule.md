@@ -29,9 +29,9 @@ Create a MongoDB-compatible DocumentDB Capsule so you have a database to configu
 
    In your Space, click **+** and select **New Capsule**.
 
-2. **Choose MongoDB Compatible**
+2. **Choose `MongoDB Compatible`**
 
-   On **Capsule Details**, select **MongoDB Compatible**, your Team, and Space. Click **Next**.
+   On **Capsule Details**, select `MongoDB Compatible`, your Team, and Space. Click **Next**.
 
 3. **Choose plan and resources**
 

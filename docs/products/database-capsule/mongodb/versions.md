@@ -1,6 +1,6 @@
 ---
 slug: "/products/database-capsule/mongodb/versions"
-title: "Supported MongoDB Versions"
+title: "MongoDB Versions Reference"
 description: >-
   Supported MongoDB major versions on Dedicated and Shared MongoDB Capsules, default provisioning, and allowed upgrade paths on Code Capsules.
 sidebar_label: Versions
@@ -16,7 +16,7 @@ Supported MongoDB major versions on Dedicated and Shared MongoDB Capsules, defau
 
 ## Overview
 
-MongoDB Capsules run on MongoDB Atlas. Major-version rules differ for **Dedicated** and **Shared** clusters. The current MongoDB server version is shown on the **Config** tab under **MongoDB Configuration**.
+Major-version rules differ for **Dedicated** and **Shared** clusters. The current MongoDB server version is shown on the **Config** tab under **MongoDB Configuration**.
 
 ## Dedicated clusters
 

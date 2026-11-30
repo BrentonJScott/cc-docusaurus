@@ -31,7 +31,7 @@ Create a MongoDB Capsule so you have a database to monitor or upgrade.
 
 2. **Choose the database type, Team, and Space**
 
-   On **Capsule Details**, choose the MongoDB database type (Dedicated or Shared), your Team, and your Space. Click **Next**.
+   On **Capsule Details**, choose the MongoDB database type (`Dedicated` or `Shared`), your Team, and your Space. Click **Next**.
 
 3. **Choose the plan and version**
 

@@ -18,7 +18,7 @@ Create a Discord bot, copy its token, and invite it to your server.
 
 <DocCardList
   items={[
-    {type: 'link', href: '/docs/shared/create-a-discord-account', label: '🛠️ A Discord account', description: 'Sign up for Discord to own the bot.'},
+    {type: 'link', href: '/docs/shared/create-a-discord-account', label: '👤 A Discord account', description: 'Sign up for Discord to own the bot.'},
     {type: 'link', href: '/docs/shared/create-a-discord-server', label: '🛠️ A Discord server', description: 'Create a server to add the bot to.'},
   ]}
 />
@@ -39,7 +39,7 @@ Create a Discord bot, copy its token, and invite it to your server.
 
 4. **Invite the bot**
 
-   On the **OAuth2** tab, under **OAuth2 URL Generator**, select the `bot` scope. Under **Bot Permissions**, select **Send Messages** and **Read Message History**. Open the **Generated URL** in your browser, choose your server, and click **Authorize**. `Echobot` appears in your server's member list.
+   On the **OAuth2** tab, under **OAuth2 URL Generator**, select the `bot` scope and, under **Bot Permissions**, select **Send Messages** and **Read Message History**. Open the **Generated URL** in your browser, choose your server, and click **Authorize**. `Echobot` appears in your server's member list.
 
 ## Troubleshooting
 

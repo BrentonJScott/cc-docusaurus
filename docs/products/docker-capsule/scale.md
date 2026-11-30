@@ -43,6 +43,6 @@ Scale your Docker Capsule on Code Capsules by adding replicas or allocating more
 <details>
 <summary>Save is disabled</summary>
 
-Some capsule types require the capsule to be on a paid plan or to be stopped before scaling storage. Check the message on the Scale tab.
+Some capsule types require the capsule to be on a paid plan or to be stopped before scaling storage. Check the message on the **Scale** tab.
 
 </details>

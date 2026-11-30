@@ -12,7 +12,7 @@ import DocCardList from '@theme/DocCardList';
 
 # Configure Your DocumentDB Database
 
-Update database settings for a DocumentDB Capsule on the Config tab. When you finish, your updated settings are saved.
+Update database settings for a DocumentDB Capsule on the **Config** tab. When you finish, your updated settings are saved.
 
 ## Prerequisites
 

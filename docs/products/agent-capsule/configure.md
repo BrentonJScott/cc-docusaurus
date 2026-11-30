@@ -42,11 +42,7 @@ Configure build settings, runtime, environment variables, and agent model settin
 
    Add or edit variables in **Environment Variables** and click **Save**.
 
-5. **Update Agent Config**
-
-   Edit **Agent Config** to change the public AI provider, model, or API-related settings. The capsule restarts with the new configuration.
-
-6. **Confirm the saved settings**
+5. **Confirm the saved settings**
 
    Reload the **Config** tab. **Capsule Parameters** and **Environment Variables** show the values you saved.
 

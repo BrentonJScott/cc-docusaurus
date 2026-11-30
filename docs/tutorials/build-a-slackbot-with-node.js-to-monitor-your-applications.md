@@ -40,7 +40,7 @@ In this part, you'll create a GitHub repository and set up a Node.js project in 
 
 1. **Create the GitHub repository**
 
-   Create a new repository on GitHub named _slackbot_, then clone it onto your computer and go into its directory.
+   Create a new repository on GitHub named `slackbot`, then clone it onto your computer and go into its directory.
 
 2. **Initialise the project**
 
@@ -90,19 +90,19 @@ In this part, you'll create the Code Capsules capsule and register the Slack app
 
 6. **Create a Backend Capsule**
 
-   In your Space, click **+** and select **New Capsule**. On **Capsule Details**, choose **Backend Capsule**, your Team, and your Space, then click **Next**. On **Plan**, choose **Basic** and click **Next**. On **Source Code**, choose your _slackbot_ repository and the `main` branch, then click **Next**. On **Build and Deploy Settings**, leave **Run Command** blank and click **Create Capsule**.
+   In your Space, click **+** and select **New Capsule**. On **Capsule Details**, choose **Backend Capsule**, your Team, and your Space, then click **Next**. On **Plan**, choose **Basic** and click **Next**. On **Source Code**, choose your `slackbot` repository and the `main` branch, then click **Next**. On **Build and Deploy Settings**, leave **Run Command** blank and click **Create Capsule**.
 
 7. **Create the Slack app**
 
-   Go to [Slack API](https://api.slack.com/apps), click **Create an app**, then **From Scratch**. Name the app (this tutorial uses _Serverbot_), choose your workspace, and click **Create App**.
+   Go to [Slack API](https://api.slack.com/apps), click **Create an app**, then **From Scratch**. Name the app (this tutorial uses `Serverbot`), choose your workspace, and click **Create App**.
 
 8. **Allow the bot to post**
 
-   Click **OAuth & Permissions** on the left panel. Under **Bot Token Scopes**, click **Add an OAuth Scope** and choose **chat:write**.
+   Click **OAuth & Permissions** on the left panel. Under **Bot Token Scopes**, click **Add an OAuth Scope** and choose `chat:write`.
 
 9. **Create the slash command**
 
-   Under **Features**, click **Slash Commands**, then **Create a new Command**. Name it _/stats_, enter the description _Returns key stats from the app_, and set **Request URL** to the **Domain** from your capsule **Details** tab followed by `/slack/command/stats`. Click **Save**.
+   Under **Features**, click **Slash Commands**, then **Create a new Command**. Name it `/stats`, enter the description `Returns key stats from the app`, and set **Request URL** to the **Domain** from your capsule **Details** tab followed by `/slack/command/stats`. Click **Save**.
 
 :::tip[Checkpoint]
 
