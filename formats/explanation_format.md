@@ -1,6 +1,6 @@
 # Explanation Format
 
-An Explanation helps the reader understand a topic: what it is, why it exists, how it works, and when to choose it. It's read away from the dashboard, so it has no steps. `FORMAT.MD` checks Explanations against this file. A doc that breaks any rule marked **must** fails the format check.
+An Explanation helps the reader understand a topic: what it is, why it exists, how it works, and when to choose it. It's read away from the dashboard, so it has no steps. `FORMAT.MD` checks Explanations against this file. A doc that breaks any rule marked **must** fails the format check. Rules without **must** are guidance for writers; the format check doesn't raise tickets for them.
 
 - **Use it for:** concepts and options, such as self-hosted deployment on your own cloud, what a workspace is, or how persistent storage keeps state.
 - **Location:** An Explanation can live in any folder inside `docs/`. The format check identifies it by its structure, not by the folder it's in.

@@ -1,6 +1,6 @@
 # How-to Guide Format
 
-A How-to guide takes a reader who already knows what they want to do to one goal, such as deploying an app or changing a setting. It's task-focused: no teaching, no background. `FORMAT.MD` checks How-to guides against this file. A guide that breaks any rule marked **must** fails the format check.
+A How-to guide takes a reader who already knows what they want to do to one goal, such as deploying an app or changing a setting. It's task-focused: no teaching, no background. `FORMAT.MD` checks How-to guides against this file. A guide that breaks any rule marked **must** fails the format check. Rules without **must** are guidance for writers; the format check doesn't raise tickets for them.
 
 - **Use it for:** deployment guides and other single-task pages.
 - **Location:** a How-to guide can live in any folder inside `docs/`. The format check identifies it by its structure, not by the folder it's in.
@@ -64,12 +64,12 @@ Older guides are often laid out as a run of task sections, such as **Setup**, **
 
 - Directly after the frontmatter, import the card list: `import DocCardList from '@theme/DocCardList';`
 - The page **must** have one `#` title.
-- Directly under the title, one or two sentences repeat the `description`. They say what the reader will see at the end, and **must** match the feature's goal in the documented features list.
+- Directly under the title, one or two sentences repeat the `description`. They say what the reader will see at the end. This is the guide's goal.
 - Nothing else goes between the title and `## Prerequisites`: no images, tips, or admonitions.
 
 ## Prerequisites
 
-- List everything the reader must have or do first that isn't part of the goal. For a guide whose goal is deploying an app, that might be an account, a fork of the demo repo, and a connected Git provider.
+- Add a card for anything the first step assumes the reader already has, such as an account, a Space, or a fork of the demo repo. Don't add cards for general tools or knowledge the steps don't name.
 - The prerequisites **must** be one `<DocCardList items={[...]} />`, with one item per prerequisite:
   - `type`: always `'link'`.
   - `href`: the shared page that explains how to do it. Shared pages have slugs starting with `/shared/`, so link them as `/docs/shared/<page>`. Never link to the live product site instead of a docs page.
@@ -88,7 +88,7 @@ Older guides are often laid out as a run of task sections, such as **Setup**, **
 - Steps contain only the actions needed to reach the goal, starting from a reader who has every prerequisite and is logged in.
 - Each step is one action or one screen. If the step happens on a page or screen with a visible name, name it in bold.
 - Steps **must not** contain images, tips, or admonitions.
-- The last step **must** end with the reader seeing the goal.
+- The last step ends with what the reader sees when the goal is reached. Whether the steps actually get there is checked in `CODE_COMPARE.md`.
 
 ## Troubleshooting
 

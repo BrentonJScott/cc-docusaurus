@@ -1,6 +1,6 @@
 # Tutorial Format
 
-A Tutorial teaches by building something. The reader follows one fixed path, sees a result at every stage, and ends with something working they built themselves. Unlike a How-to guide, it is written for a beginner and the author is responsible for every step working. It keeps explanation to a minimum and links to Explanation pages instead. `FORMAT.MD` checks Tutorials against this file. A doc that breaks any rule marked **must** fails the format check.
+A Tutorial teaches by building something. The reader follows one fixed path, sees a result at every stage, and ends with something working they built themselves. Unlike a How-to guide, it is written for a beginner and the author is responsible for every step working. It keeps explanation to a minimum and links to Explanation pages instead. `FORMAT.MD` checks Tutorials against this file. A doc that breaks any rule marked **must** fails the format check. Rules without **must** are guidance for writers; the format check doesn't raise tickets for them.
 
 - **Use it for:** "Build a…" pages that walk through a whole project.
 - **Location:** A Tutorial can live in any folder inside `docs/`. The format check identifies it by its structure, not by the folder it's in.
@@ -59,6 +59,7 @@ A Tutorial **must** have these sections, in this order:
 
 ## Prerequisites
 - **Must** be one `DocCardList`, with one card per prerequisite, linked to a page in `docs/shared/`, a How-to guide, or the site to download a tool from.
+- Add a card for anything Part 1 assumes the reader already has. Don't add cards for things a step creates, or for tools the steps don't name.
 - If the tutorial builds on a deployed app, add a card for the How-to guide that deploys it, such as `🛠️ Deployed MERN boilerplate`.
 - Name the tools the reader needs as cards, such as `💻 Node.js installed`.
 - Knowledge the reader needs has no page to link, so it goes in one sentence under the cards, such as "You also need basic knowledge of JavaScript and React."
@@ -69,11 +70,11 @@ A Tutorial **must** have these sections, in this order:
 - The steps in a part **must** be one numbered list. Each item has a bold title, a short imperative phrase, then its description and code indented under it. Don't write "Step N:".
 - Number steps from 1 across the whole tutorial, not per part. Start each part's list at the next number, such as `4.` for the first step of Part 2.
 - Show the full code the reader adds, with the file path in code format on its own line above each code block.
-- Each step **must** give the reader something to do and, where possible, something they can see happen, such as a command's output or a change in the browser.
+- Each step gives the reader something to do and, where possible, something they can see happen, such as a command's output or a change in the browser.
 - Keep explanation to one sentence at most per step, such as "This model tells MongoDB what a job looks like." For anything longer, link an Explanation page.
 - Give one path only. Don't offer alternatives, options, or "you could also…". Choose for the reader.
 - Each part **must** end with a checkpoint: a `:::tip[Checkpoint]` box after the list that says what the reader should see now, such as "Run `npm start` and open `localhost:3000`. The form shows **Title** and **Company** fields." No screenshots.
-- The last part ends with the result deployed or running where the tutorial says it will.
+- The last part ends with the result deployed or running where the tutorial says it will. Whether the steps actually get there is checked in `CODE_COMPARE.md`.
 
 ## Summary
 - Two to four sentences on what the reader built and what it now does. Don't introduce anything new.

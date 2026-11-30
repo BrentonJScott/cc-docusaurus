@@ -9,9 +9,9 @@ Reference pages and Explanations are not checked here.
 - Until the path is filled in, don't run this check. Tell the user it is blocked and stop.
 
 ## Setup
-- Sync git, then read `DOCUMENTED_FEATURES.md`.
-- Use the feature-to-doc matching from the format check.
-- Run one agent per doc. Give each agent the doc path, the feature and goal from `DOCUMENTED_FEATURES.md`, and the code repo path.
+- Sync git.
+- The doc's goal is its frontmatter `description` (for a Tutorial, its `## What you'll build` section).
+- Run one agent per doc. Give each agent the doc path, the goal, and the code repo path.
 
 ## Ground rules
 - Don't edit docs or code. Every finding becomes a ticket in a report.
@@ -41,12 +41,19 @@ Label each claim:
 
 The check fails if any claim is `mismatch` or `outdated`. Treat `not found` as a finding to confirm, not an automatic fail: raise a ticket that says what to verify.
 
+## Step 4: Check the goal is reached
+Follow the steps in order against the code, starting from a reader who has every card in `## Prerequisites`.
+
+- The check fails if a step depends on something no earlier step or prerequisite provides, or if the last step doesn't reach the goal. Raise a **Missing goal step** ticket that names the gap.
+- Only report gaps that stop the reader. Don't report steps you'd write differently.
+
 ## Tickets
 Each ticket is one piece of work someone can pick up on its own. Use these types:
 
 - **Fix mismatch**: change a value, label or step in the doc to match the code.
 - **Remove outdated**: remove a claim about something the code no longer does.
 - **Verify claim**: a `not found` claim that someone must confirm.
+- **Missing goal step**: the steps don't reach the goal from the prerequisites (Step 4).
 
 Each ticket must have:
 - **ID**: `<doc-name>-code-<n>`, for example `deploy-web-app-code-1`.
@@ -58,7 +65,7 @@ Each ticket must have:
 - **Done when**: how a reviewer can confirm the fix.
 
 ## What each code report must include
-- **Header**: run timestamp, doc file, doc type, feature and goal, code repo path, and `Code check: pass` or `Code check: fail`.
+- **Header**: run timestamp, doc file, doc type, goal, code repo path, and `Code check: pass` or `Code check: fail`.
 - **Claims list**: the numbered list from Step 1, each with its label, heading, and code reference.
 - **Tickets**: every ticket, or "None" if the doc passed.
 
