@@ -2,14 +2,17 @@
 slug: "/products/docker-capsule/deploy"
 title: "How to Deploy a Docker Capsule"
 description: >-
-  Choose Git or an existing image to deploy a Docker Capsule.
+  Deploy a Docker Capsule from a Dockerfile in Git. When you finish, the capsule is created and its first build is running on Builds.
 sidebar_label: "Deploy"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
 
 # Deploy a Docker Capsule
+
+Deploy a Docker Capsule from a Dockerfile in Git. When you finish, the capsule is created and its first build is running on **Builds**.
 
 ## Prerequisites
 
@@ -21,21 +24,31 @@ import DocCardList from '@theme/DocCardList';
   ]}
 />
 
-Choose Git or an existing image to deploy a Docker Capsule.
+## Deploy your Docker Capsule
 
-## Overview
+1. **Open the capsule wizard**
 
-Docker Capsules deploy from a **Git repository** with a `Dockerfile` or from a **public container image**.
+   Open your Space. Click **+** and select **New Capsule**.
 
-## Related
+2. **Choose Docker Capsule**
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/products/docker-capsule/git/deploy', label: '🛠️ Deploy from Git', description: 'Build from a Dockerfile in your repo.'},
-    {type: 'link', href: '/products/docker-capsule/image/deploy', label: '🛠️ Deploy from image', description: 'Pull a public container image.'},
-    {type: 'link', href: '/products/docker-capsule/index', label: '💡 Docker overview', description: 'When to use Docker Capsules.'},
-  ]}
-/>
+   Select **Docker Capsule**, your Team, and Space. Click **Next**.
+
+3. **Choose plan**
+
+   On **Plan**, select a plan. Click **Next**.
+
+4. **Select the Git source**
+
+   On **Source**, select **Git repository**, your repository, and **Branch**. Click **Next**.
+
+5. **Set the build paths**
+
+   On **Deploy**, set **Dockerfile location** and **Docker build context** if the Dockerfile is not at the repository root. Then enter **Capsule Name**.
+
+6. **Create the capsule**
+
+   Click **Create Capsule**. The capsule is created, and its first build starts on **Builds**.
 
 ## Troubleshooting
 
@@ -45,4 +58,3 @@ Docker Capsules deploy from a **Git repository** with a `Dockerfile` or from a *
 Confirm you are signed in to the correct Team and Space, then run through the steps again from the start.
 
 </details>
-

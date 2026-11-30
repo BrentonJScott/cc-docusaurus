@@ -5,6 +5,7 @@ description: >-
   Monitor your Docker Capsule on Code Capsules and track CPU, memory, network, and storage metrics for your container from the Metrics tab.
 sidebar_label: Monitor
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -19,12 +20,12 @@ View usage metrics for your Docker Capsule on the **Metrics** tab.
   items={[
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
-    {type: 'link', href: '/products/docker-capsule/git/deploy', label: '🛠️ Docker Capsule', description: 'Create the Capsule first.'},
+    {type: 'link', href: '/docs/shared/create-a-docker-capsule', label: '🛠️ Docker Capsule', description: 'Create the Capsule first.'},
   ]}
 />
 
 
-## View metrics
+## View your metrics
 
 1. **Open the Capsule**
 
@@ -33,10 +34,6 @@ View usage metrics for your Docker Capsule on the **Metrics** tab.
 2. **Open Metrics**
 
    Click the **Metrics** tab. CPU, memory, and request charts load for the capsule.
-
-3. **Confirm usage data**
-
-   Change the time range if the UI offers one. Values update for the selected period.
 
 ## Troubleshooting
 

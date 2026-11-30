@@ -5,6 +5,7 @@ description: >-
   finish, the first build is in progress on the Deploy tab Builds section.
 title: "How to Host a Next.js App"
 sidebar_label: "Next.js"
+doc_type: how-to
 doc_version: drift
 ---
 
@@ -63,6 +64,6 @@ You have not connected GitHub, or the fork is missing from the granted repositor
 <details>
 <summary>You need a static Next.js export instead of a server</summary>
 
-A Next.js static export belongs on a Frontend Capsule with static hosting. See [Deploy a Static Frontend](/products/frontend-capsule/static/deploy/).
+A Next.js static export belongs on a Frontend Capsule with static hosting. See [Deploy a Static Frontend](/docs/products/frontend-capsule/static/deploy).
 
 </details>

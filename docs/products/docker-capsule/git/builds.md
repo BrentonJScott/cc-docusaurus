@@ -2,18 +2,17 @@
 slug: "/products/docker-capsule/git/builds"
 title: "How to Build Docker Images From Git"
 description: >-
-  Build a Docker Capsule from Git on Code Capsules: manual builds, auto-deploy on push, Dockerfile path and build context, and fixing failed builds.
+  When a build is triggered, a new build of your Docker Capsule starts from your Git repository.
 sidebar_label: "Builds & Auto-deploy"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
 
 # Build and Auto-Deploy Your Dockerfile From Git
 
-When your Docker Capsule is [deployed from Git](/products/docker-capsule/git/deploy/), Code Capsules builds a new image from your repository each time a build starts, then deploys it. This page covers how builds are triggered and configured.
-
-For build history, logs, and rollback, see [Deployments](/products/docker-capsule/deployments/).
+When a build is triggered, a new build of your Docker Capsule starts from your Git repository.
 
 ## Prerequisites
 
@@ -21,65 +20,29 @@ For build history, logs, and rollback, see [Deployments](/products/docker-capsul
   items={[
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
-    {type: 'link', href: '/products/docker-capsule/git/deploy', label: '🛠️ Docker Capsule', description: 'Create the Capsule first.'},
+    {type: 'link', href: '/docs/shared/connect-a-git-provider', label: '🔌 Git provider connected', description: 'Connect the account that holds your repository.'},
+    {type: 'link', href: '/docs/shared/create-a-docker-capsule', label: '🛠️ Docker Capsule', description: 'Create the Capsule first.'},
   ]}
 />
 
 
 ## Manage your Docker builds
 
-1. **Understand the pipeline**
+1. **Enable auto-deploy**
 
-   Each build clones your branch, runs `docker build` with your Dockerfile path and context, stores the image, and deploys on success.
+   Toggle the switch in the **Auto Build & Deploy** section of the **Deploy** tab, so pushes to the linked branch start a new build.
 
 2. **Trigger a manual build**
 
-   Open **Deploy** and start a build from the dashboard when you need a rebuild without a Git push.
+   Open the **Deploy** tab, click **Build & Deploy**, then confirm. Use this when you need a rebuild without a Git push.
 
-3. **Enable auto-deploy**
+3. **Set the Docker File path**
 
-   Turn on auto-deploy so pushes to the linked branch start a new build.
+   Only when the Dockerfile is not at the repository root, set **Docker File** and **Docker Build Context** on the **Config** tab. Changing either one starts a new build.
 
-4. **Fix Dockerfile paths**
+4. **Check the build**
 
-   Set **Docker File** and **Docker Build Context** on **Config** when the Dockerfile is not at the repository root.
-
-A Git repository must be linked before you can build. Private repositories are supported when your version control account has been connected to Code Capsules.
-
-## Trigger a build
-
-### Initial build on creation
-
-When a Docker Capsule is created with a linked repository, Code Capsules automatically starts a fresh first build. No manual action is required.
-
-### Manual build
-
-1. Open the **Deploy** tab on your Docker Capsule.
-2. Click **Build & Deploy**, then confirm.
-3. Open the **Builds** tab to follow the build log.
-
-Manual builds work regardless of the **auto-deploy** setting.
-
-### Auto-deploy
-
-**Auto-deploy** controls whether Code Capsules automatically rebuilds your capsule when you push commits to the linked Git branch. It is **enabled by default**.
-
-| Setting          | Behavior                                                                |
-| ---------------- | ----------------------------------------------------------------------- |
-| **On** (default) | Each push to the linked branch triggers a new build                     |
-| **Off**          | Git pushes are ignored; trigger builds manually with **Build & Deploy** |
-
-Toggle auto-deploy with the switch in the **Auto Build & Deploy** section of the **Deploy** tab.
-
-## Repository and branch
-
-The **Capsule Source** section on the **Deploy** tab shows the linked **Repo** and **Branch**. Click **Edit** to change the repository or branch. Saving a new repository or branch starts a new build.
-
-To deploy an existing image instead, create a new Docker Capsule with **Container image** as the source. You can't change the source of an existing capsule.
-
-## Dockerfile path and build context
-
-Set the **Docker File** path and **Docker Build Context** in the **Build** part of the **Capsule Parameters** section in the **Config** tab. Changing either one starts a new build. See [Docker File](/products/docker-capsule/configure/#docker-file) and [Docker Build Context](/products/docker-capsule/configure/#docker-build-context) for examples, including monorepo layouts.
+   Open the **Builds** tab to follow the build log. The new build from your repository is in progress.
 
 ## Troubleshooting
 
@@ -93,27 +56,27 @@ Confirm a repository is linked to the capsule. Check that the linked branch exis
 <details>
 <summary>Docker build errors</summary>
 
-Read the full build log in the **Builds** tab. Verify the [Docker File](/products/docker-capsule/configure/#docker-file) path and [Docker Build Context](/products/docker-capsule/configure/#docker-build-context) in the **Config** tab. Test locally: `docker build -f <dockerfile-path> <context-path>`.
+Read the full build log in the **Builds** tab, then verify the [**Docker File**](/docs/products/docker-capsule/configure-reference/#docker-file-examples) path and [**Docker Build Context**](/docs/products/docker-capsule/configure-concepts/) in the **Config** tab. To test the build locally, run `docker build -f <dockerfile-path> <context-path>`.
 
 </details>
 
 <details>
 <summary>Missing files in build context</summary>
 
-If your Dockerfile references files outside the configured build context, the build fails. Check the [Docker Build Context](/products/docker-capsule/configure/#docker-build-context) in the **Config** tab, or move the files inside the context.
+If your Dockerfile references files outside the configured build context, the build fails. Check the [**Docker Build Context**](/docs/products/docker-capsule/configure-concepts/) in the **Config** tab, or move the files inside the context.
 
 </details>
 
 <details>
 <summary>Auto-deploy not triggering</summary>
 
-Verify [auto-deploy](#auto-deploy) has not been turned off. Confirm you pushed to the branch linked to the capsule, not a different branch. Check that no other build is already running.
+Verify **Auto Build & Deploy** is turned on in the **Deploy** tab. Confirm you pushed to the branch linked to the capsule, not a different branch.
 
 </details>
 
 <details>
 <summary>The build succeeds but the app fails at runtime</summary>
 
-See [Logs](/products/docker-capsule/logs/) and [Container requirements](/products/docker-capsule/container-requirements/).
+See [Logs](/docs/products/docker-capsule/logs/) and [Container requirements](/docs/products/docker-capsule/container-requirements/).
 
 </details>

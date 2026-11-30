@@ -5,13 +5,14 @@ description: >-
   Deploy a Docker Capsule from a Dockerfile in Git. When you finish, the first build is running on the Deploy tab Builds section.
 sidebar_label: Deploy
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
 
 # Deploy Your Dockerfile From a Git Repository
 
-Deploy from Git when Code Capsules should build your image from the repository `Dockerfile`. For a pre-built image, see [Deploy an existing image](/products/docker-capsule/image/deploy/).
+Deploy a Docker Capsule from a Dockerfile in Git. When you finish, the first build is running on the Deploy tab Builds section.
 
 ## Prerequisites
 
@@ -20,7 +21,7 @@ Deploy from Git when Code Capsules should build your image from the repository `
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
     {type: 'link', href: '/docs/shared/configure-git-for-code-capsules', label: '🔌 GitHub connected', description: 'Link GitHub so repos appear in the wizard.'},
-    {type: 'link', href: '/products/docker-capsule/container-requirements', label: '📋 Container requirements', description: 'Port, 0.0.0.0, and CMD.'},
+    {type: 'link', href: '/docs/shared/container-requirements', label: '📋 Container requirements', description: 'Port, 0.0.0.0, and CMD.'},
   ]}
 />
 
@@ -50,16 +51,12 @@ Deploy from Git when Code Capsules should build your image from the repository `
 
    Click **Create Capsule**. Code Capsules links the repo, assigns a hostname, and starts the first build on **Builds**.
 
-7. **Verify and continue**
-
-   Open the capsule URL on **Details**. Tune [Builds & Auto-deploy](/products/docker-capsule/git/builds/) and [Deployments](/products/docker-capsule/deployments/). Example tutorials: [Flask Docker App](/backend/docker/flask-docker-app/), [Docker PHP App](/backend/docker/docker-php-app/), [Docker Laravel App](/backend/docker/docker-laravel-app/), [Caddy Docker Site](/backend/docker/caddy-docker-site/).
-
 ## Troubleshooting
 
 <details>
 <summary>The build fails immediately</summary>
 
-Open **Builds** and read the log. Confirm the Dockerfile path and [container requirements](/products/docker-capsule/container-requirements/).
+Open **Builds** and read the log. Confirm the Dockerfile path and [container requirements](/docs/products/docker-capsule/container-requirements/).
 
 </details>
 

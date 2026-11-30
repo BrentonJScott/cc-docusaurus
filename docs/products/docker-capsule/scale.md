@@ -2,16 +2,17 @@
 slug: "/products/docker-capsule/scale"
 title: "How to Scale a Docker Container"
 description: >-
-  Scale your Docker Capsule on Code Capsules by adding replicas or allocating more CPU, memory, and GPU as your application traffic grows.
+  Scale your Docker Capsule by changing its CPU, RAM, storage, or replicas. When you finish, the new resources are saved and show on the Scale tab.
 sidebar_label: Scale
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
 
 # Scale your Scale
 
-Change CPU, RAM, replicas, or storage for your Docker Capsule.
+Scale your Docker Capsule by changing its CPU, RAM, storage, or replicas. When you finish, the new resources are saved and show on the Scale tab.
 
 ## Prerequisites
 
@@ -19,12 +20,12 @@ Change CPU, RAM, replicas, or storage for your Docker Capsule.
   items={[
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
-    {type: 'link', href: '/products/docker-capsule/git/deploy', label: '🛠️ Docker Capsule', description: 'Create the Capsule first.'},
+    {type: 'link', href: '/docs/shared/create-a-docker-capsule', label: '🛠️ Docker Capsule', description: 'Create the Capsule first.'},
   ]}
 />
 
 
-## Scale the Capsule
+## Scale your Capsule
 
 1. **Open Scale**
 

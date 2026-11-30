@@ -5,6 +5,7 @@ description: >-
   Deploy a public container image to a Docker Capsule. When you finish, Pull & Deploy has started the first image import on the Deploy tab.
 sidebar_label: Deploy
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -19,7 +20,7 @@ Run a public image from Docker Hub, GitHub Container Registry, or another public
   items={[
     {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
     {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
-    {type: 'link', href: '/products/docker-capsule/container-requirements', label: '📋 Container requirements', description: 'Port and listen address.'},
+    {type: 'link', href: '/docs/shared/container-requirements', label: '📋 Container requirements', description: 'Port and listen address.'},
   ]}
 />
 
@@ -49,15 +50,11 @@ Run a public image from Docker Hub, GitHub Container Registry, or another public
 
    Open **Deploy** and click **Pull & Deploy**, then confirm. Track progress on **Builds** as **Image import**.
 
-7. **Verify and manage updates**
-
-   Open the capsule URL on **Details**. Set [Network port](/products/docker-capsule/configure/#network-port) to match the image. Use [Image Updates](/products/docker-capsule/image/updates/) and [Deployments](/products/docker-capsule/deployments/) for later changes.
-
 ## Troubleshooting
 
 <details>
 <summary>Image deploy fails</summary>
 
-Confirm the registry is public and the tag exists. See [Image deploy fails](/products/docker-capsule/image/updates/#image-deploy-fails).
+Confirm the registry is public and the tag exists. See [Image deploy fails](/docs/products/docker-capsule/image/updates/).
 
 </details>

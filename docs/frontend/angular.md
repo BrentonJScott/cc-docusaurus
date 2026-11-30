@@ -6,6 +6,7 @@ description: >-
 title: "How to Host an Angular Application"
 sidebar_label: "Angular"
 doc_version: drift
+doc_type: how-to
 ---
 
 import DocCardList from '@theme/DocCardList';
