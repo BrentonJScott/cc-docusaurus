@@ -1,30 +1,28 @@
 ---
+doc_type: how-to
 slug: "/products/docker-capsule/logs"
-title: "How to View Logs for a Docker Container"
+title: "How to view logs for a Docker container"
+relates_to:
+  - repo: TODO  # needs someone with access to the code repo
+    paths:
+      - TODO
 description: >-
   View logs from your Docker Capsule on Code Capsules to monitor container output and access requests and debug issues with your running application.
 sidebar_label: Logs
 doc_version: drift
 ---
 
-import DocCardList from '@theme/DocCardList';
-
-# Logs logs
+# How to view logs for a Docker container
 
 View build, runtime, and access logs for your Docker Capsule.
 
 ## Prerequisites
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
-    {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
-    {type: 'link', href: '/products/docker-capsule/git/deploy', label: '🛠️ Docker Capsule', description: 'Create the Capsule first.'},
-  ]}
-/>
+- Code Capsules account. Sign up and open your Personal Team.
+- A Space. Create a Space to deploy into.
+- [Docker Capsule](/products/docker-capsule/git/deploy). Create the Capsule first.
 
-
-## View logs
+## Steps
 
 1. **Open the Capsule**
 
@@ -32,11 +30,15 @@ View build, runtime, and access logs for your Docker Capsule.
 
 2. **Open Logs**
 
-   Click the **Logs** tab.
+   Select the **Logs** tab.
 
 3. **Switch log streams**
 
-   Open **Capsule logs**, **Build logs**, or **Access logs** as listed. Scroll to the latest entries after a deploy.
+   Open **Capsule logs**, **Build logs**, or **Access logs** as listed.
+
+4. **Find the latest entries**
+
+   Scroll to the latest entries after a deploy.
 
 ## Troubleshooting
 

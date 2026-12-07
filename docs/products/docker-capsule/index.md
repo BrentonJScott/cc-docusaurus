@@ -1,17 +1,20 @@
 ---
+doc_type: reference
 slug: "/products/docker-capsule"
-title: "Docker Container Hosting"
+title: "Docker container hosting"
+relates_to:
+  - repo: TODO  # needs someone with access to the code repo
+    paths:
+      - TODO
 description: >-
   Run containerized apps on Code Capsules with a Docker Capsule, built from your own Dockerfile or deployed from an existing public container image.
 sidebar_label: "Docker Capsule"
 doc_version: drift
 ---
 
-import DocCardList from '@theme/DocCardList';
+# Docker container hosting
 
-# Docker Container Hosting
-
-Run containerized apps on Code Capsules with a Dockerfile in Git or a public container image.
+Run containerised apps on Code Capsules with a Dockerfile in Git or a public container image.
 
 ## Overview
 
@@ -23,7 +26,7 @@ Docker Capsules host applications you package as containers. Code Capsules handl
 | --- | --- | --- |
 | **You provide** | A Git repository with a `Dockerfile` | A public container image |
 | **Who builds it** | Code Capsules builds the image | You build and publish the image |
-| **First deploy** | Starts automatically when the capsule is created | Click **Pull & Deploy** after create |
+| **First deploy** | Starts automatically when the capsule is created | Select **Pull & Deploy** after create |
 | **Updates** | Auto-deploy on push to your branch | **Pull & Deploy** for a newer tag |
 | **Best for** | Apps built from source | CI-built or published images |
 
@@ -57,10 +60,6 @@ On the **Source** step of the wizard, select **Git repository** or **Container i
 
 ## Related
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/products/docker-capsule/git/deploy', label: '🛠️ Deploy from Git', description: 'Build from a Dockerfile.'},
-    {type: 'link', href: '/products/backend-capsule', label: '📋 Backend Capsule', description: 'Non-Docker language deploys.'},
-    {type: 'link', href: '/backend/docker', label: '📋 Docker tutorials', description: 'Step-by-step app guides.'},
-  ]}
-/>
+- [Deploy from Git](/products/docker-capsule/git/deploy). Build from a Dockerfile.
+- Backend Capsule. Non-Docker language deploys.
+- Docker tutorials. Step-by-step app guides.

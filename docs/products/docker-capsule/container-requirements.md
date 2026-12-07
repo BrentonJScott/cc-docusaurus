@@ -1,32 +1,26 @@
 ---
+doc_type: reference
 slug: "/products/docker-capsule/container-requirements"
-title: "Docker Container Runtime Requirements"
+title: "Docker container runtime requirements"
+relates_to:
+  - repo: TODO  # needs someone with access to the code repo
+    paths:
+      - TODO
 description: >-
   Make sure your container runs on a Code Capsules Docker Capsule: listen on the network port, bind to 0.0.0.0, start your app, and read the PORT variable.
 sidebar_label: "Container Requirements"
 doc_version: drift
 ---
 
-import DocCardList from '@theme/DocCardList';
-
-# Make Your Container Ready for Code Capsules
+# Docker container runtime requirements
 
 Every Docker Capsule must meet these runtime requirements whether built from Git or deployed from an image.
 
-## Prerequisites
-
-<DocCardList
-  items={[
-    {type: 'link', href: '/products/docker-capsule/git/deploy', label: '🛠️ Deploy from Git', description: 'Build from a Dockerfile.'},
-    {type: 'link', href: '/products/docker-capsule/image/deploy', label: '🛠️ Deploy from image', description: 'Use a public image.'},
-  ]}
-/>
-
-## Meet your container requirements
+## Requirements
 
 1. **Listen on the network port**
 
-   Your application must listen on the capsule [Network port](/products/docker-capsule/configure/#network-port) (default `3000`).
+   Your application must listen on the capsule [Network port](/products/docker-capsule/configure/#network-port) (default `3000`). Published images that ignore `PORT` (for example `nginx` on port `80`) need the capsule **Network port** set to match the image.
 
 2. **Bind to all interfaces**
 
@@ -36,19 +30,23 @@ Every Docker Capsule must meet these runtime requirements whether built from Git
 
    The image must define `CMD` or `ENTRYPOINT` that starts your application when the capsule runs.
 
-4. **Read PORT**
+4. **Read `PORT`**
 
    Read the `PORT` environment variable when possible so you can change the network port in **Config** without rebuilding. Node.js, Flask, and Gunicorn examples appear in this guide's history on the repository; bind with `$PORT` or `process.env.PORT` / `os.environ["PORT"]`.
 
-5. **Optional storage**
+5. **If you need durable files, bind a Storage Capsule**
 
-   Files inside the container are ephemeral. Bind a [Storage Capsule](/products/storage-capsule/deploy/) and use `PERSISTENT_STORAGE_DIR` for durable files. Published images that ignore `PORT` (for example `nginx` on port `80`) need the capsule **Network port** set to match the image.
+   Files inside the container are ephemeral. Bind a [Storage Capsule](/products/storage-capsule/deploy/).
 
-## Troubleshooting
+6. **Use `PERSISTENT_STORAGE_DIR`**
 
-<details>
-<summary>The capsule URL does not respond</summary>
+   Write durable files to the path in `PERSISTENT_STORAGE_DIR`.
+
+### The capsule URL does not respond
 
 Confirm the app binds to `0.0.0.0` and the **Network port** matches the port the process listens on. Check [Logs](/products/docker-capsule/logs/).
 
-</details>
+## Related
+
+- [Deploy from Git](/products/docker-capsule/git/deploy). Build from a Dockerfile.
+- [Deploy from image](/products/docker-capsule/image/deploy). Use a public image.
