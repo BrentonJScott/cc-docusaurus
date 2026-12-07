@@ -1,30 +1,28 @@
 ---
+doc_type: how-to
 slug: "/products/docker-capsule/deployments"
-title: "How to Manage Docker Container Deployments"
+title: "How to manage Docker container deployments"
+relates_to:
+  - repo: TODO  # needs someone with access to the code repo
+    paths:
+      - TODO
 description: >-
   Manage Docker Capsule deployments on Code Capsules: change the source, choose a deployment strategy, read build logs, and roll back to a previous build.
 sidebar_label: Deployments
 doc_version: drift
 ---
 
-import DocCardList from '@theme/DocCardList';
-
-# Manage, Roll Back, and Track Your Deployments
+# How to manage Docker container deployments
 
 Every Docker Capsule deploy creates a build, whether Code Capsules [builds your Dockerfile from Git](/products/docker-capsule/git/builds/) or [pulls an existing image](/products/docker-capsule/image/updates/). This page covers the deployment settings and build history that work the same way for both.
 
 ## Prerequisites
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
-    {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
-    {type: 'link', href: '/products/docker-capsule/git/deploy', label: '🛠️ Docker Capsule', description: 'Create the Capsule first.'},
-  ]}
-/>
+- Code Capsules account. Sign up and open your Personal Team.
+- A Space. Create a Space to deploy into.
+- [Docker Capsule](/products/docker-capsule/git/deploy). Create the Capsule first.
 
-
-## Manage your Docker deployments
+## Steps
 
 1. **Open Deploy**
 
@@ -32,7 +30,7 @@ Every Docker Capsule deploy creates a build, whether Code Capsules [builds your 
 
 2. **Change source**
 
-   Click **Edit** in **Capsule Source** to change Git repository, branch, or image reference. Saving starts a new build.
+   Select **Edit** in **Capsule Source** to change Git repository, branch, or image reference. Saving starts a new build.
 
 3. **Pick a strategy**
 
@@ -42,65 +40,63 @@ Every Docker Capsule deploy creates a build, whether Code Capsules [builds your 
 
    From build history, redeploy a previous successful build when you need to undo a release.
 
-## Deploy tab
+### Deploy tab
 
 Open the **Deploy** tab to manage your capsule's source and deployment settings.
 
-### Change the source
+#### Change the source
 
-Click **Edit** in the **Capsule Source** section to:
+Select **Edit** in the **Capsule Source** section to:
 
 - Change the repository or branch, for a capsule deployed from Git
 - Change the image reference, for a capsule deployed from a container image
 
 Saving a new source starts a new build and deploy.
 
-
-### Deployment strategy
+#### Deployment strategy
 
 The **Deployment strategy** controls how Code Capsules updates the capsule when a new build completes.
 
-| Strategy                     | Behavior                                         | Best for                                         |
+| Strategy                     | Behaviour                                        | Best for                                         |
 | ---------------------------- | ------------------------------------------------ | ------------------------------------------------ |
 | **Rolling update** (default) | New replicas start before old ones are removed   | Web applications with zero-downtime requirements |
 | **Recreate**                 | All existing replicas stop before new ones start | Apps that cannot run two versions simultaneously |
 
-Click **Edit** next to **Deployment Strategy** to change this setting. Saving does not restart or redeploy the capsule. The new strategy takes effect on the next deploy.
+Select **Edit** next to **Deployment Strategy** to change this setting. Saving does not restart or redeploy the capsule. The new strategy takes effect on the next deploy.
 
-### Recent builds
+#### Recent builds
 
-The **Builds** panel on the **Deploy** tab lists recent builds. Click **View Logs** to open build output in the **Builds** tab, or click **Deploy** on a previous successful build to roll back.
+The **Builds** panel on the **Deploy** tab lists recent builds. Select **View Logs** to open build output in the **Builds** tab, or select **Deploy** on a previous successful build to roll back.
 
 Code Capsules retains a limited number of successful builds per capsule. The **Deploy** tab shows how many successful builds are stored (for example, `3 / 5 successful builds`).
 
-
-## Build lifecycle
+### Build lifecycle
 
 | Status        | Description                                       |
 | ------------- | ------------------------------------------------- |
-| **Starting**  | Build queued and initializing                     |
+| **Starting**  | Build queued and initialising                     |
 | **Building**  | Capsule is being built                            |
 | **Succeeded** | Build completed and capsule running automatically |
 | **Failed**    | Build encountered an error — check the build log  |
 | **Cancelled** | Build was stopped before completion               |
 | **Timed out** | Build exceeded the allowed duration               |
 
-## View build logs
+### View build logs
 
 Open the **Builds** tab to view build history and logs:
 
 - Select a build from the list on the left
 - Read the full build log on the right
 
-From the **Deploy** tab, click **View Logs** on a recent build to jump to the same view.
+From the **Deploy** tab, select **View Logs** on a recent build to jump to the same view.
 
-## Roll back to a previous build
+### Roll back to a previous build
 
 To roll back:
 
 1. Open the **Deploy** tab.
 2. Find a successful build that is not currently deployed.
-3. Click **Deploy**.
+3. Select **Deploy**.
 
 Rolling back uses an existing build — it does not trigger a new build or pull. Successful deployments use your configured [deployment strategy](#deployment-strategy).
 
