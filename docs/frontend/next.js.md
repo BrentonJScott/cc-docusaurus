@@ -33,13 +33,13 @@ Deploy a server-rendered Next.js application on Code Capsules. When you finish, 
 5. Choose your Team.
 6. Choose your Space.
 7. Select **Next**.
-8. Select **Free** on **Plan**.
+8. Select **Basic**, **Standard** or **Premium** on **Plan**. Backend Capsules have no Free plan.
 9. Select **Next**.
 10. Select `codecapsules-io/demo-nextjs` as the **Git Repository** on **Configure**.
 11. Select the branch `main`.
 12. Select **Next**.
 13. Leave **Run Command** empty on **Deploy**.
-14. Select **Build & Deploy**.
+14. Select **Create Capsule**.
 15. Open **Builds** on the capsule **Deploy** tab. The first build is in progress or queued.
 
 ## Troubleshooting

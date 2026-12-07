@@ -32,9 +32,9 @@ View build, runtime, and access logs for your Docker Capsule.
 
    Select the **Logs** tab.
 
-3. **Switch log streams**
+3. **Check other log types**
 
-   Open **Capsule logs**, **Build logs**, or **Access logs** as listed.
+   For access logs, open the **Access Logs** tab. For build logs, open the **Builds** tab.
 
 4. **Find the latest entries**
 

@@ -20,7 +20,7 @@ Every Docker Capsule must meet these runtime requirements whether built from Git
 
 1. **Listen on the network port**
 
-   Your application must listen on the capsule [Network port](/products/docker-capsule/configure/#network-port) (default `3000`). Published images that ignore `PORT` (for example `nginx` on port `80`) need the capsule **Network port** set to match the image.
+   Your application must listen on the capsule [Network Port](/products/docker-capsule/configure/#network-port) (default `3000`). Published images that ignore `PORT` (for example `nginx` on port `80`) need the capsule **Network Port** set to match the image.
 
 2. **Bind to all interfaces**
 
@@ -44,7 +44,7 @@ Every Docker Capsule must meet these runtime requirements whether built from Git
 
 ### The capsule URL does not respond
 
-Confirm the app binds to `0.0.0.0` and the **Network port** matches the port the process listens on. Check [Logs](/products/docker-capsule/logs/).
+Confirm the app binds to `0.0.0.0` and the **Network Port** matches the port the process listens on. Check [Logs](/products/docker-capsule/logs/).
 
 ## Related
 
