@@ -32,7 +32,7 @@ For deploy history, logs, and rollback, see [Deployments](/products/docker-capsu
 
 2. **Change the image reference**
 
-   Edit **Capsule Source** when you need a different repository or tag.
+   Edit **Capsule Image** when you need a different repository or tag.
 
 3. **Read the deployed digest**
 
@@ -50,7 +50,7 @@ Each pull appears in the **Builds** tab as an **Image import**, with its own log
 
 ### Image source
 
-The **Capsule Source** section on the **Deploy** tab shows the **Image** and the **Deployed digest**, which identifies the exact version of the image that is running. Before the first deploy, it shows **Not deployed yet**.
+The **Capsule Image** section on the **Deploy** tab shows the **Image** and the **Deployed digest**, which identifies the exact version of the image that is running. Before the first deploy, it shows **Not deployed yet**.
 
 ### Deploy a newer version
 
@@ -66,7 +66,7 @@ If the tag now points to a newer version of the image, that version is deployed.
 
 ### Change the image
 
-1. Select **Edit** in the **Capsule Source** section of the **Deploy** tab.
+1. Select **Edit** in the **Capsule Image** section of the **Deploy** tab.
 2. Enter a new **Image reference**.
 3. Select **Save**.
 4. Confirm the change.

@@ -44,7 +44,7 @@ The capsule source and deployment strategy are managed in the **Deploy** tab —
 
 5. **Set runtime settings**
 
-   Set **Network port** and **Health Check**.
+   Set **Network Port** and **Health Check**.
 
 6. **Save runtime settings**
 

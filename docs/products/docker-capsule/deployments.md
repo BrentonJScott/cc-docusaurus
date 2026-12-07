@@ -30,7 +30,7 @@ Every Docker Capsule deploy creates a build, whether Code Capsules [builds your 
 
 2. **Change source**
 
-   Select **Edit** in **Capsule Source** to change Git repository, branch, or image reference. Saving starts a new build.
+   Select **Edit** in **Capsule Branch** (Git) or **Capsule Image** (image) to change the repository, branch or image reference. Saving starts a new build.
 
 3. **Pick a strategy**
 
@@ -46,7 +46,7 @@ Open the **Deploy** tab to manage your capsule's source and deployment settings.
 
 #### Change the source
 
-Select **Edit** in the **Capsule Source** section to:
+Select **Edit** in the **Capsule Branch** (Git) or **Capsule Image** (image) section to:
 
 - Change the repository or branch, for a capsule deployed from Git
 - Change the image reference, for a capsule deployed from a container image
