@@ -27,7 +27,7 @@ Run a public image from Docker Hub, GitHub Container Registry, or another public
 1. Open your Space.
 2. Select **+**.
 3. Select **New Capsule**.
-4. Select **Docker Capsule**.
+4. Select **Docker**.
 5. Select your Team.
 6. Select your Space.
 7. Select **Next**.
