@@ -26,7 +26,7 @@ Docker Capsules host applications you package as containers. Code Capsules handl
 | --- | --- | --- |
 | **You provide** | A Git repository with a `Dockerfile` | A public container image |
 | **Who builds it** | Code Capsules builds the image | You build and publish the image |
-| **First deploy** | Starts automatically when the capsule is created | Select **Pull & Deploy** after create |
+| **First deploy** | Starts automatically when the capsule is created | Starts automatically when the capsule is created |
 | **Updates** | Auto-deploy on push to your branch | **Pull & Deploy** for a newer tag |
 | **Best for** | Apps built from source | CI-built or published images |
 
