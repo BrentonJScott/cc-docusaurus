@@ -1,6 +1,11 @@
 ---
+doc_type: how-to
 slug: "/platform/billing/how-do-i-change-my-billing-details"
-title: "How to Change Billing Details"
+title: "How to change billing details"
+relates_to:
+  - repo: TODO
+    paths:
+      - TODO
 description: >-
   Update billing contact details on your Team. When you finish, the saved
   details match what you entered.
@@ -8,33 +13,27 @@ sidebar_label: "Change billing details"
 doc_version: drift
 ---
 
-import DocCardList from '@theme/DocCardList';
-
-# Change Billing Details
+# How to change billing details
 
 Update billing contact details on your Team. When you finish, the saved details match what you entered.
 
 ## Prerequisites
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
-  ]}
-/>
+- 👤 Code Capsules account. Sign up and open your Personal Team.
 
-## Update billing details
+## Steps
 
 1. **Open Billing**
 
-   Click **Billing** in the top navigation bar.
+   Select **Billing** in the top navigation bar.
 
 2. **Edit details**
 
-   In **Billing Details**, click **Edit**. Update name, company, address, or tax details as needed.
+   In **Billing Details**, select **Edit**. Update name, company, address, or tax details as needed.
 
 3. **Save**
 
-   Click **Save**. The **Billing Details** section shows your updated information.
+   Select **Save**. The **Billing Details** section shows your updated information.
 
 ## Troubleshooting
 

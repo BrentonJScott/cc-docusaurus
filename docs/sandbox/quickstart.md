@@ -1,14 +1,17 @@
 ---
+doc_type: explanation
 slug: "/sandbox/quickstart"
-title: "Sandbox SDK Quick Start"
+title: "Sandbox SDK quick start"
+relates_to:
+  - repo: TODO
+    paths:
+      - TODO
 description: "Install the Sandbox SDK, set your API key, and run your first command in a Firecracker microVM."
 sidebar_label: "Quick start"
 doc_version: drift
 ---
 
-import DocCardList from '@theme/DocCardList';
-
-# Quick Start
+# Sandbox SDK quick start
 
 Install a Sandbox SDK, authenticate with your API key, and run a command inside an ephemeral microVM.
 
@@ -30,10 +33,6 @@ Use sandboxes for agent tool calls, CI-style test runs, or browser automation (`
 
 ## Related
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/sandbox/typescript/api-reference', label: '📋 TypeScript API', description: 'Full SDK method reference.'},
-    {type: 'link', href: '/sandbox/python/api-reference', label: '📋 Python API', description: 'Sync and async client reference.'},
-    {type: 'link', href: '/sandbox/environments', label: '📋 Environments', description: 'Flavors and resource limits.'},
-  ]}
-/>
+- 📋 TypeScript API. Full SDK method reference.
+- 📋 Python API. Sync and async client reference.
+- 📋 Environments. Flavors and resource limits.

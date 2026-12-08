@@ -1,30 +1,28 @@
 ---
+doc_type: how-to
 slug: "/products/backend-capsule/scale"
-title: "How to Scale a Backend Application"
+title: "How to scale a backend application"
+relates_to:
+  - repo: TODO
+    paths:
+      - TODO
 description: >-
   Scale your Backend Capsule on Code Capsules by allocating more CPU and memory as your app traffic grows.
 sidebar_label: Scale
 doc_version: drift
 ---
 
-import DocCardList from '@theme/DocCardList';
-
-# Scale your Scale
+# How to scale a backend application
 
 Change CPU, RAM, replicas, or storage for your Backend Capsule.
 
 ## Prerequisites
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
-    {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
-    {type: 'link', href: '/products/backend-capsule/deploy', label: '🛠️ Backend Capsule', description: 'Create the Capsule first.'},
-  ]}
-/>
+- 👤 Code Capsules account. Sign up and open your Personal Team.
+- 📦 A Space. Create a Space to deploy into.
+- 🛠️ Backend Capsule. Create the Capsule first.
 
-
-## Scale the Capsule
+## Steps
 
 1. **Open Scale**
 
@@ -32,11 +30,11 @@ Change CPU, RAM, replicas, or storage for your Backend Capsule.
 
 2. **Edit resources**
 
-   Click **Edit**. Adjust **CPU**, **RAM**, **Storage**, or **Replicas** as offered for this capsule type.
+   Select **Edit**. Adjust **CPU**, **RAM**, **Storage**, or **Replicas** as offered for this capsule type.
 
 3. **Save**
 
-   Click **Save** and confirm. The capsule redeploys or resizes with the new resources showing on **Scale**.
+   Select **Save** and confirm. The capsule redeploys or resizes with the new resources showing on **Scale**.
 
 ## Troubleshooting
 
