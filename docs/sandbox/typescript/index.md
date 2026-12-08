@@ -1,14 +1,17 @@
 ---
+doc_type: reference
 slug: "/sandbox/typescript"
 title: "Sandbox SDK for TypeScript & Node.js"
+relates_to:
+  - repo: TODO
+    paths:
+      - TODO
 description: "The @codecapsules/sandbox TypeScript SDK for creating and managing Firecracker microVM sandboxes."
 sidebar_label: "TypeScript SDK"
 doc_version: drift
 ---
 
-import DocCardList from '@theme/DocCardList';
-
-# TypeScript SDK
+# Sandbox SDK for TypeScript & Node.js
 
 The `@codecapsules/sandbox` package is the official TypeScript client for the Sandbox API on Node.js 18+.
 
@@ -34,10 +37,6 @@ Install from npm, set `CODECAPSULES_API_KEY`, and use `Sandbox.using()` for auto
 
 ## Related
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/sandbox/typescript/api-reference', label: '📋 API reference', description: 'Methods, types, and errors.'},
-    {type: 'link', href: '/sandbox/quickstart', label: '🚀 Quick start', description: 'Run your first sandbox command.'},
-    {type: 'link', href: '/sandbox/python', label: '📋 Python SDK', description: 'Python client for the same API.'},
-  ]}
-/>
+- 📋 API reference. Methods, types, and errors.
+- 🚀 [Quick start](/docs/sandbox/quickstart). Run your first sandbox command.
+- 📋 Python SDK. Python client for the same API.

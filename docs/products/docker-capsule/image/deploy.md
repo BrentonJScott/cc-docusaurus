@@ -20,7 +20,7 @@ Run a public image from Docker Hub, GitHub Container Registry, or another public
 
 - Code Capsules account. Sign up and open your Personal Team.
 - A Space. Create a Space to deploy into.
-- [Container requirements](/products/docker-capsule/container-requirements). Port and listen address.
+- Container requirements. Port and listen address.
 
 ## Steps
 

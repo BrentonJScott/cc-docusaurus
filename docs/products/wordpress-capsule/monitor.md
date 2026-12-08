@@ -1,30 +1,28 @@
 ---
+doc_type: how-to
 slug: "/products/wordpress-capsule/monitor"
-title: "How to Monitor a WordPress Site"
+title: "How to monitor a WordPress site"
+relates_to:
+  - repo: TODO
+    paths:
+      - TODO
 description: >-
   Monitor your WordPress Capsule using built-in Prometheus metrics for nginx, PHP-FPM, and WordPress application health.
 sidebar_label: Monitor
 doc_version: drift
 ---
 
-import DocCardList from '@theme/DocCardList';
-
-# Monitor metrics
+# How to monitor a WordPress site
 
 View usage metrics for your WordPress Capsule on the **Metrics** tab.
 
 ## Prerequisites
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
-    {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
-    {type: 'link', href: '/products/wordpress-capsule/deploy', label: '🛠️ WordPress Capsule', description: 'Create the Capsule first.'},
-  ]}
-/>
+- 👤 Code Capsules account. Sign up and open your Personal Team.
+- 📦 A Space. Create a Space to deploy into.
+- 🛠️ WordPress Capsule. Create the Capsule first.
 
-
-## View metrics
+## Steps
 
 1. **Open the Capsule**
 
@@ -32,7 +30,7 @@ View usage metrics for your WordPress Capsule on the **Metrics** tab.
 
 2. **Open Metrics**
 
-   Click the **Metrics** tab. CPU, memory, and request charts load for the capsule.
+   Select the **Metrics** tab. CPU, memory, and request charts load for the capsule.
 
 3. **Confirm usage data**
 
@@ -43,6 +41,6 @@ View usage metrics for your WordPress Capsule on the **Metrics** tab.
 <details>
 <summary>Metrics show no data</summary>
 
-New capsules may need a few minutes of traffic or runtime before charts populate. Confirm the capsule is on and serving requests.
+A capsule that has just been created may need a few minutes of traffic or runtime before charts populate. Confirm the capsule is on and serving requests.
 
 </details>

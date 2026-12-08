@@ -1,15 +1,18 @@
 ---
+doc_type: reference
 slug: "/products/database-capsule/mysql/versions/upgrades"
-title: "How to Upgrade MySQL Versions"
+title: "How to upgrade MySQL versions"
+relates_to:
+  - repo: TODO
+    paths:
+      - TODO
 description: >-
   Upgrade your MySQL Capsule on Code Capsules one major version at a time. Pick the upgrade guide that matches your current and target MySQL version.
 sidebar_label: Upgrades
 doc_version: drift
 ---
 
-import DocCardList from '@theme/DocCardList';
-
-# MySQL Major Version Upgrades
+# How to upgrade MySQL versions
 
 Upgrade your MySQL Capsule one major version at a time. Pick the guide that matches your current and target MySQL version.
 
@@ -27,10 +30,6 @@ See [MySQL Versions](/products/database-capsule/mysql/versions/) for supported v
 
 ## Related
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/products/database-capsule/mysql/versions', label: '📋 MySQL versions', description: 'Supported versions and policies.'},
-    {type: 'link', href: '/products/database-capsule/mysql/configure', label: '⚙️ Configure MySQL', description: 'Connection and SQL mode settings.'},
-    {type: 'link', href: '/products/database-capsule/mysql/deploy', label: '🛠️ Deploy MySQL', description: 'Create a MySQL Capsule.'},
-  ]}
-/>
+- 📋 MySQL versions. Supported versions and policies.
+- ⚙️ Configure MySQL. Connection and SQL mode settings.
+- 🛠️ Deploy MySQL. Create a MySQL Capsule.

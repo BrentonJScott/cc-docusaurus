@@ -1,16 +1,19 @@
 ---
+doc_type: reference
 slug: "/cli/readme/commands/logout"
-description: "Remove local authentication credentials. You must log in again before running CLI commands."
-title: "Log Out With the CLI (logout command)"
+description: "Remove local authentication credentials. You must sign in again before running CLI commands."
+title: "Log out with the CLI (logout command)"
+relates_to:
+  - repo: TODO
+    paths:
+      - TODO
 sidebar_label: "logout"
 doc_version: drift
 ---
 
-import DocCardList from '@theme/DocCardList';
+# Log out with the CLI (logout command)
 
-# Log Out From Your Terminal
-
-Remove local authentication credentials. You must log in again before running CLI commands.
+Remove local authentication credentials. You must sign in again before running CLI commands.
 
 ## Overview
 
@@ -36,10 +39,6 @@ codecaps logout
 
 ## Related
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/cli/readme/commands/login', label: '🔐 login', description: 'Authenticate again after logout.'},
-    {type: 'link', href: '/cli/readme/commands/whoami', label: '🔎 whoami', description: 'Verify whether a session is active.'},
-    {type: 'link', href: '/cli/readme/commands', label: '📋 Commands', description: 'Full command list.'},
-  ]}
-/>
+- 🔐 `login`. Authenticate again after logout.
+- 🔎 `whoami`. Verify whether a session is active.
+- 📋 Commands. Full command list.

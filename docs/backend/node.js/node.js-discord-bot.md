@@ -1,47 +1,46 @@
 ---
+doc_type: how-to
 slug: "/backend/node.js/node.js-discord-bot"
-title: "How to Host a Node.js Discord Bot"
+title: "How to host a Node.js Discord bot"
+relates_to:
+  - repo: codecapsules-io/nodejs-discord-echobot
+    paths:
+      - TODO
 description: >-
   Deploy the Node.js Discord echo bot to a Backend Capsule and see it reply in Discord.
 sidebar_label: "Node.js Discord Bot"
 doc_version: drift
 ---
 
-import DocCardList from '@theme/DocCardList';
-
-# Host Your Node.js Discord Bot
+# How to host a Node.js Discord bot
 
 Deploy the Node.js Discord echo bot to a Backend Capsule and see it reply in Discord.
 
 ## Prerequisites
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
-    {type: 'link', href: '/docs/shared/fork-a-demo-repo', label: '🍴 Fork nodejs-discord-echobot', description: 'Fork codecapsules-io/nodejs-discord-echobot to your GitHub account.'},
-    {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
-    {type: 'link', href: '/docs/shared/connect-github', label: '🔌 GitHub connected', description: 'Give Code Capsules access to your nodejs-discord-echobot fork.'},
-    {type: 'link', href: '/docs/shared/create-a-discord-bot', label: '🤖 A Discord bot', description: 'Create a bot, copy its token, and add it to your server.'},
-  ]}
-/>
+- 👤 Code Capsules account. Sign up and open your Personal Team.
+- 🍴 Fork `nodejs-discord-echobot`. Fork `codecapsules-io/nodejs-discord-echobot` to your GitHub account.
+- 📦 A Space. Create a Space to deploy into.
+- 🔌 GitHub connected. Give Code Capsules access to your `nodejs-discord-echobot` fork.
+- 🤖 A Discord bot. Create a bot, copy its token, and add it to your server.
 
-## Deploy your Node.js Discord bot
+## Steps
 
 1. **Start a Backend Capsule**
 
-   In your Space, click **+** to add a new capsule.
+   In your Space, select **+** to add a new capsule.
 
 2. **Choose the capsule type, Team, and Space**
 
-   On **Capsule Details**, choose **Backend Capsule**, your Team, and your Space. Click **Next**.
+   On **Capsule Details**, choose **Backend Capsule**, your Team, and your Space. Select **Next**.
 
 3. **Choose the plan**
 
-   On **Plan**, choose **Basic**. Click **Next**.
+   On **Plan**, choose **Basic**. Select **Next**.
 
 4. **Connect the repository**
 
-   On **Source Code**, select your `nodejs-discord-echobot` fork as the **Repository** and `main` as the **Branch**. Click **Next**.
+   On **Source Code**, select your `nodejs-discord-echobot` fork as the **Repository** and `main` as the **Branch**. Select **Next**.
 
 5. **Set the run command**
 
@@ -49,11 +48,11 @@ Deploy the Node.js Discord echo bot to a Backend Capsule and see it reply in Dis
 
 6. **Create the capsule**
 
-   Click **Create Capsule**. Open the **Builds** tab and wait for the first build to finish.
+   Select **Create Capsule**. Open the **Builds** tab and wait for the first build to finish.
 
 7. **Add the bot token**
 
-   On the **Config** tab, under **Environment Variables**, add `TOKEN` with your Discord bot's token as the value. Click **Save**.
+   On the **Config** tab, under **Environment Variables**, add `TOKEN` with your Discord bot's token as the value. Select **Save**.
 
 8. **Restart the capsule**
 
