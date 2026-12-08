@@ -22,7 +22,7 @@ The source you choose decides who builds your image. With Git, Code Capsules bui
 
 ## How it works
 
-Docker Capsules deploy from a **Git repository** with a `Dockerfile` or from a **public container image**. A Git deploy starts its first build when the capsule is created. An image deploy waits until you select **Pull & Deploy**.
+Docker Capsules deploy from a **Git repository** with a `Dockerfile` or from a **public container image**. A Git deploy starts its first build when the capsule is created. An image deploy also starts its first import when the capsule is created. Select **Pull & Deploy** to pull the tag again later.
 
 To deploy either way, you need a Code Capsules account and a Space. For a Git deploy, GitHub must also be connected so your repositories appear in the wizard.
 

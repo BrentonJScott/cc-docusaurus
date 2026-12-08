@@ -30,7 +30,7 @@ View usage metrics for your Docker Capsule on the **Metrics** tab.
 
 2. **Open Metrics**
 
-   Select the **Metrics** tab. CPU, memory, and request charts load for the capsule.
+   Select the **Metrics** tab. CPU, memory, and networking charts load for the capsule.
 
 3. **Confirm usage data**
 

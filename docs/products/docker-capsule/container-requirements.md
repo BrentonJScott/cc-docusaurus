@@ -7,7 +7,7 @@ relates_to:
     paths:
       - TODO
 description: >-
-  Make sure your container runs on a Code Capsules Docker Capsule: listen on the network port, bind to 0.0.0.0, start your app, and read the PORT variable.
+  Make sure your container runs on a Code Capsules Docker Capsule: listen on the network port, bind to 0.0.0.0, start your app, and read the `PORT` variable.
 sidebar_label: "Container Requirements"
 doc_version: drift
 ---

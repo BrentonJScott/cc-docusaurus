@@ -165,6 +165,6 @@ During the bind process, Code Capsules creates a `PERSISTENT_STORAGE_DIR` enviro
 <details>
 <summary>Changes did not save</summary>
 
-Refresh the Capsule page and confirm you clicked **Save** on the correct section. Some changes start a rebuild or redeploy that takes a few minutes.
+Refresh the Capsule page and confirm you selected **Save** on the correct section. Some changes start a rebuild or redeploy that takes a few minutes.
 
 </details>
