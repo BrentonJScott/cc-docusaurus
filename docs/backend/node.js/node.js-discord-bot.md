@@ -32,7 +32,7 @@ Deploy the Node.js Discord echo bot to a Backend Capsule and see it reply in Dis
 
 2. **Choose the capsule type, Team, and Space**
 
-   On **Capsule Details**, choose **Backend Capsule**, your Team, and your Space. Select **Next**.
+   On **Capsule Details**, choose **Backend**, your Team, and your Space. Select **Next**.
 
 3. **Choose the plan**
 
@@ -40,7 +40,7 @@ Deploy the Node.js Discord echo bot to a Backend Capsule and see it reply in Dis
 
 4. **Connect the repository**
 
-   On **Source Code**, select your `nodejs-discord-echobot` fork as the **Repository** and `main` as the **Branch**. Select **Next**.
+   On **Source Code**, select your `nodejs-discord-echobot` fork as the **Git Repository** and `main` as the **Branch**. Select **Next**.
 
 5. **Set the run command**
 
@@ -48,19 +48,31 @@ Deploy the Node.js Discord echo bot to a Backend Capsule and see it reply in Dis
 
 6. **Create the capsule**
 
-   Select **Create Capsule**. Open the **Builds** tab and wait for the first build to finish.
+   Select **Create Capsule**.
 
-7. **Add the bot token**
+7. **Check the first build**
 
-   On the **Config** tab, under **Environment Variables**, add `TOKEN` with your Discord bot's token as the value. Select **Save**.
+   Open the **Builds** tab. Wait for the first build to finish.
 
-8. **Restart the capsule**
+8. **Add the bot token**
 
-   Turn the capsule's toggle off and on again, and wait for it to start.
+   On the **Config** tab, under **Environment Variables**, add `TOKEN` with your Discord bot's token as the value.
 
-9. **Chat with the bot**
+9. **Save the token**
 
-   In your Discord server, send a message in any channel the bot can see. The bot replies with the same message.
+   Select **Save**.
+
+10. **Turn the capsule off**
+
+    Turn the capsule's toggle off.
+
+11. **Turn the capsule on**
+
+    Turn the capsule's toggle on. Wait for it to start.
+
+12. **Chat with the bot**
+
+    In your Discord server, send a message in any channel the bot can see. The bot replies with the same message.
 
 ## Troubleshooting
 
