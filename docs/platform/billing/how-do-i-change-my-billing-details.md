@@ -29,9 +29,13 @@ Update billing contact details on your Team. When you finish, the saved details 
 
 2. **Edit details**
 
-   In **Billing Details**, select **Edit**. Update name, company, address, or tax details as needed.
+   In **Billing Details**, select **Edit**.
 
-3. **Save**
+3. **Update details**
+
+   Update name, company, address, or tax details as needed.
+
+4. **Save**
 
    Select **Save**. The **Billing Details** section shows your updated information.
 
