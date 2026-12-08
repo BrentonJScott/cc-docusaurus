@@ -41,7 +41,7 @@ Deploy an Angular application on Code Capsules. When you finish, the first build
 13. Select the branch `main`.
 14. Select **Next**.
 15. Set **Build Command** to `npm run build` on **Deploy**.
-16. Set **Path to static content** to the build output folder. For `codecapsules-io/demo-angular` that is `dist/ng4-complete-guide`.
+16. Set **Path to static content** to the build output folder. To find it, check `outputPath` for your project in `angular.json`, or the output folder named in the build log. For `codecapsules-io/demo-angular` that is `dist/ng4-complete-guide`.
 17. Select **Create Capsule**.
 18. Open **Builds** on the capsule **Deploy** tab. The first build is in progress or queued.
 
