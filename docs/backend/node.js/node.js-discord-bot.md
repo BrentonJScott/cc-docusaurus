@@ -30,47 +30,59 @@ Deploy the Node.js Discord echo bot to a Backend Capsule and see it reply in Dis
 
    In your Space, select **+** to add a new capsule.
 
-2. **Choose the capsule type, Team, and Space**
+2. **Choose the capsule type**
 
-   On **Capsule Details**, choose **Backend**, your Team, and your Space. Select **Next**.
+   Choose **Backend** on **Capsule Details**.
 
-3. **Choose the plan**
+3. **Choose your Team**
+
+   Choose your Team.
+
+4. **Choose your Space**
+
+   Choose your Space.
+
+5. **Select Next**
+
+   Select **Next**.
+
+6. **Choose the plan**
 
    On **Plan**, choose **Basic**. Select **Next**.
 
-4. **Connect the repository**
+7. **Connect the repository**
 
    On **Source Code**, select your `nodejs-discord-echobot` fork as the **Git Repository** and `main` as the **Branch**. Select **Next**.
 
-5. **Set the run command**
+8. **Set the run command**
 
    On **Build and Deploy Settings**, leave **Run Command** blank.
 
-6. **Create the capsule**
+9. **Create the capsule**
 
    Select **Create Capsule**.
 
-7. **Check the first build**
+10. **Check the first build**
 
    Open the **Builds** tab. Wait for the first build to finish.
 
-8. **Add the bot token**
+11. **Add the bot token**
 
    On the **Config** tab, under **Environment Variables**, add `TOKEN` with your Discord bot's token as the value.
 
-9. **Save the token**
+12. **Save the token**
 
    Select **Save**.
 
-10. **Turn the capsule off**
+13. **Turn the capsule off**
 
     Turn the capsule's toggle off.
 
-11. **Turn the capsule on**
+14. **Turn the capsule on**
 
     Turn the capsule's toggle on. Wait for it to start.
 
-12. **Chat with the bot**
+15. **Chat with the bot**
 
     In your Discord server, send a message in any channel the bot can see. The bot replies with the same message.
 
