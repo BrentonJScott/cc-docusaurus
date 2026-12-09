@@ -26,7 +26,7 @@ Update billing contact details on your Team. When you finish, the saved details 
 
 1. **Open Billing**
 
-   Select **Billing** in the top navigation bar.
+   Select **Billing** in the row of tabs under the greeting.
 
 2. **Edit details**
 
