@@ -24,15 +24,19 @@ View usage metrics for your WordPress Capsule on the **Metrics** tab.
 
 ## Steps
 
-1. **Open the Capsule**
+1. **Open the Space**
 
-   Open the Space and select the WordPress Capsule.
+   Open the Space.
 
-2. **Open Metrics**
+2. **Select the WordPress Capsule**
+
+   Select the WordPress Capsule.
+
+3. **Open Metrics**
 
    Select the **Metrics** tab. CPU, memory, and request charts load for the capsule.
 
-3. **Confirm usage data**
+4. **Confirm usage data**
 
    Change the time range if the UI offers one. Values update for the selected period.
 

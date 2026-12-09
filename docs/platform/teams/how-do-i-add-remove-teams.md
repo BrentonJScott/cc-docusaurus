@@ -23,17 +23,41 @@ Create a Team and remove it when it has no Spaces. When you finish, the Team is 
 
 ## Steps
 
-1. **Create a Team**
+1. **Open the menu**
 
-   Select the yellow **+** and select **New Team**. Enter a Team name and select **I Like It!**. The Team appears in the Teams list.
+   Select the yellow **+**.
 
-2. **Remove Spaces from the Team**
+2. **Choose New Team**
 
-   Open each Space in the Team and remove it. See [Add and remove a Space](/platform/spaces/how-do-i-add-remove-a-space/).
+   Select **New Team**.
 
-3. **Remove the Team**
+3. **Name the Team**
 
-   On the Team **Details** tab, select **Remove Team**. Confirm. The Team no longer appears in the list.
+   Enter a Team name.
+
+4. **Save the Team**
+
+   Select **I like it!**. The Team appears in the Teams list.
+
+5. **Open a Space in the Team**
+
+   Open a Space that belongs to the Team.
+
+6. **Remove the Space**
+
+   Remove the Space. See [Add and remove a Space](/platform/spaces/how-do-i-add-remove-a-space/). Repeat for each Space in the Team.
+
+7. **Open the Details tab**
+
+   Select the **Details** tab on the Team.
+
+8. **Remove the Team**
+
+   Select **Remove Team**.
+
+9. **Confirm the removal**
+
+   Confirm. The Team no longer appears in the list.
 
 ## Troubleshooting
 

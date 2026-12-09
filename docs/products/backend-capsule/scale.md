@@ -24,17 +24,29 @@ Change CPU, RAM, replicas, or storage for your Backend Capsule.
 
 ## Steps
 
-1. **Open Scale**
+1. **Open the Capsule**
 
-   Open the Capsule and select the **Scale** tab.
+   Open the Capsule.
 
-2. **Edit resources**
+2. **Open Scale**
 
-   Select **Edit**. Adjust **CPU**, **RAM**, **Storage**, or **Replicas** as offered for this capsule type.
+   Select the **Scale** tab.
 
-3. **Save**
+3. **Edit resources**
 
-   Select **Save** and confirm. The capsule redeploys or resizes with the new resources showing on **Scale**.
+   Select **Edit**.
+
+4. **Adjust resources**
+
+   Adjust **CPU**, **RAM**, **Storage**, or **Replicas** as offered for this capsule type.
+
+5. **Save**
+
+   Select **Save**.
+
+6. **Confirm the change**
+
+   Confirm. The capsule redeploys or resizes with the new resources showing on **Scale**.
 
 ## Troubleshooting
 
