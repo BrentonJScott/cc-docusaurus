@@ -45,7 +45,7 @@ Create a Team and remove it when it has no Spaces. When you finish, the Team is 
 
 6. **Remove the Space**
 
-   Remove the Space. See [Add and remove a Space](/platform/spaces/how-do-i-add-remove-a-space/). Repeat for each Space in the Team.
+   Remove the Space. Repeat for each Space in the Team.
 
 7. **Open the Details tab**
 
