@@ -11,6 +11,7 @@ description: >-
   details match what you entered.
 sidebar_label: "Change billing details"
 doc_version: drift
+last_verified: 2026-12-09
 ---
 
 # How to change billing details
