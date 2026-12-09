@@ -10,6 +10,7 @@ description: >-
   Monitor your WordPress Capsule using built-in Prometheus metrics for nginx, PHP-FPM, and WordPress application health.
 sidebar_label: Monitor
 doc_version: drift
+last_verified: 2026-12-09
 ---
 
 # How to monitor a WordPress site

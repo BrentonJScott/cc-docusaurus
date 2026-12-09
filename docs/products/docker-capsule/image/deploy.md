@@ -10,6 +10,7 @@ description: >-
   Deploy a public container image to a Docker Capsule. When you finish, the first image import has started on the Builds tab.
 sidebar_label: Deploy
 doc_version: drift
+last_verified: 2026-12-09
 ---
 
 # How to deploy an existing Docker image

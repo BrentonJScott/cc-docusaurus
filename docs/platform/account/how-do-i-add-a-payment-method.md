@@ -27,9 +27,9 @@ Add a Visa or Mastercard to your Team. When you finish, the card is listed under
 
    Select **Billing** in the top navigation bar.
 
-2. **Add a payment method**
+2. **Edit the card**
 
-   Select **Add**.
+   Select **Edit** next to **Card on File**.
 
 3. **Enter the card details**
 
