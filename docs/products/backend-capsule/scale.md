@@ -38,7 +38,7 @@ Change CPU, RAM, replicas, or storage for your Backend Capsule.
 
 4. **Adjust resources**
 
-   Adjust **CPU**, **RAM**, **Storage**, or **Replicas** as offered for this capsule type.
+   Choose a plan on the Scale screen. Each plan lists its CPU, RAM, and replicas. To set your own values, choose **Custom**, then adjust **CPU**, **RAM**, or **Replica Scale**.
 
 5. **Save**
 
