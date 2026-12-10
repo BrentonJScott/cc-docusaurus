@@ -1,7 +1,7 @@
 ---
 slug: "/platform/capsules/what-is-a-capsule"
 description: "A Capsule is the deployable unit on Code Capsules: a container for your app, database, or storage. Learn how Capsules work."
-title: "What Is a Capsule?"
+title: "What is a Capsule?"
 sidebar_label: "What Is a Capsule?"
 doc_type: explanation
 relates_to:
@@ -13,7 +13,7 @@ relates_to:
 
 import DocCardList from '@theme/DocCardList';
 
-# What Is a Capsule?
+# What is a Capsule?
 
 A Capsule is the deployable unit on Code Capsules: a container for your app, database, or storage. Learn how Capsules work.
 
@@ -33,7 +33,7 @@ When a Capsule is created, it automatically builds and deploys. The exception is
 
 ### Subdomain
 
-When a Capsule is deployed, an HTTPS subdomain is generated for it. Find the subdomain in the **Config** tab. Click the subdomain to open the link in a new tab.
+When a Capsule is deployed, an HTTPS subdomain is generated for it. Find the public URL on the **Details** page, with the **Copy public URL** button. Click the subdomain to open the link in a new tab.
 
 ## When to use it
 

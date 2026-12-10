@@ -1,7 +1,7 @@
 ---
 slug: "/products/backend-capsule/pin-runtime-version"
 description: "Pin a language runtime version for your Backend Capsule so every build uses the version you need."
-title: "How to Pin a Backend Runtime Version"
+title: "How to pin a backend runtime version"
 sidebar_label: "Pin a Runtime Version"
 doc_type: how-to
 relates_to: [] # Runtime pins are resolved at build time, platform-side. Not in codecaps-site.
@@ -9,7 +9,7 @@ relates_to: [] # Runtime pins are resolved at build time, platform-side. Not in 
 
 import DocCardList from '@theme/DocCardList';
 
-# How to Pin a Backend Runtime Version
+# How to pin a backend runtime version
 
 Pin a language runtime version for your Backend Capsule so every build uses the version you need.
 

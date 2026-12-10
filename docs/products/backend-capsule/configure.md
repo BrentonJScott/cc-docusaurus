@@ -1,7 +1,7 @@
 ---
 slug: "/products/backend-capsule/configure"
 description: "Configure a Backend Capsule in the Config tab."
-title: "How to Configure a Backend Application"
+title: "How to configure a backend application"
 sidebar_label: "Configure"
 doc_type: how-to
 relates_to:
@@ -14,7 +14,7 @@ relates_to:
 
 import DocCardList from '@theme/DocCardList';
 
-# How to Configure a Backend Application
+# How to configure a backend application
 
 Configure a Backend Capsule in the **Config** tab.
 
@@ -28,25 +28,61 @@ Configure a Backend Capsule in the **Config** tab.
 
 ## Steps
 
-1. **Edit the build settings**
+1. **Select Edit next to Build**
 
-   In the **Capsule Parameters** section, click **Edit** next to **Build**. Set **Project Path**, which defaults to `/`, or **Run Command**. Leave **Run Command** empty to use the default command for the Capsule type, or enter a custom command, such as `npm start` for Node.js. Click **Save**, then confirm. Saving rebuilds your code and deploys the result, which can take a few minutes.
+   In the **Capsule Parameters** section, select **Edit** next to **Build**.
 
-2. **Edit the runtime settings**
+2. **Set the build command**
 
-   Click **Edit** next to **Runtime**. Set **Network Port**, which defaults to `3000`. Your app must listen on this port. To set a health check, choose **Automatic** or **Manual** for **Health Check**, and enter the **Endpoint** your app responds to, such as `/health`. With **Manual**, also set **Timeout (seconds)** and **Time to First Check (seconds)**. Click **Save**, then confirm. Saving redeploys the capsule without starting a new build.
+   Set **Project Path**, which defaults to `/`, or set **Run Command**. Leave **Run Command** empty to use the default command for the Capsule type, or enter a custom command, such as `npm start` for Node.js.
 
-3. **Add environment variables**
+3. **Save the build settings**
 
-   Click **Key/Val Editor** or **Text Editor** in the top-right corner of the table. Enter the variable's **Name** and **Value**, then click **Save**. To view current values, click **show** in the top-right corner of the table.
+   Select **Save**, then confirm. Saving rebuilds your code and deploys the result, which can take a few minutes.
 
-4. **Connect a Database Capsule**
+4. **Select Edit next to Runtime**
 
-   In the **Data capsules** section, click **View** next to the Database Capsule. Click **+** next to the `Connection string` variable to create a `DATABASE_URL` environment variable in your Backend Capsule.
+   Select **Edit** next to **Runtime**.
 
-5. **Connect a Persistent Storage Capsule**
+5. **Set the network port**
 
-   Click **Bind** next to the **Persistent Storage Capsule**. Code Capsules creates a `PERSISTENT_STORAGE_DIR` environment variable that tells your Backend Capsule where to access the Persistent Storage Capsule.
+   Set **Network Port**, which defaults to `3000`. Your app must listen on this port.
+
+6. **Choose a health check type**
+
+   To set a health check, choose **Automatic** or **Manual** for **Health Check**. With **Manual**, also set **Timeout (seconds)** and **Time to First Check (seconds)**.
+
+7. **Enter the health check endpoint**
+
+   Enter the **Endpoint** your app responds to, such as `/health`.
+
+8. **Save the runtime settings**
+
+   Select **Save**, then confirm. Saving redeploys the capsule without starting a new build.
+
+9. **Select Key/Val Editor or Text Editor**
+
+   In the top-right corner of the table, select **Key/Val Editor** or **Text Editor**.
+
+10. **Enter the variable name and value**
+
+    Enter the variable's **Name** and **Value**.
+
+11. **Save the variable**
+
+    Select **Save**.
+
+12. **View current values**
+
+    To view current values, select **show** in the top-right corner of the table.
+
+13. **Connect a Database Capsule**
+
+    In the **Data capsules** section, select **View** next to the Database Capsule. Select **+** next to the `Connection string` variable to create a `DATABASE_URL` environment variable in your Backend Capsule.
+
+14. **Connect a Persistent Storage Capsule**
+
+    Select **Bind** next to the **Persistent Storage Capsule**. Code Capsules creates a `PERSISTENT_STORAGE_DIR` environment variable that tells your Backend Capsule where to access the Persistent Storage Capsule.
 
 ## Troubleshooting
 

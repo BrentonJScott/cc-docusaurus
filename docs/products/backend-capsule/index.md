@@ -3,7 +3,7 @@ slug: "/products/backend-capsule"
 description: >-
   Deploy, configure, scale, and monitor server-side applications and APIs with
   Code Capsules Backend Capsules.
-title: "Everything About Hosting Your Backend Application"
+title: "Everything about hosting your backend application"
 sidebar_label: "Backend Capsule"
 doc_type: reference
 relates_to: [] # Overview page. No code repo found in BrentonJScott/codecaps-site.
@@ -11,7 +11,7 @@ relates_to: [] # Overview page. No code repo found in BrentonJScott/codecaps-sit
 
 import DocCardList from '@theme/DocCardList';
 
-# Everything About Hosting Your Backend Application
+# Everything about hosting your backend application
 
 Deploy, configure, scale, and monitor server-side applications and APIs with Code Capsules Backend Capsules.
 

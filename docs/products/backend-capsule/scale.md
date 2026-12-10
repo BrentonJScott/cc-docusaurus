@@ -1,7 +1,7 @@
 ---
 slug: "/products/backend-capsule/scale"
 description: "Scale your Backend Capsule on Code Capsules by allocating more CPU and memory as your app traffic grows."
-title: "How to Scale a Backend Application"
+title: "How to scale a backend application"
 sidebar_label: "Scale"
 doc_type: how-to
 relates_to:
@@ -13,7 +13,7 @@ relates_to:
 
 import DocCardList from '@theme/DocCardList';
 
-# How to Scale a Backend Application
+# How to scale a backend application
 
 Scale your Backend Capsule on Code Capsules by allocating more CPU and memory as your app traffic grows.
 
@@ -33,17 +33,21 @@ Scale your Backend Capsule on Code Capsules by allocating more CPU and memory as
 
 2. **Edit the Capsule Capacity**
 
-   In the **Capsule Capacity** section, click **Edit**.
+   In the **Capsule Capacity** section, select **Edit**.
 
 3. **Choose a plan or custom resources**
 
-   Select a plan, or choose **Custom** to adjust the resources to your requirements. Click **Save**. Saving redeploys the capsule with the new resources. It doesn't start a new build.
+   Select a plan, or select **Custom** to adjust the resources to your requirements.
+
+4. **Save the changes**
+
+   Select **Save**. Saving redeploys the capsule with the new resources. It doesn't start a new build.
 
 ## Troubleshooting
 
 <details>
 <summary>I can't find the Capsule Capacity section</summary>
 
-The **Capsule Capacity** section is on the **Scale** tab of the Capsule dashboard. Open that tab, then click **Edit** in the **Capsule Capacity** section.
+The **Capsule Capacity** section is on the **Scale** tab of the Capsule dashboard. Open that tab, then select **Edit** in the **Capsule Capacity** section.
 
 </details>

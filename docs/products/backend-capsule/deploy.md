@@ -1,7 +1,7 @@
 ---
 slug: "/products/backend-capsule/deploy"
 description: "Deploy server-side applications and APIs on Code Capsules with support for Python, Node.js, Go, Java, and Docker."
-title: "How to Deploy a Backend Application"
+title: "How to deploy a backend application"
 sidebar_label: "Build and Deploy"
 doc_type: how-to
 relates_to:
@@ -13,7 +13,7 @@ relates_to:
 
 import DocCardList from '@theme/DocCardList';
 
-# How to Deploy a Backend Application
+# How to deploy a backend application
 
 Deploy server-side applications and APIs on Code Capsules with support for Python, Node.js, Go, Java, and Docker.
 

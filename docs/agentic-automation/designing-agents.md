@@ -4,7 +4,7 @@ description: >-
   How to design agents that do one thing well — choosing the right model for
   each task, defining clean boundaries, and applying microservice principles to
   AI automation.
-title: "Design Agents That Actually Work"
+title: "Design agents that actually work"
 sidebar_label: "Designing Agents"
 doc_type: explanation
 relates_to: [] # Design guidance. No code repo found in BrentonJScott/codecaps-site.
@@ -12,7 +12,7 @@ relates_to: [] # Design guidance. No code repo found in BrentonJScott/codecaps-s
 
 import DocCardList from '@theme/DocCardList';
 
-# Design Agents That Actually Work
+# Design agents that actually work
 
 How to design agents that do one thing well: choosing the right model for each task, defining clean boundaries, and applying microservice principles to AI automation.
 

@@ -1,7 +1,7 @@
 ---
 slug: "/products/backend-capsule/supported-runtimes"
 description: "See which language runtimes and versions Code Capsules Backend Capsules support, including Node.js, Python, Go, Java, Ruby, PHP, and .NET, and how to pin one."
-title: "Backend Runtimes and Versions You Can Use"
+title: "Backend runtimes and versions you can use"
 sidebar_label: "Supported Runtimes"
 doc_type: reference
 relates_to: [] # Runtime support is platform-side. No match in BrentonJScott/codecaps-site.
@@ -9,7 +9,7 @@ relates_to: [] # Runtime support is platform-side. No match in BrentonJScott/cod
 
 import DocCardList from '@theme/DocCardList';
 
-# Backend Runtimes and Versions You Can Use
+# Backend runtimes and versions you can use
 
 See which language runtimes and versions Code Capsules Backend Capsules support, including Node.js, Python, Go, Java, Ruby, PHP, and .NET, and how to pin one.
 
@@ -47,9 +47,9 @@ The table below lists each supported version line, the platform default when you
 | ---------------------- | -------------------------- | -------------------------- | -------------------------------------------------------- |
 | **Node.js**            | 18.x.x, 20.x.x, 22.x.x, 24.x.x | Latest patch on **24.x**   | `24.x.x` in `package.json`                               |
 | **Python**             | 3.10.x, 3.11.x, 3.12.x, 3.13.x | Latest patch on **3.13.x** | `3.13` in `.python-version`                              |
-| **Go**                 | 1.x                            | Latest patch on **1.25.x** | `1.25.x` via `GOOGLE_GO_VERSION`                         |
-| **Java**               | 11, 17, 21                     | Latest patch on **21**     | `21` via `GOOGLE_RUNTIME_VERSION`                        |
-| **Ruby**               | 3.1.x, 3.2.x, 3.3.x, 3.4.x     | Latest patch on **3.4.x**  | `ruby 3.4.9p0` in `Gemfile.lock`, or `3.4.9` via env var |
+| **Go**                 | 1.x                            | Latest patch on **1.25.x** | `1.25.x` using `GOOGLE_GO_VERSION`                         |
+| **Java**               | 11, 17, 21                     | Latest patch on **21**     | `21` using `GOOGLE_RUNTIME_VERSION`                        |
+| **Ruby**               | 3.1.x, 3.2.x, 3.3.x, 3.4.x     | Latest patch on **3.4.x**  | `ruby 3.4.9p0` in `Gemfile.lock`, or `3.4.9` using an env var |
 | **PHP**                | 8.1.x, 8.2.x, 8.3.x, 8.4.x     | Latest patch on **8.4.x**  | `8.4.*` in `composer.json`                               |
 | **.NET**               | 6.x, 7.x, 8.x                  | Latest patch on **8.x**    | `8.*.*` in `global.json` or env var                      |
 
