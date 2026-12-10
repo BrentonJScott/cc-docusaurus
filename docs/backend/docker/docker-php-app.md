@@ -47,21 +47,33 @@ Deploy the PHP demo app to a Docker Capsule and see it building in the Builds ta
 
 6. **Choose the plan**
 
-   On **Plan**, choose **Basic**. Select **Next**.
+   On **Plan**, choose **Basic**.
 
-7. **Connect the repository**
+7. **Select Next**
 
-   On **Source Code**, select your `demo-php-docker` fork as the **Git Repository** and `main` as the **Branch**. Select **Next**.
+   Select **Next**.
 
-8. **Set the Docker settings**
+8. **Connect the repository**
+
+   On **Source Code**, choose your `demo-php-docker` fork as the **Git Repository**.
+
+9. **Choose the branch**
+
+   Choose `main` as the **Branch**.
+
+10. **Select Next**
+
+    Select **Next**.
+
+11. **Set the Docker settings**
 
    On **Build and Deploy Settings**, leave the defaults unchanged.
 
-9. **Create the capsule**
+12. **Create the capsule**
 
    Select **Create Capsule**.
 
-10. **Check the first build**
+13. **Check the first build**
 
    Open the **Builds** tab. The first build is in progress.
 

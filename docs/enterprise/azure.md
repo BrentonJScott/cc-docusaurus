@@ -1,7 +1,12 @@
 ---
+doc_type: explanation
 slug: "/enterprise/azure"
 description: "Deploy Code Capsules on Microsoft Azure with dedicated enterprise clusters for your organisation."
 title: "Run a PaaS on Azure — Enterprise Deployment"
+relates_to:
+  - repo: TODO
+    paths:
+      - TODO
 sidebar_label: "Azure"
 doc_version: drift
 ---

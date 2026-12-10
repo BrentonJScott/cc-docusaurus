@@ -1,7 +1,12 @@
 ---
+doc_type: explanation
 slug: "/enterprise/vmware"
 description: "Deploy Code Capsules on VMware infrastructure with dedicated enterprise clusters for your organisation."
 title: "Run a PaaS on VMware — Enterprise Deployment"
+relates_to:
+  - repo: TODO
+    paths:
+      - TODO
 sidebar_label: "VMware"
 doc_version: drift
 ---

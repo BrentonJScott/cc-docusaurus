@@ -1,7 +1,12 @@
 ---
+doc_type: explanation
 slug: "/enterprise/aws"
 description: "Deploy Code Capsules on Amazon Web Services with dedicated enterprise clusters for your organisation."
 title: "Run a PaaS on AWS — Enterprise Deployment"
+relates_to:
+  - repo: TODO
+    paths:
+      - TODO
 sidebar_label: "AWS"
 doc_version: drift
 ---
