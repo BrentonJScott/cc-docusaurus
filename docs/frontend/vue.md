@@ -3,15 +3,17 @@ slug: "/frontend/vue"
 description: >-
   Host and set up auto deployments from a specified GitHub repo branch for a Vue
   application.
-title: "How to Host a Vue Application"
+title: "Host Your Vue Application in Minutes"
 sidebar_label: "Vue"
+doc_type: how-to
+relates_to: [] # Platform UI steps only. The example app is in the codecapsules-io demo-vue repo.
 ---
 
 # Host Your Vue Application in Minutes
 
 Deploy a Vue application and learn how to host frontend code on Code Capsules.
 
-## Setup
+## Prerequisites
 
 Code Capsules connects to GitHub repositories to deploy applications. To follow this guide, you'll need a [Code Capsules](https://www.codecapsules.io/) account and a [GitHub](https://github.com/) account.
 
@@ -19,7 +21,7 @@ To demonstrate how to deploy a Vue application with Code Capsules, we've provide
 
 Sign in to GitHub, and fork the example application by clicking **Fork** at the top-right of your screen and selecting your GitHub account as the destination.
 
-## Create an Account with Code Capsules
+### Create a Space
 
 Log in to your Code Capsules account and navigate to the **Spaces** tab. Once there, click the yellow `+` icon on the bottom left of the screen to add a new Space.
 
@@ -27,16 +29,13 @@ Follow the prompts, choosing your region and giving your Space a name, then clic
 
 ![Create a New Space](/gitbook-assets/get-started/space-name-1.png)
 
-
 1. Choose a Team — you can use a default **personal** Team if you're the only person working on this project, or a named Team if you're collaborating with others
 2. This should remind you of the project, for example, **customer-api** or **notetaking-app**
 3. Choose a country close to where most of your users will be
 
-## Create the Capsule
+A [Capsule](/docs/platform/capsules/what-is-a-capsule/) provides the server for hosting an application on Code Capsules.
 
-A [Capsule](/platform/capsules/what-is-a-capsule/) provides the server for hosting an application on Code Capsules.
-
-To create a new Capsule for your Space, follow the instructions below:
+## Steps
 
 1. Choose **Frontend Capsule**, your Team, and Space.
 2. Choose your payment plan.
@@ -56,4 +55,4 @@ Once the build is complete, a URL link will appear in the URL section in the **D
 
 ![Deployed App](/gitbook-assets/get-started/cc-vue-app.png)
 
-If you’d like to deploy another application in a different language or framework, take a look at our other [deployment guides](/frontend/).
+If you’d like to deploy another application in a different language or framework, take a look at our other [deployment guides](/docs/frontend/).

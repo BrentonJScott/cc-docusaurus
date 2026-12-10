@@ -3,8 +3,10 @@ slug: "/frontend/angular"
 description: >-
   Deploy an Angular application on Code Capsules with auto-deployments from a
   specified branch on your GitHub repository.
-title: "How to Host an Angular Application"
+title: "Host Your Angular Application in Minutes"
 sidebar_label: "Angular"
+doc_type: how-to
+relates_to: [] # Platform UI steps only. The example app is in the codecapsules-io demo-angular repo.
 ---
 
 # Host Your Angular Application in Minutes
@@ -13,7 +15,7 @@ Deploy an Angular application and learn how to host frontend code on Code Capsul
 
 ![Deployed App](/gitbook-assets/get-started/cc-angular-app.png)
 
-## Setup
+## Prerequisites
 
 Code Capsules connects to GitHub repositories to deploy applications. To follow this guide, you’ll need a [Code Capsules](https://www.codecapsules.io/) account and a [GitHub](https://github.com/) account.
 
@@ -21,7 +23,7 @@ To demonstrate how to deploy an Angular application with Code Capsules, we’ve 
 
 Sign in to GitHub, and fork the example application by clicking **Fork** at the top-right of your screen and selecting your GitHub account as the destination.
 
-## Create an Account with Code Capsules
+### Create an account with Code Capsules
 
 If you don’t already have an account, navigate to the [Code Capsules](https://www.codecapsules.io/) site and click the **Sign Up** button in the top right corner of the screen. Enter your details to create an account, or log in to an existing one.
 
@@ -29,9 +31,9 @@ If you’ve just signed up for an account, you’ll be directed to a welcome pag
 
 Alternatively, if you’re signing in again, click on the **Spaces** tab.
 
-Code Capsules gives every account a Personal Team by default. A Team is an environment for you to manage your Spaces and Capsules. For a better understanding of Teams, Spaces, and Capsules, take a look at [our explanation](/platform/platform/).
+Code Capsules gives every account a Personal Team by default. A Team is an environment for you to manage your Spaces and Capsules. For a better understanding of Teams, Spaces, and Capsules, take a look at [our explanation](/docs/platform/platform/).
 
-## Create a Space for Your App
+### Create a Space for your app
 
 Log in to your Code Capsules account and navigate to the **Spaces** tab. Once there, click the yellow `+` icon on the bottom left of the screen to add a new Space.
 
@@ -39,16 +41,15 @@ Follow the prompts, choosing your region and giving your Space a name, then clic
 
 ![Create a New Space](/gitbook-assets/get-started/space-name-1.png)
 
-
 1. Choose a Team — you can use a default “personal” Team if you’re the only person working on this project, or a named Team if you’re collaborating with others
 2. This should remind you of the project, for example, “customer-api” or “notetaking-app”
 3. Choose a country close to where most of your users will be
 
-## Create the Capsule
+Navigate to the Space containing your recently created Data Capsule and click the yellow `+` icon on the bottom left of the screen. Follow the instructions in the steps below to create a Frontend Capsule.
 
-A [Capsule](/platform/capsules/what-is-a-capsule/) provides the server for hosting an application on Code Capsules.
+A [Capsule](/docs/platform/capsules/what-is-a-capsule/) provides the server for hosting an application on Code Capsules.
 
-Navigate to the Space containing your recently created Data Capsule and click the yellow `+` icon on the bottom left of the screen. Follow the instructions below to create a Frontend Capsule:
+## Steps
 
 1. Choose **Frontend Capsule**, your Team, and Space.
 2. Choose your payment plan.
@@ -68,8 +69,8 @@ Once the build is complete, click the **URL** link in the **Details** tab, and y
 
 ![Deployed App](/gitbook-assets/get-started/cc-angular-app.png)
 
-If you’d like to deploy another application in a different language or framework, take a look at our other [deployment guides](/frontend/).
+If you’d like to deploy another application in a different language or framework, take a look at our other [deployment guides](/docs/frontend/).
 
 :::tip[Video Guides]
-If you prefer watching videos to reading text, check out our [Video Guides](/tutorials/video-guides/).
+If you prefer watching videos to reading text, check out our [Video Guides](/docs/tutorials/video-guides/).
 :::

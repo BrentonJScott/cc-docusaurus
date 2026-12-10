@@ -1,8 +1,10 @@
 ---
 slug: "/frontend/static-html"
 description: "Deploy a static HTML website on Code Capsules and learn how to host frontend code. A simple step-by-step guide to serving static sites in production."
-title: "How to Host a Static HTML Website"
+title: "Host Your Static HTML Website in Minutes"
 sidebar_label: "Static HTML"
+doc_type: how-to
+relates_to: [] # Platform UI steps only. The example site is in the codecapsules-io demo-html repo.
 ---
 
 # Host Your Static HTML Website in Minutes
@@ -11,7 +13,29 @@ Deploy a static HTML site and learn how to host frontend code on Code Capsules. 
 
 ![Deployed App](/gitbook-assets/get-started/cc-html-site.png)
 
-## Built with AI
+## Prerequisites
+
+Code Capsules connects to GitHub repositories to deploy applications. To follow this guide, you'll need a [Code Capsules](https://www.codecapsules.io/) account and a [GitHub](https://github.com/) account.
+
+To demonstrate how to deploy a static HTML site with Code Capsules, we've provided an example application, which you can find on the [Code Capsules GitHub repository](https://github.com/codecapsules-io/demo-html).
+
+Sign in to GitHub, and fork the example application by clicking **Fork** at the top-right of your screen and selecting your GitHub account as the destination.
+
+### Create a Space
+
+Log in to your Code Capsules account and navigate to the **Spaces** tab. Once there, click the yellow `+` icon on the bottom left of the screen to add a new Space.
+
+Follow the prompts, choosing your region and giving your Space a name, then click **Create Space**.
+
+![Create a Space](/gitbook-assets/get-started/space-name-1.png)
+
+1. Choose a Team — you can use a default **personal** Team if you're the only person working on this project, or a named Team if you're collaborating with others
+2. This should remind you of the project, for example, **customer-api** or **notetaking-app**
+3. Choose a country close to where most of your users will be
+
+A [Capsule](/docs/platform/capsules/what-is-a-capsule/) provides the server for hosting an application on Code Capsules.
+
+### Built with AI
 
 The demo site above was generated using an AI coding agent. If you're building with agents yourself, here's the prompt that produced it:
 
@@ -32,31 +56,7 @@ Design requirements:
 Keep the markup semantic and the CSS clean with custom properties.
 ```
 
-## Setup
-
-Code Capsules connects to GitHub repositories to deploy applications. To follow this guide, you'll need a [Code Capsules](https://www.codecapsules.io/) account and a [GitHub](https://github.com/) account.
-
-To demonstrate how to deploy a static HTML site with Code Capsules, we've provided an example application, which you can find on the [Code Capsules GitHub repository](https://github.com/codecapsules-io/demo-html).
-
-Sign in to GitHub, and fork the example application by clicking **Fork** at the top-right of your screen and selecting your GitHub account as the destination.
-
-## Create an Account with Code Capsules
-
-Log in to your Code Capsules account and navigate to the **Spaces** tab. Once there, click the yellow `+` icon on the bottom left of the screen to add a new Space.
-
-Follow the prompts, choosing your region and giving your Space a name, then click **Create Space**.
-
-![Create a Space](/gitbook-assets/get-started/space-name-1.png)
-
-1. Choose a Team — you can use a default **personal** Team if you're the only person working on this project, or a named Team if you're collaborating with others
-2. This should remind you of the project, for example, **customer-api** or **notetaking-app**
-3. Choose a country close to where most of your users will be
-
-## Create the Capsule
-
-A [Capsule](/platform/capsules/what-is-a-capsule/) provides the server for hosting an application on Code Capsules.
-
-To create a new Capsule for your Space, follow the instructions below:
+## Steps
 
 1. Choose **Frontend Capsule**, your Team, and Space.
 2. Choose your payment plan.
@@ -74,4 +74,4 @@ Once your application is live, you can view the build log by selecting the **Dep
 
 Once the build is complete, a URL link will appear in the URL section in the **Details** tab. Click the link, and you should see your deployed application.
 
-If you'd like to deploy another application in a different language or framework, take a look at our other [deployment guides](/frontend/).
+If you'd like to deploy another application in a different language or framework, take a look at our other [deployment guides](/docs/frontend/).
