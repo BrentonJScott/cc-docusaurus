@@ -1,52 +1,42 @@
 ---
-doc_type: how-to
 slug: "/products/backend-capsule/scale"
-title: "How to scale a backend application"
-relates_to:
-  - repo: TODO
-    paths:
-      - TODO
+title: "How to Scale a Backend Application"
 description: >-
   Scale your Backend Capsule on Code Capsules by allocating more CPU and memory as your app traffic grows.
 sidebar_label: Scale
 doc_version: drift
 ---
 
-# How to scale a backend application
+import DocCardList from '@theme/DocCardList';
+
+# Scale your Scale
 
 Change CPU, RAM, replicas, or storage for your Backend Capsule.
 
 ## Prerequisites
 
-- 👤 Code Capsules account. Sign up and open your Personal Team.
-- 📦 A Space. Create a Space to deploy into.
-- 🛠️ Backend Capsule. Create the Capsule first.
+<DocCardList
+  items={[
+    {type: 'link', href: '/docs/shared/create-an-account', label: '👤 Code Capsules account', description: 'Sign up and open your Personal Team.'},
+    {type: 'link', href: '/docs/shared/create-a-space', label: '📦 A Space', description: 'Create a Space to deploy into.'},
+    {type: 'link', href: '/products/backend-capsule/deploy', label: '🛠️ Backend Capsule', description: 'Create the Capsule first.'},
+  ]}
+/>
 
-## Steps
 
-1. **Open the Capsule**
+## Scale the Capsule
 
-   Open the Capsule.
+1. **Open Scale**
 
-2. **Open Scale**
+   Open the Capsule and select the **Scale** tab.
 
-   Select the **Scale** tab.
+2. **Edit resources**
 
-3. **Edit resources**
+   Click **Edit**. Adjust **CPU**, **RAM**, **Storage**, or **Replicas** as offered for this capsule type.
 
-   Select **Edit**.
+3. **Save**
 
-4. **Adjust resources**
-
-   Choose a plan on the Scale screen. Each plan lists its CPU, RAM, and replicas. To set your own values, choose **Custom**, then adjust **CPU**, **RAM**, or **Replica Scale**.
-
-5. **Save**
-
-   Select **Save**.
-
-6. **Confirm the change**
-
-   Confirm. The capsule redeploys or resizes with the new resources showing on **Scale**.
+   Click **Save** and confirm. The capsule redeploys or resizes with the new resources showing on **Scale**.
 
 ## Troubleshooting
 
