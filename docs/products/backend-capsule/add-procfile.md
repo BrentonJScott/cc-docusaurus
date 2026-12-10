@@ -1,19 +1,16 @@
 ---
 slug: "/products/backend-capsule/add-procfile"
-title: "Add a Procfile to a Backend Capsule"
-description: "How to add a Procfile to a Backend Capsule on Code Capsules to define which processes run and how they start. Optional, but useful for custom commands."
+title: "Add a `Procfile` to a Backend Capsule"
+description: "How to add a `Procfile` to a Backend Capsule on Code Capsules to define which processes run and how they start. Optional, but useful for custom commands."
 doc_type: how-to
-relates_to:
-  - repo: TODO
-    paths:
-      - TODO
+relates_to: [] # Procfile is not in codecaps-site. Start-command handling is platform-side.
 ---
 
 import DocCardList from '@theme/DocCardList';
 
-# Add a Procfile to a Backend Capsule
+# Add a `Procfile` to a Backend Capsule
 
-Add a Procfile to a Backend Capsule on Code Capsules to define which processes run and how they start. Optional, but useful for custom commands.
+Add a `Procfile` to a Backend Capsule on Code Capsules to define which processes run and how they start. Optional, but useful for custom commands.
 
 ## Prerequisites
 
@@ -23,9 +20,9 @@ Add a Procfile to a Backend Capsule on Code Capsules to define which processes r
   ]}
 />
 
-## Create your Procfile
+## Steps
 
-1. **Name the file Procfile**
+1. **Name the file `Procfile`**
 
    Create a plain text file named exactly `Procfile`, with an uppercase **P** and no extension, such as `.txt` or `.py`. The name is case-sensitive, so `procfile` won't work.
 
@@ -39,13 +36,13 @@ Add a Procfile to a Backend Capsule on Code Capsules to define which processes r
    web: python3 -m flask run --host=0.0.0.0 --port=$PORT
    ```
 
-3. **Place the Procfile in the root directory**
+3. **Place the `Procfile` in the root directory**
 
-   Put the Procfile in the root directory of your project. It won't work in any other location.
+   Put the `Procfile` in the root directory of your project. It won't work in any other location.
 
 4. **Commit and deploy the change**
 
-   Commit the Procfile to your repository and deploy the capsule. The Backend Capsule runs the processes you defined in the Procfile.
+   Commit the `Procfile` to your repository and deploy the capsule. The Backend Capsule runs the processes you defined in the `Procfile`.
 
 ## Troubleshooting
 

@@ -5,9 +5,9 @@ title: "How to Monitor a Backend Application"
 sidebar_label: "Monitor"
 doc_type: how-to
 relates_to:
-  - repo: TODO
+  - repo: BrentonJScott/codecaps-site
     paths:
-      - TODO
+      - src/app/features-legacy/dashboard/capsules/pages/capsule-metrics/**
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -24,7 +24,7 @@ Monitor your Backend Capsule on Code Capsules and track CPU, memory, and request
   ]}
 />
 
-## View your Capsule metrics
+## Steps
 
 1. **Open the Metrics tab**
 

@@ -1,13 +1,10 @@
 ---
 slug: "/agentic-automation"
 description: "A framework for building reliable agentic automation with git, simple code and cloud infrastructure, turning unpredictable AI into dependable automation."
-title: "Agentic Automation for Business Processes"
+title: "Automate Your Business With AI Agents"
 sidebar_label: "Agentic Automation"
 doc_type: explanation
-relates_to:
-  - repo: TODO
-    paths:
-      - TODO
+relates_to: [] # Overview page. No code repo found in BrentonJScott/codecaps-site.
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -36,7 +33,7 @@ Large language models are probabilistic. Ask the same question twice and you may
 
 The instinct is to avoid non-determinism. The insight is that you do not need to eliminate it. You need to contain it.
 
-A human employee is also non-deterministic. Businesses have been running reliably on human judgment for centuries by building *structure* around people: clear job descriptions, defined inputs and outputs, review processes, escalation paths, and audit trails. The same structure works for AI. The framework in this guide puts the non-deterministic LLM call inside a tightly defined boundary, a function that receives a structured input and must produce a structured output. The orchestration layer above it is entirely deterministic: a queue, a webhook, a state machine. The agent below it is entirely deterministic: a typed contract, a Procfile, a git repository.
+A human employee is also non-deterministic. Businesses have been running reliably on human judgment for centuries by building *structure* around people: clear job descriptions, defined inputs and outputs, review processes, escalation paths, and audit trails. The same structure works for AI. The framework in this guide puts the non-deterministic LLM call inside a tightly defined boundary, a function that receives a structured input and must produce a structured output. The orchestration layer above it is entirely deterministic: a queue, a webhook, a state machine. The agent below it is entirely deterministic: a typed contract, a `Procfile`, a git repository.
 
 The AI sits in the middle, doing the thing only AI can do, surrounded by the things that make systems reliable.
 

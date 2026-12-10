@@ -5,9 +5,11 @@ title: "How to View Logs for a Backend Application"
 sidebar_label: "Logs"
 doc_type: how-to
 relates_to:
-  - repo: TODO
+  - repo: BrentonJScott/codecaps-site
     paths:
-      - TODO
+      - src/app/features-legacy/dashboard/components/log-options/**
+      - src/app/features-legacy/dashboard/components/log-download-modal/**
+      - src/app/features-legacy/dashboard/capsules/dash-capsules-layout/**
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -24,7 +26,7 @@ View and stream logs from your Backend Capsule on Code Capsules to monitor reque
   ]}
 />
 
-## View your Capsule logs
+## Steps
 
 1. **Open the Logs tab**
 

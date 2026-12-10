@@ -5,9 +5,11 @@ title: "How to Configure a Backend Application"
 sidebar_label: "Configure"
 doc_type: how-to
 relates_to:
-  - repo: TODO
+  - repo: BrentonJScott/codecaps-site
     paths:
-      - TODO
+      - src/app/features-legacy/dashboard/capsules/components/capsule-config/**
+      - src/app/shared/legacy-components/environment-variables/**
+      - src/app/features-legacy/dashboard/capsules/components/capsule-binds/**
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -24,7 +26,7 @@ Configure a Backend Capsule in the **Config** tab.
   ]}
 />
 
-## Configure your Capsule
+## Steps
 
 1. **Edit the build settings**
 

@@ -1,13 +1,14 @@
 ---
 slug: "/platform/capsules/what-is-a-capsule"
 description: "A Capsule is the deployable unit on Code Capsules: a container for your app, database, or storage. Learn how Capsules work."
-title: "Hosting Environments (Containers) Explained"
+title: "What Is a Capsule?"
 sidebar_label: "What Is a Capsule?"
 doc_type: explanation
 relates_to:
-  - repo: TODO
+  - repo: BrentonJScott/codecaps-site
     paths:
-      - TODO
+      - src/app/features-legacy/dashboard/capsules/components/capsule-info/**
+      - src/app/features-legacy/dashboard/capsules/dash-capsules-layout/**
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -42,7 +43,9 @@ Create a Capsule for each application, database, or storage service you want to 
 
 <DocCardList
   items={[
-    {type: 'link', href: '/docs/platform/capsules/how-do-i-add-remove-stop-capsules/', label: '🛠️ Add, remove, and turn off Capsules', description: 'Create, remove, and stop a Capsule.'},
+    {type: 'link', href: '/docs/platform/capsules/add-a-capsule/', label: '🛠️ Add a Capsule', description: 'Create a Capsule from a repository and a plan.'},
+    {type: 'link', href: '/docs/platform/capsules/remove-a-capsule/', label: '🛠️ Remove a Capsule', description: 'Delete a Capsule you no longer need.'},
+    {type: 'link', href: '/docs/platform/capsules/turn-off-a-capsule/', label: '🛠️ Turn off a Capsule', description: 'Stop a Capsule to pause it or update its environment variables.'},
     {type: 'link', href: '/docs/platform/capsules/how-to-add-a-custom-domain/', label: '🛠️ Add a custom domain', description: 'Point your own domain at a Capsule.'},
     {type: 'link', href: '/docs/platform/capsules/health-checks/', label: '💡 Health checks', description: 'How Code Capsules decides which replicas get traffic.'},
   ]}

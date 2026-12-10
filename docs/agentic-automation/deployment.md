@@ -2,15 +2,12 @@
 slug: "/agentic-automation/deployment"
 description: >-
   Deploying agentic automation with Code Capsules — git as the deployment
-  primitive, the Procfile pattern, environment variables, and the capsule
+  primitive, the `Procfile` pattern, environment variables, and the capsule
   lifecycle that keeps idle agents at zero cost.
 title: "How to Deploy Business Automation Agents"
 sidebar_label: "Deployment"
 doc_type: how-to
-relates_to:
-  - repo: TODO
-    paths:
-      - TODO
+relates_to: [] # Orchestrator and agent code not found in any accessible repo.
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -27,7 +24,7 @@ Deploy a new automation agent to Code Capsules by pushing it to git, testing it 
   ]}
 />
 
-## Deploy your new agent
+## Steps
 
 1. **Write the agent**
 

@@ -4,10 +4,7 @@ description: "Pin a language runtime version for your Backend Capsule so every b
 title: "How to Pin a Backend Runtime Version"
 sidebar_label: "Pin a Runtime Version"
 doc_type: how-to
-relates_to:
-  - repo: TODO
-    paths:
-      - TODO
+relates_to: [] # Runtime pins are resolved at build time, platform-side. Not in codecaps-site.
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -24,7 +21,7 @@ Pin a language runtime version for your Backend Capsule so every build uses the 
   ]}
 />
 
-## Pin your runtime version
+## Steps
 
 1. **Pin Node.js**
 

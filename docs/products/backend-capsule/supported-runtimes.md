@@ -1,13 +1,10 @@
 ---
 slug: "/products/backend-capsule/supported-runtimes"
 description: "See which language runtimes and versions Code Capsules Backend Capsules support, including Node.js, Python, Go, Java, Ruby, PHP, and .NET, and how to pin one."
-title: "Supported Backend Runtimes and Versions"
+title: "Backend Runtimes and Versions You Can Use"
 sidebar_label: "Supported Runtimes"
 doc_type: reference
-relates_to:
-  - repo: TODO
-    paths:
-      - TODO
+relates_to: [] # Runtime support is platform-side. No match in BrentonJScott/codecaps-site.
 ---
 
 import DocCardList from '@theme/DocCardList';
