@@ -4,13 +4,10 @@ description: >-
   How to design agents that do one thing well — choosing the right model for
   each task, defining clean boundaries, and applying microservice principles to
   AI automation.
-title: "How to Design AI Agents for Business Automation"
+title: "Design Agents That Actually Work"
 sidebar_label: "Designing Agents"
 doc_type: explanation
-relates_to:
-  - repo: TODO
-    paths:
-      - TODO
+relates_to: [] # Design guidance. No code repo found in BrentonJScott/codecaps-site.
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -96,7 +93,7 @@ An agent is a process that receives a JSON payload, does work, and POSTs a JSON 
 
 This is worth stating explicitly because one of the consequences of AI-assisted development is that your team may now have agents written in Python, TypeScript, Go, and Ruby — because different team members are comfortable with different languages, and AI made all of them productive enough to ship something.
 
-This is fine. The orchestrator does not care whether the agent is a Node.js Express server or a Flask app. It sends an HTTP request and receives an HTTP response. The Procfile and the environment variables are the only interface that matters.
+This is fine. The orchestrator does not care whether the agent is a Node.js Express server or a Flask app. It sends an HTTP request and receives an HTTP response. The `Procfile` and the environment variables are the only interface that matters.
 
 What this means in practice:
 

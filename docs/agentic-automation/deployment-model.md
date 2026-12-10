@@ -2,22 +2,19 @@
 slug: "/agentic-automation/deployment-model"
 description: >-
   How agentic automation is deployed on Code Capsules — git as the deployment
-  primitive, the Procfile pattern, environment variables, and the capsule
+  primitive, the `Procfile` pattern, environment variables, and the capsule
   lifecycle that keeps idle agents at zero cost.
 title: "How Agent Deployment Works on Code Capsules"
 sidebar_label: "Deployment Model"
 doc_type: explanation
-relates_to:
-  - repo: TODO
-    paths:
-      - TODO
+relates_to: [] # Orchestrator and agent code not found in any accessible repo.
 ---
 
 import DocCardList from '@theme/DocCardList';
 
 # How Agent Deployment Works on Code Capsules
 
-Agents are deployed like any other backend service on Code Capsules: you push to git, the platform builds the app, and a Procfile tells it how to start. The infrastructure is handled by the platform, and the deployment history is handled by git.
+Agents are deployed like any other backend service on Code Capsules: you push to git, the platform builds the app, and a `Procfile` tells it how to start. The infrastructure is handled by the platform, and the deployment history is handled by git.
 
 ## Overview
 
@@ -38,7 +35,7 @@ The syntax of the agent code is irrelevant. TypeScript, Python, Go: what matters
 
 ## How it works
 
-### The Procfile pattern
+### The `Procfile` pattern
 
 Every agent and the orchestrator uses a `Procfile` to declare how the process starts:
 
@@ -46,7 +43,7 @@ Every agent and the orchestrator uses a `Procfile` to declare how the process st
 web: node dist/index.js
 ```
 
-This is the entire deployment configuration. Code Capsules reads the Procfile, starts the process on the declared port, and manages health routing, restart on crash, and log aggregation. For TypeScript projects, the build step compiles to JavaScript first with `npm run build`, and `npm start` runs `node dist/index.js`. No Docker configuration, no Kubernetes manifests, no server provisioning.
+This is the entire deployment configuration. Code Capsules reads the `Procfile`, starts the process on the declared port, and manages health routing, restart on crash, and log aggregation. For TypeScript projects, the build step compiles to JavaScript first with `npm run build`, and `npm start` runs `node dist/index.js`. No Docker configuration, no Kubernetes manifests, no server provisioning.
 
 ### Environment variables as configuration
 

@@ -4,13 +4,10 @@ description: >-
   The orchestrator and agent architecture — how an always-on orchestrator
   drives ephemeral agent capsules through structured workflows using BullMQ,
   webhooks, and the Code Capsules scale API.
-title: "The Agentic Automation Framework"
+title: "A Framework for Reliable Agents"
 sidebar_label: "The Framework"
 doc_type: explanation
-relates_to:
-  - repo: TODO
-    paths:
-      - TODO
+relates_to: [] # Orchestrator and agent code not found in any accessible repo.
 ---
 
 import DocCardList from '@theme/DocCardList';

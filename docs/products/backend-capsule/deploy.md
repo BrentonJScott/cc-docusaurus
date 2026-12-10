@@ -5,9 +5,10 @@ title: "How to Deploy a Backend Application"
 sidebar_label: "Build and Deploy"
 doc_type: how-to
 relates_to:
-  - repo: TODO
+  - repo: BrentonJScott/codecaps-site
     paths:
-      - TODO
+      - src/app/features-legacy/create-content/pages/create-backend-capsule/**
+      - src/app/features-legacy/dashboard/capsules/components/capsule-info/**
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -24,7 +25,7 @@ Deploy server-side applications and APIs on Code Capsules with support for Pytho
   ]}
 />
 
-## Deploy your backend app
+## Steps
 
 1. **Check that your language is supported**
 

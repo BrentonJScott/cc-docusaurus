@@ -5,9 +5,10 @@ title: "How to Scale a Backend Application"
 sidebar_label: "Scale"
 doc_type: how-to
 relates_to:
-  - repo: TODO
+  - repo: BrentonJScott/codecaps-site
     paths:
-      - TODO
+      - src/app/features-legacy/dashboard/capsules/components/capsule-scale/**
+      - src/app/shared/legacy-components/capsule-plan/standard-capsule-plan/**
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -24,7 +25,7 @@ Scale your Backend Capsule on Code Capsules by allocating more CPU and memory as
   ]}
 />
 
-## Scale your Capsule resources
+## Steps
 
 1. **Open the Scale tab**
 

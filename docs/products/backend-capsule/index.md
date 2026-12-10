@@ -3,13 +3,10 @@ slug: "/products/backend-capsule"
 description: >-
   Deploy, configure, scale, and monitor server-side applications and APIs with
   Code Capsules Backend Capsules.
-title: "Backend Application Hosting"
+title: "Everything About Hosting Your Backend Application"
 sidebar_label: "Backend Capsule"
 doc_type: reference
-relates_to:
-  - repo: TODO
-    paths:
-      - TODO
+relates_to: [] # Overview page. No code repo found in BrentonJScott/codecaps-site.
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -35,7 +32,7 @@ For applications with a custom `Dockerfile`, see the [Docker Capsule](/docs/prod
 | [Monitor](/docs/products/backend-capsule/monitor/) | View metrics and performance data |
 | [Logs](/docs/products/backend-capsule/logs/) | Access build and runtime logs |
 | [Alerting](/docs/products/alerting/) | Set up notifications for capsule events |
-| [Add a Procfile](/docs/products/backend-capsule/add-procfile/) | Customize the start command for your app |
+| [Add a `Procfile`](/docs/products/backend-capsule/add-procfile/) | Customize the start command for your app |
 
 ## Related
 
@@ -44,6 +41,5 @@ For applications with a custom `Dockerfile`, see the [Docker Capsule](/docs/prod
     {type: 'link', href: '/docs/products/backend-capsule/deploy/', label: '🛠️ Build and Deploy', description: 'Deploy your application step by step.'},
     {type: 'link', href: '/docs/products/backend-capsule/supported-runtimes/', label: '📋 Supported Runtimes', description: 'Check language versions and how to pin them.'},
     {type: 'link', href: '/docs/products/backend-capsule/configure/', label: '🛠️ Configure your Capsule', description: 'Set build, runtime and environment options.'},
-    {type: 'link', href: '/docs/products/docker-capsule/', label: '📦 Docker Capsule', description: 'Deploy an app with its own Dockerfile.'},
   ]}
 />

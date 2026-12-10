@@ -1,13 +1,17 @@
 ---
 slug: "/platform/capsules/health-checks"
-title: "How to Configure Health Checks"
+title: "Health Checks"
 description: "Use a health check so Code Capsules only sends traffic to replicas that can serve it, and restarts replicas that stop responding."
 sidebar_label: "Health checks"
 doc_type: explanation
 relates_to:
-  - repo: TODO
+  # Probe behaviour is platform-side and is not in this repo.
+  - repo: BrentonJScott/codecaps-site
     paths:
-      - TODO
+      - src/app/features-legacy/dashboard/capsules/components/capsule-config/**
+      - src/app/features-legacy/dashboard/capsules/components/wordpress-config/**
+      - src/app/features/dashboard/capsules/pages/dash-capsule-settings-deployment/**
+      - src/app/data/capsule/models/rollout-config.ts
 ---
 
 import DocCardList from '@theme/DocCardList';

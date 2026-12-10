@@ -1,17 +1,19 @@
 ---
 slug: "/platform/capsules/dns-and-url-reference"
-title: "DNS and URL Terms Reference"
+title: "DNS and URL terms reference"
 description: "Definitions of URL parts and DNS and web protocol terms used when you add a custom domain to a Capsule."
 doc_type: reference
 relates_to:
-  - repo: TODO
+  # DNS behaviour is platform-side and is not in this repo.
+  - repo: BrentonJScott/codecaps-site
     paths:
-      - TODO
+      - src/app/features-legacy/dashboard/pages/dash-domains/**
+      - src/app/features-legacy/dashboard/components/domain-route-details/**
 ---
 
 import DocCardList from '@theme/DocCardList';
 
-# DNS and URL Terms Reference
+# DNS and URL terms reference
 
 Definitions of URL parts and DNS and web protocol terms used when you add a custom domain to a Capsule.
 
@@ -24,7 +26,7 @@ These terms apply when you configure a custom domain for a Capsule. A root domai
 | Term | Meaning | Example |
 | --- | --- | --- |
 | **URL** | A web address used to locate a resource on the internet. | `https://www.example.com` |
-| **Subdomain** | The part of a URL before the main domain name, often used to organize services or sections. | `www`, `hr` |
+| **Subdomain** | The part of a URL before the main domain name, often used to organise services or sections. | `www`, `hr` |
 | **Second-level domain (SLD)** | The core name of the domain, between the subdomain and the TLD. | `example` |
 | **Top-level domain (TLD)** | The final part of the domain name. It often indicates a purpose or location. | `.com`, `.org`, `.co.za` |
 | **Root domain** | The SLD and TLD together, without any subdomain. | `example.com` |
