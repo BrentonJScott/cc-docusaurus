@@ -17,7 +17,7 @@ Add a custom domain or subdomain to a Capsule on Code Capsules. Configure DNS A 
 
 You need a custom domain you own, such as `example.com`, and access to its DNS settings at your domain registrar. For the URL and DNS terms used here, see the [DNS and URL Terms Reference](/docs/platform/capsules/dns-and-url-reference/).
 
-## Add a custom domain
+## Steps
 
 1. **Open the Domains tab**
 
