@@ -1,6 +1,6 @@
 ---
 slug: "/products/backend-capsule/add-procfile"
-title: "Add a `Procfile` to a Backend Capsule"
+title: "Add a `Procfile` to a backend Capsule"
 description: "How to add a `Procfile` to a Backend Capsule on Code Capsules to define which processes run and how they start. Optional, but useful for custom commands."
 doc_type: how-to
 relates_to: [] # Procfile is not in codecaps-site. Start-command handling is platform-side.
@@ -8,7 +8,7 @@ relates_to: [] # Procfile is not in codecaps-site. Start-command handling is pla
 
 import DocCardList from '@theme/DocCardList';
 
-# Add a `Procfile` to a Backend Capsule
+# Add a `Procfile` to a backend Capsule
 
 Add a `Procfile` to a Backend Capsule on Code Capsules to define which processes run and how they start. Optional, but useful for custom commands.
 

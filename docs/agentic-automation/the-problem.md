@@ -1,6 +1,6 @@
 ---
 slug: "/agentic-automation/the-problem"
-title: "The Problem with Business Automation at Scale"
+title: "The problem with business automation at scale"
 description: >-
   Why no-code automation tools, monolithic scripts, and naive LLM integrations
   break under the weight of real business complexity — and what the failure
@@ -11,7 +11,7 @@ relates_to: [] # Conceptual page. No code repo found in BrentonJScott/codecaps-s
 
 import DocCardList from '@theme/DocCardList';
 
-# The Problem with Business Automation at Scale
+# The problem with business automation at scale
 
 Why no-code automation tools, monolithic scripts, and naive LLM integrations break under the weight of real business complexity, and what the failure modes look like.
 

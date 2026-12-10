@@ -4,7 +4,7 @@ description: >-
   How agentic automation is deployed on Code Capsules — git as the deployment
   primitive, the `Procfile` pattern, environment variables, and the capsule
   lifecycle that keeps idle agents at zero cost.
-title: "How Agent Deployment Works on Code Capsules"
+title: "How agent deployment works on Code Capsules"
 sidebar_label: "Deployment Model"
 doc_type: explanation
 relates_to: [] # Orchestrator and agent code not found in any accessible repo.
@@ -12,7 +12,7 @@ relates_to: [] # Orchestrator and agent code not found in any accessible repo.
 
 import DocCardList from '@theme/DocCardList';
 
-# How Agent Deployment Works on Code Capsules
+# How agent deployment works on Code Capsules
 
 Agents are deployed like any other backend service on Code Capsules: you push to git, the platform builds the app, and a `Procfile` tells it how to start. The infrastructure is handled by the platform, and the deployment history is handled by git.
 

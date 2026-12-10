@@ -1,6 +1,6 @@
 ---
 slug: "/platform/capsules/health-checks"
-title: "Health Checks"
+title: "Health checks"
 description: "Use a health check so Code Capsules only sends traffic to replicas that can serve it, and restarts replicas that stop responding."
 sidebar_label: "Health checks"
 doc_type: explanation
@@ -16,7 +16,7 @@ relates_to:
 
 import DocCardList from '@theme/DocCardList';
 
-# Health Checks
+# Health checks
 
 Use a health check so Code Capsules only sends traffic to replicas that can serve it, and restarts replicas that stop responding.
 
@@ -50,7 +50,7 @@ High availability needs two things:
 
 With both, when one replica fails its checks, Code Capsules stops sending it traffic, the other replicas serve your users, and the failing replica is restarted. A single replica with a health check still recovers and deploys without errors, but while it is failing or restarting, nothing else can serve users. For high availability, use a health check with at least two replicas.
 
-We recommend a health check for every Capsule that serves HTTP traffic. **Automatic** with a simple `/health` endpoint is enough for most applications.
+A health check is recommended for every Capsule that serves HTTP traffic. **Automatic** with a simple `/health` endpoint is enough for most applications.
 
 ## How it works
 

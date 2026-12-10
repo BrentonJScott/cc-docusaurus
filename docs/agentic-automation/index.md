@@ -1,7 +1,7 @@
 ---
 slug: "/agentic-automation"
 description: "A framework for building reliable agentic automation with git, simple code and cloud infrastructure, turning unpredictable AI into dependable automation."
-title: "Automate Your Business With AI Agents"
+title: "Automate your business with AI agents"
 sidebar_label: "Agentic Automation"
 doc_type: explanation
 relates_to: [] # Overview page. No code repo found in BrentonJScott/codecaps-site.
@@ -9,7 +9,7 @@ relates_to: [] # Overview page. No code repo found in BrentonJScott/codecaps-sit
 
 import DocCardList from '@theme/DocCardList';
 
-# Automate Your Business With AI Agents
+# Automate your business with AI agents
 
 A framework for building reliable agentic automation with git, simple code and cloud infrastructure, turning unpredictable AI into dependable automation.
 
@@ -25,7 +25,7 @@ That is remarkable. It is also dangerous, if you let it be. When everyone can wr
 
 ### The core ideas
 
-This guide is built around three ideas that we believe are foundational to building agentic automation that actually works in production.
+This guide is built around three ideas that are considered foundational to building agentic automation that actually works in production.
 
 #### 1. Determinism through undeterministic means
 

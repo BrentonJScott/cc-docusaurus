@@ -4,7 +4,7 @@ description: >-
   The orchestrator and agent architecture — how an always-on orchestrator
   drives ephemeral agent capsules through structured workflows using BullMQ,
   webhooks, and the Code Capsules scale API.
-title: "A Framework for Reliable Agents"
+title: "A framework for reliable agents"
 sidebar_label: "The Framework"
 doc_type: explanation
 relates_to: [] # Orchestrator and agent code not found in any accessible repo.
@@ -12,7 +12,7 @@ relates_to: [] # Orchestrator and agent code not found in any accessible repo.
 
 import DocCardList from '@theme/DocCardList';
 
-# A Framework for Reliable Agents
+# A framework for reliable agents
 
 The orchestrator and agent architecture: how an always-on orchestrator drives ephemeral agent capsules through structured workflows using BullMQ, webhooks, and the Code Capsules scale API.
 
@@ -37,8 +37,8 @@ Concretely, the orchestrator:
 - Stores **workflow definitions** — ordered sequences of agent steps with cron schedules
 - Uses **BullMQ** to fire scheduled workflows reliably, with retry logic and deduplication
 - Calls the **Code Capsules API** to wake an agent capsule when it has work to do
-- Waits for the agent to report healthy, then sends it the job via a REST call
-- Receives results via a **webhook** when the agent finishes
+- Waits for the agent to report healthy, then sends it the job through a REST call
+- Receives results through a **webhook** when the agent finishes
 - Scales the agent capsule back to zero and advances to the next step — or marks the run complete
 
 The orchestrator has no knowledge of what any agent does internally. It only knows the contract: what to send, what to expect back.
@@ -50,7 +50,7 @@ An agent is a capsule that sleeps at zero replicas until the orchestrator wakes 
 An agent:
 
 - Implements a standard REST API contract (`GET /health`, `GET /status`, `POST /run`)
-- Accepts an `AgentRunRequest` and returns an `AgentRunResult` via webhook
+- Accepts an `AgentRunRequest` and returns an `AgentRunResult` through webhook
 - Contains all the logic for one specific task — and nothing else
 - Can be written in any language, use any model, call any API
 - Costs nothing when it is not running

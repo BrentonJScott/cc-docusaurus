@@ -1,7 +1,7 @@
 ---
 slug: "/products/backend-capsule/logs"
 description: "View and stream logs from your Backend Capsule on Code Capsules to monitor requests, debug errors, and track your app in production."
-title: "How to View Logs for a Backend Application"
+title: "How to view logs for a backend application"
 sidebar_label: "Logs"
 doc_type: how-to
 relates_to:
@@ -14,7 +14,7 @@ relates_to:
 
 import DocCardList from '@theme/DocCardList';
 
-# How to View Logs for a Backend Application
+# How to view logs for a backend application
 
 View and stream logs from your Backend Capsule on Code Capsules to monitor requests, debug errors, and track your app in production.
 
@@ -32,15 +32,15 @@ View and stream logs from your Backend Capsule on Code Capsules to monitor reque
 
    On your Backend Capsule's page, open the **Logs** tab to view the Capsule's system logs.
 
-2. **Open the Access Logs tab**
+2. **Open the Access tab**
 
-   For Capsules that serve web traffic, open the **Access Logs** tab to view HTTP request logs.
+   For Capsules that serve web traffic, open the **Access** tab to view HTTP request logs.
 
 ## Troubleshooting
 
 <details>
-<summary>I can't find the Access Logs tab</summary>
+<summary>I can't find the Access tab</summary>
 
-The **Access Logs** tab appears only for Capsules that serve web traffic. For other Capsules, use the **Logs** tab to view system logs.
+The **Access** tab appears only for Capsules that serve web traffic. For other Capsules, use the **Logs** tab to view system logs.
 
 </details>

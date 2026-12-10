@@ -1,7 +1,7 @@
 ---
 slug: "/products/backend-capsule/monitor"
 description: "Monitor your Backend Capsule on Code Capsules and track CPU, memory, and request metrics for your app from the Metrics tab."
-title: "How to Monitor a Backend Application"
+title: "How to monitor a backend application"
 sidebar_label: "Monitor"
 doc_type: how-to
 relates_to:
@@ -12,7 +12,7 @@ relates_to:
 
 import DocCardList from '@theme/DocCardList';
 
-# How to Monitor a Backend Application
+# How to monitor a backend application
 
 Monitor your Backend Capsule on Code Capsules and track CPU, memory, and request metrics for your app from the Metrics tab.
 

@@ -24,35 +24,31 @@ You need a custom domain you own, such as `example.com`, and access to its DNS s
 
    The **Domains** tab contains all information about a Capsule's domain, including the option to add a custom domain. Each Capsule can route to only one root domain.
 
-2. **Select the + button**
+2. **Select Add Custom Domain**
 
-   Select the yellow **+** button in the top-right corner of the dashboard.
+   On the **Domains** page, select **Add Custom Domain**.
 
 3. **Save the static IP address**
 
    Copy and save the **Static IP address**.
 
-4. **Select Add Custom Domain**
+4. **Enter your root domain**
 
-   Select **Add Custom Domain**.
+   Enter your root domain in the domain name field, for example `example.com`. Do not include a subdomain.
 
-5. **Enter your root domain**
+5. **Select Add Domain**
 
-   Enter your root domain in the **Domain Name** field, for example `example.com`. Do not include a subdomain.
+   Select **Add Domain**.
 
-6. **Select Create Domain**
-
-   Select **Create Domain**.
-
-7. **Sign in to your registrar**
+6. **Sign in to your registrar**
 
    Sign in to your domain registrar's dashboard.
 
-8. **Find the DNS settings**
+7. **Find the DNS settings**
 
    Find the DNS settings for your custom domain.
 
-9. **Create an A record**
+8. **Create an A record**
 
    Add an A record that points to the static IP address you saved:
 
@@ -62,31 +58,27 @@ You need a custom domain you own, such as `example.com`, and access to its DNS s
 
    Here, `@` refers to your root domain, and `provided-IP-Address` is the static IP address from Code Capsules. Consult your registrar's documentation for how to add A records.
 
-10. **Select the + button**
+9. **Select Add Custom Domain**
 
-    Make sure your custom domain has an A record pointing to your application first. Each application supports a maximum of five subdomains. Wildcard subdomains are not supported. Select the yellow **+** button in the top-right corner of the dashboard.
+   Make sure your custom domain has an A record pointing to your application first. Each application supports a maximum of five subdomains. Wildcard subdomains are not supported. On the **Domains** page, select **Add Custom Domain**.
 
-11. **Select Add Custom Domain**
+10. **Enter the subdomain**
 
-    Select **Add Custom Domain**.
+    Enter the subdomain in the domain name field.
 
-12. **Enter the subdomain**
+11. **Select Add Domain**
 
-    Enter the subdomain in the **Domain Name** field.
+    Select **Add Domain**.
 
-13. **Select Create Domain**
-
-    Select **Create Domain**.
-
-14. **Sign in to your registrar**
+12. **Sign in to your registrar**
 
     Sign in to your domain registrar's dashboard.
 
-15. **Find the DNS settings**
+13. **Find the DNS settings**
 
     Find the DNS settings for your domain.
 
-16. **Create a CNAME record**
+14. **Create a CNAME record**
 
     Add a CNAME record for the subdomain:
 
@@ -96,11 +88,11 @@ You need a custom domain you own, such as `example.com`, and access to its DNS s
 
     Here, `subdomain` is the subdomain you added, such as `app` or `www`, and `your-root-domain` is the root domain with the A record. You need a separate CNAME record for each subdomain.
 
-17. **Open the Domains tab**
+15. **Open the Domains tab**
 
     Go to the Capsule's **Domains** tab. All associated domains and subdomains are listed in the right-hand panel.
 
-18. **Remove the domain or subdomain**
+16. **Remove the domain or subdomain**
 
     Select the trash can icon next to the domain or subdomain you want to remove. Removing a domain does not update or delete its DNS records. If you removed a root domain, update its A record at your registrar. If you removed a subdomain, delete its CNAME record.
 
