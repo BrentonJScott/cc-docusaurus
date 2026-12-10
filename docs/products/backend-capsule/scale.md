@@ -3,18 +3,46 @@ slug: "/products/backend-capsule/scale"
 description: "Scale your Backend Capsule on Code Capsules by allocating more CPU and memory as your app traffic grows."
 title: "How to Scale a Backend Application"
 sidebar_label: "Scale"
+doc_type: how-to
+relates_to:
+  - repo: TODO
+    paths:
+      - TODO
 ---
 
-# Scale Your Backend Application Without Downtime
+import DocCardList from '@theme/DocCardList';
 
-You can allocate more resources to a Capsule as your application's traffic and computational needs change.
+# How to Scale a Backend Application
 
-View the scaling options available for your Capsule in the **Scale** tab of the Capsule dashboard. To adjust the allocated resources, click **Edit** in the **Capsule Capacity** section.
+Scale your Backend Capsule on Code Capsules by allocating more CPU and memory as your app traffic grows.
 
-![Scale a Capsule](/gitbook-assets/products/backend-capsule/scale/backend-scale-edit.png)
+## Prerequisites
 
-Select a plan, or choose **Custom** to adjust resources to your requirements, then click **Save**.
+<DocCardList
+  items={[
+    {type: 'link', href: '/docs/products/backend-capsule/deploy/', label: '🛠️ A deployed backend app', description: 'Deploy your application as a Backend Capsule first.'},
+  ]}
+/>
 
-Saving redeploys the capsule with the new resources. It does not start a new build.
+## Scale your Capsule resources
 
-![Configure Capsule Capacity](/gitbook-assets/products/backend-capsule/scale/backend-scale-custom.png)
+1. **Open the Scale tab**
+
+   On the Capsule dashboard, open the **Scale** tab to view the scaling options for your Capsule.
+
+2. **Edit the Capsule Capacity**
+
+   In the **Capsule Capacity** section, click **Edit**.
+
+3. **Choose a plan or custom resources**
+
+   Select a plan, or choose **Custom** to adjust the resources to your requirements. Click **Save**. Saving redeploys the capsule with the new resources. It doesn't start a new build.
+
+## Troubleshooting
+
+<details>
+<summary>I can't find the Capsule Capacity section</summary>
+
+The **Capsule Capacity** section is on the **Scale** tab of the Capsule dashboard. Open that tab, then click **Edit** in the **Capsule Capacity** section.
+
+</details>
