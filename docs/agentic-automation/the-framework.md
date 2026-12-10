@@ -6,17 +6,30 @@ description: >-
   webhooks, and the Code Capsules scale API.
 title: "The Agentic Automation Framework"
 sidebar_label: "The Framework"
+doc_type: explanation
+relates_to:
+  - repo: TODO
+    paths:
+      - TODO
 ---
+
+import DocCardList from '@theme/DocCardList';
 
 # A Framework for Reliable Agents
 
-The architecture has two moving parts: an **orchestrator** and one or more **agents**. Understanding the relationship between them — and why they are separated — is the foundation of everything else.
+The orchestrator and agent architecture: how an always-on orchestrator drives ephemeral agent capsules through structured workflows using BullMQ, webhooks, and the Code Capsules scale API.
 
----
+## Overview
 
-## The two roles
+The architecture has two moving parts: an **orchestrator** and one or more **agents**. The orchestrator is the only component that runs continuously. Each agent is a capsule that sleeps at zero replicas until the orchestrator wakes it.
 
-### The orchestrator
+## Why it matters
+
+### The two roles
+
+Understanding the relationship between the orchestrator and the agents, and why they are separated, is the foundation of everything else.
+
+#### The orchestrator
 
 The orchestrator is the only component that runs continuously. It has one job: to know what needs to happen, in what order, and to make sure it happens.
 
@@ -33,7 +46,7 @@ Concretely, the orchestrator:
 
 The orchestrator has no knowledge of what any agent does internally. It only knows the contract: what to send, what to expect back.
 
-### An agent
+#### An agent
 
 An agent is a capsule that sleeps at zero replicas until the orchestrator wakes it. It receives a single structured job, executes it, POSTs the result back, and exits.
 
@@ -47,9 +60,9 @@ An agent:
 
 The agent is entirely ignorant of the orchestrator's implementation. It receives structured input, does its work, and reports structured output to whatever URL it was given. It does not need to know about BullMQ, about other agents, or about what comes before or after it in the workflow.
 
----
+## How it works
 
-## The workflow lifecycle
+### The workflow lifecycle
 
 Here is the full sequence for a scheduled workflow — for example, a weekly SEO audit that runs every Monday morning.
 
@@ -96,9 +109,7 @@ Monday 09:00 UTC
 
 The agent capsule runs for only as long as the job takes. Between Monday mornings, it does not exist. It costs nothing.
 
----
-
-## The typed contract
+### The typed contract
 
 Every agent in the system speaks the same language. The `AgentRunRequest` and `AgentRunResult` types are fixed and shared. This is not a convention — it is the structural guarantee that makes the orchestrator model-agnostic.
 
@@ -131,9 +142,7 @@ The `output` field is the only part that varies between agents. Its contents are
 
 This has a useful consequence for multi-step workflows: each step's output is stored by the orchestrator and merged into the `input` field for the next step. By the time step three runs, its `input` contains the combined output of steps one and two. Agents further down the chain have access to everything that came before, without any agent needing to know about any other agent.
 
----
-
-## Multi-step workflows
+### Multi-step workflows
 
 The real power of the framework becomes visible when a workflow has more than one step. Consider an extended SEO workflow:
 
@@ -149,9 +158,7 @@ If step 2 fails, the orchestrator marks the run as failed and scales everything 
 
 This is fault isolation. Not just for the failure case — for the success case too. You can update the analysis agent without touching the fetcher or the notifier. You can test the notifier in isolation by posting a fake step 2 output to it. You can swap the notifier for a different delivery mechanism without anyone else knowing.
 
----
-
-## State management
+### State management
 
 The orchestrator uses Redis to track workflow run state. Each run is stored under a key with a seven-day TTL:
 
@@ -172,9 +179,7 @@ The orchestrator uses Redis to track workflow run state. Each run is stored unde
 
 The `GET /runs/:runId` endpoint on the orchestrator exposes this state. You can check the current status of any run, inspect the output of each step, and see exactly where a failure occurred — without tailing logs.
 
----
-
-## What the orchestrator does not do
+### What the orchestrator does not do
 
 It is worth being explicit about what the orchestrator does *not* contain:
 
@@ -185,3 +190,18 @@ It is worth being explicit about what the orchestrator does *not* contain:
 - No knowledge of what any agent does internally
 
 The moment business logic starts appearing in the orchestrator, the architecture is degrading. The orchestrator is infrastructure, not application code. Keep it that way.
+
+## When to use it
+
+Use this architecture for workflows that have several steps, run on a schedule or on demand, and need state, retries, or a clear record of where a failure occurred. Each agent costs nothing while idle, so the approach suits systems with many agents that each run for minutes per week. For how the costs and capsule lifecycle work in practice, see [How Agent Deployment Works](/docs/agentic-automation/deployment-model/).
+
+## Related
+
+<DocCardList
+  items={[
+    {type: 'link', href: '/docs/agentic-automation/the-problem/', label: '💡 The Problem', description: 'The failures this architecture addresses.'},
+    {type: 'link', href: '/docs/agentic-automation/designing-agents/', label: '💡 Designing Agents', description: 'How to draw agent boundaries.'},
+    {type: 'link', href: '/docs/agentic-automation/deployment/', label: '🛠️ Deploy a new agent', description: 'Deploy an agent from git to a running capsule.'},
+    {type: 'link', href: '/docs/agentic-automation/deployment-model/', label: '💡 Deployment Model', description: 'How agents are deployed and scaled.'},
+  ]}
+/>

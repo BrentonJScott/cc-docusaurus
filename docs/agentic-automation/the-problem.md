@@ -5,19 +5,44 @@ description: >-
   Why no-code automation tools, monolithic scripts, and naive LLM integrations
   break under the weight of real business complexity — and what the failure
   modes look like.
+doc_type: explanation
+relates_to:
+  - repo: TODO
+    paths:
+      - TODO
 ---
+
+import DocCardList from '@theme/DocCardList';
 
 # The Problem with Business Automation at Scale
 
-Most businesses start automating in the same way. Someone discovers Zapier or Make, wires up a few triggers and actions, and within an afternoon they have eliminated a tedious manual task. It feels like a superpower. It *is* a superpower — for simple, stable, linear workflows.
+Why no-code automation tools, monolithic scripts, and naive LLM integrations break under the weight of real business complexity, and what the failure modes look like.
 
-Then the business grows. The workflows get more complex. The edge cases multiply. The team changes. And slowly, quietly, the automation layer becomes one of the most brittle and least understood parts of the entire operation.
+## Overview
 
-This is not a criticism of any particular tool. It is a description of a structural problem that shows up regardless of what tool you use — unless you design around it from the start.
+Most businesses start automating with a no-code tool, then move to a custom script, then add LLM calls. Each step works for a while and then fails in a predictable way. The failures are structural. They do not come from one tool or one model.
 
----
+## Why it matters
 
-## The no-code ceiling
+Most businesses start automating in the same way. Someone discovers Zapier or Make, wires up a few triggers and actions, and within an afternoon they have eliminated a tedious manual task. It feels like a superpower, and for simple, stable, linear workflows it is one.
+
+Then the business grows. The workflows get more complex. The edge cases multiply. The team changes. Slowly, the automation layer becomes one of the most brittle and least understood parts of the operation. This is not a criticism of any particular tool. It is a description of a structural problem that shows up regardless of what tool you use, unless you design around it from the start.
+
+What the failure actually looks like:
+
+A weekly analytics report workflow stops sending emails. Nobody notices for three weeks because the failure is silent. Investigation reveals that an upstream API changed its response format six weeks ago, the script started failing on week two, and the three weeks of missing reports cannot be reconstructed because there was no state tracking.
+
+A customer onboarding automation sends duplicate welcome emails to 200 customers because a retry loop did not check whether the first attempt had already succeeded. There is no idempotency key because nobody thought to add one.
+
+An LLM-powered data enrichment job runs for four hours before timing out, having processed 60% of the records. Re-running it processes everything again. There is no checkpoint system because checkpointing was going to be added "later."
+
+A junior developer updates the prompt in a data classification agent without realising it affects a downstream reporting workflow that had been calibrated around the old output format. The reports are wrong for a quarter before anyone notices.
+
+These failures share a common thread: **they are not failures of the individual tools or models. They are failures of architecture.** The components work. The system does not, because there was no system — only components.
+
+## How it works
+
+### The no-code ceiling
 
 No-code automation tools are genuinely excellent for what they are designed to do: connect well-defined SaaS APIs with minimal engineering effort. The problem is not the tools. It is what happens as requirements evolve.
 
@@ -29,9 +54,7 @@ No-code automation tools are genuinely excellent for what they are designed to d
 
 **Cost unpredictability at volume.** Per-task pricing models work fine at low volume. At the scale where automation is providing real business value — thousands or tens of thousands of runs per month — the pricing often becomes the argument for building something custom.
 
----
-
-## The monolith problem
+### The monolith problem
 
 The next phase is usually a custom script. A developer writes a Python or Node.js file that does everything: fetches the data, transforms it, calls the API, sends the notification. It runs on a cron job somewhere. It works.
 
@@ -43,9 +66,7 @@ The deeper problem is that as the script grows — and it always grows — it be
 
 This is the monolith problem that microservice architecture was invented to solve. The same problem exists in automation, and the same solution applies.
 
----
-
-## The naive LLM integration
+### The naive LLM integration
 
 When developers first add LLM calls to automation workflows, the usual pattern is to drop an API call into the existing code. The script fetches some data, passes it to an LLM, gets a response back as a string, and proceeds.
 
@@ -61,25 +82,9 @@ This works in demos. In production, several things break.
 
 **No separation of concerns.** When data fetching, LLM reasoning, and output delivery are all tangled together in one function, none of them can be tested, replaced, or scaled independently.
 
----
+## When to use it
 
-## What the failure actually looks like
-
-These are not theoretical problems. Here is what they look like in practice:
-
-A weekly analytics report workflow stops sending emails. Nobody notices for three weeks because the failure is silent. Investigation reveals that an upstream API changed its response format six weeks ago, the script started failing on week two, and the three weeks of missing reports cannot be reconstructed because there was no state tracking.
-
-A customer onboarding automation sends duplicate welcome emails to 200 customers because a retry loop did not check whether the first attempt had already succeeded. There is no idempotency key because nobody thought to add one.
-
-An LLM-powered data enrichment job runs for four hours before timing out, having processed 60% of the records. Re-running it processes everything again. There is no checkpoint system because checkpointing was going to be added "later."
-
-A junior developer updates the prompt in a data classification agent without realising it affects a downstream reporting workflow that had been calibrated around the old output format. The reports are wrong for a quarter before anyone notices.
-
-These failures share a common thread: **they are not failures of the individual tools or models. They are failures of architecture.** The components work. The system does not, because there was no system — only components.
-
----
-
-## What a solution looks like
+Read this page to decide whether your automation has reached the limits of its current approach. If a workflow has silent failures, needs state to resume, calls LLMs inside a long-running script, or needs changes that are hard to review, the problems above apply to you.
 
 A robust agentic automation system needs to provide:
 
@@ -90,3 +95,13 @@ A robust agentic automation system needs to provide:
 - **Cost-efficient infrastructure** that does not charge for idle agents between runs
 
 The rest of this guide describes exactly that system.
+
+## Related
+
+<DocCardList
+  items={[
+    {type: 'link', href: '/docs/agentic-automation/the-framework/', label: '💡 The Framework', description: 'The architecture that addresses these problems.'},
+    {type: 'link', href: '/docs/agentic-automation/designing-agents/', label: '💡 Designing Agents', description: 'How to draw agent boundaries.'},
+    {type: 'link', href: '/docs/agentic-automation/deployment/', label: '🛠️ Deploy a new agent', description: 'Deploy an agent from git to a running capsule.'},
+  ]}
+/>
