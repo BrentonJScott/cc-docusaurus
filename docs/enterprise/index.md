@@ -1,7 +1,12 @@
 ---
+doc_type: explanation
 slug: "/enterprise"
 description: "Deploy Code Capsules on your own cloud infrastructure with enterprise clusters for AWS, Azure, GCP, and VMware."
 title: "Enterprise PaaS on Your Own Cloud"
+relates_to:
+  - repo: TODO
+    paths:
+      - TODO
 sidebar_label: "Enterprise"
 doc_version: drift
 ---
