@@ -1,54 +1,45 @@
 ---
 slug: "/products/backend-capsule/add-procfile"
-title: "Add a `Procfile` to a backend Capsule"
-description: "How to add a `Procfile` to a Backend Capsule on Code Capsules to define which processes run and how they start. Optional, but useful for custom commands."
-doc_type: how-to
-relates_to: [] # Procfile is not in codecaps-site. Start-command handling is platform-side.
+title: "Add a Procfile to a Backend Capsule"
+description: "How to add a Procfile to a Backend Capsule on Code Capsules to define which processes run and how they start. Optional, but useful for custom commands."
 ---
 
-import DocCardList from '@theme/DocCardList';
+# Add a Procfile to a Backend Application
 
-# Add a `Procfile` to a backend Capsule
+A Procfile tells the Backend Capsule which processes to run and how to start them. While Procfiles aren't required on Code Capsules, you can provide one to define custom startup behavior for your application.
 
-Add a `Procfile` to a Backend Capsule on Code Capsules to define which processes run and how they start. Optional, but useful for custom commands.
+Instead of using a Procfile, you can specify build and run commands directly in the Code Capsules UI. For example, the screenshot below shows how to enter a run command for a Node.js application.
 
-## Prerequisites
+![Run command for Node application](/gitbook-assets/products/run-command.png)
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/docs/products/backend-capsule/deploy/', label: '🛠️ A deployed backend app', description: 'Deploy your application as a Backend Capsule first.'},
-  ]}
-/>
+## Procfile Naming and Location
 
-## Steps
+A Procfile is a plain text file. It must be named exactly `Procfile`, with no extensions (like `.txt` or `.py`) and with an uppercase **P**. The name is case-sensitive, so `procfile` will not work.
 
-1. **Name the file `Procfile`**
+The Procfile must be placed in the root directory of your project. It won't work in any other location.
 
-   Create a plain text file named exactly `Procfile`, with an uppercase **P** and no extension, such as `.txt` or `.py`. The name is case-sensitive, so `procfile` won't work.
+## Procfile Processes
 
-2. **Add a line for each process**
+The Procfile defines the processes that a Backend Capsule must run before deploying a backend application. Common process types include `web`, `worker`, and `clock`.
 
-   Use the format `<process type>: <command>`. Common process types include `web`, `worker`, and `clock`. Use the command to set the port the process runs on and any other process options.
+Each process type must be paired with the command that should be used to run it. You can use the command to specify the port the process must run on and other process-specific options.
 
-   For a Flask application, add this line:
+## Procfile Format
 
-   ```
-   web: python3 -m flask run --host=0.0.0.0 --port=$PORT
-   ```
+The Procfile uses a key-value format, with each line defining a process type and its corresponding command, as shown below:
 
-3. **Place the `Procfile` in the root directory**
+```
+<process type>: <command>
+```
 
-   Put the `Procfile` in the root directory of your project. It won't work in any other location.
+## Example Procfile for Flask
 
-4. **Commit and deploy the change**
+Code Capsules only requires a Procfile for Python applications. Here is an example of how a Procfile for a Flask application might look:
 
-   Commit the `Procfile` to your repository and deploy the capsule. The Backend Capsule runs the processes you defined in the `Procfile`.
+```
+web: python3 -m flask run --host=0.0.0.0 --port=$PORT
+```
 
-## Troubleshooting
+## Procfiles for Other Languages
 
-<details>
-<summary>The custom startup command doesn't run</summary>
-
-The file isn't named exactly `Procfile` or isn't in the root directory of your project. Rename the file to `Procfile` with an uppercase **P**, and move it to the root directory.
-
-</details>
+Express and Java applications don't need a Procfile to be deployed. The Backend Capsule automatically detects the application type and runs the appropriate processes.

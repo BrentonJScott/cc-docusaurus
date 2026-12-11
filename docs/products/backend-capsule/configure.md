@@ -1,94 +1,99 @@
 ---
 slug: "/products/backend-capsule/configure"
 description: "Configure a Backend Capsule in the Config tab."
-title: "How to configure a backend application"
+title: "How to Configure a Backend Application"
 sidebar_label: "Configure"
-doc_type: how-to
-relates_to:
-  - repo: BrentonJScott/codecaps-site
-    paths:
-      - src/app/features-legacy/dashboard/capsules/components/capsule-config/**
-      - src/app/shared/legacy-components/environment-variables/**
-      - src/app/features-legacy/dashboard/capsules/components/capsule-binds/**
 ---
 
-import DocCardList from '@theme/DocCardList';
-
-# How to configure a backend application
+# Configure Your Backend Application
 
 Configure a Backend Capsule in the **Config** tab.
 
-## Prerequisites
+![Configure Backend Capsule](/gitbook-assets/products/backend-capsule/config/backend-config.png)
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/docs/products/backend-capsule/deploy/', label: '🛠️ A deployed backend app', description: 'Deploy your application as a Backend Capsule first.'},
-  ]}
-/>
+## Set Capsule Parameters
 
-## Steps
+The **Capsule Parameters** section is split into **Build** and **Runtime**, each with its own **Edit** link:
 
-1. **Select Edit next to Build**
+| Section     | Settings                         | When you save                                  |
+| ----------- | -------------------------------- | ---------------------------------------------- |
+| **Build**   | Project Path, Run Command        | Rebuilds and deploys the capsule               |
+| **Runtime** | Network Port, Health Check       | Redeploys the capsule, without a new build     |
 
-   In the **Capsule Parameters** section, select **Edit** next to **Build**.
+To change a setting:
 
-2. **Set the build command**
+1. Click **Edit** next to **Build** or **Runtime**.
+2. Update the settings.
+3. Click **Save**, then confirm.
 
-   Set **Project Path**, which defaults to `/`, or set **Run Command**. Leave **Run Command** empty to use the default command for the Capsule type, or enter a custom command, such as `npm start` for Node.js.
+You can edit one section at a time.
 
-3. **Save the build settings**
+### Build settings
 
-   Select **Save**, then confirm. Saving rebuilds your code and deploys the result, which can take a few minutes.
+:::warning[Changing build settings starts a new build]
 
-4. **Select Edit next to Runtime**
+When you save a change in **Build**, Code Capsules rebuilds your code with the new settings and deploys the result. A build can take a few minutes.
 
-   Select **Edit** next to **Runtime**.
+:::
 
-5. **Set the network port**
+#### Project Path
 
-   Set **Network Port**, which defaults to `3000`. Your app must listen on this port.
+The **Project Path** specifies the path to your code. The default is `/`, which works for most projects.
 
-6. **Choose a health check type**
+#### Run Command
 
-   To set a health check, choose **Automatic** or **Manual** for **Health Check**. With **Manual**, also set **Timeout (seconds)** and **Time to First Check (seconds)**.
+Use the **Run Command** field to specify how to start your app. Leave this field empty to use the default command for the Capsule type, or enter a custom command:
 
-7. **Enter the health check endpoint**
+- Python: `python app.py`
+- Node.js: `npm start`
+- Ruby: `ruby app.rb`
 
-   Enter the **Endpoint** your app responds to, such as `/health`.
+### Runtime settings
 
-8. **Save the runtime settings**
+:::warning[Changing runtime settings redeploys the capsule]
 
-   Select **Save**, then confirm. Saving redeploys the capsule without starting a new build.
+When you save a change in **Runtime**, Code Capsules redeploys the capsule with the new settings, replacing its running replicas. It does not start a new build.
 
-9. **Select Key/Val Editor or Text Editor**
+:::
 
-   In the top-right corner of the table, select **Key/Val Editor** or **Text Editor**.
+#### Network Port
 
-10. **Enter the variable name and value**
+The **Network Port** is the port your app runs on. Your app must be configured to listen on this port. The default is `3000`.
 
-    Enter the variable's **Name** and **Value**.
+#### Health Check
 
-11. **Save the variable**
+A health check tells Code Capsules when your app is ready for traffic, and restarts replicas that stop responding. To set one:
 
-    Select **Save**.
+1. In the **Capsule Parameters** section, click **Edit** next to **Runtime**.
+2. Set **Health Check** to **Automatic** or **Manual**.
+3. Enter the **Endpoint** your app responds to, for example `/health`. With **Manual**, also set **Timeout (seconds)** and **Time to First Check (seconds)**.
+4. Click **Save**, then confirm.
 
-12. **View current values**
+See [Health checks](/platform/capsules/health-checks/) for each setting, how failing replicas are handled, and how to write a good endpoint.
 
-    To view current values, select **show** in the top-right corner of the table.
+## Set Environment Variables
 
-13. **Connect a Database Capsule**
+Each Backend Capsule is automatically assigned an `APP_URL` environment variable that stores its public URL.
 
-    In the **Data capsules** section, select **View** next to the Database Capsule. Select **+** next to the `Connection string` variable to create a `DATABASE_URL` environment variable in your Backend Capsule.
+To view environment variable values, click **show** in the top-right corner of the table.
 
-14. **Connect a Persistent Storage Capsule**
+To add or edit custom variables:
 
-    Select **Bind** next to the **Persistent Storage Capsule**. Code Capsules creates a `PERSISTENT_STORAGE_DIR` environment variable that tells your Backend Capsule where to access the Persistent Storage Capsule.
+1. Click **Key/Val Editor** or **Text Editor** in the top-right corner.
+2. Enter or update the variable’s **Name** and **Value**.
+3. Click **Save** to apply your changes.
 
-## Troubleshooting
+## Connect Data Capsules
 
-<details>
-<summary>The app doesn't respond after a deploy</summary>
+### Connect a Database Capsule
 
-The app isn't listening on the **Network Port** set in the **Runtime** settings. Configure your app to listen on that port, which defaults to `3000`.
+In the **Data capsules** section, click the **View** button next to a Database Capsule to see its connection details.
 
-</details>
+Click **+** next to the `Connection string` variable to create a `DATABASE_URL` environment variable in your Backend Capsule. Your application will use this variable to connect to and use the services provided by the Database Capsule.
+
+### Connect a Persistent Storage Capsule
+
+Click **Bind** next to the **Persistent Storage Capsule** to attach it to your Backend Capsule. 
+
+During the bind process, Code Capsules creates a `PERSISTENT_STORAGE_DIR` environment variable that tells your Backend Capsule where to access the Persistent Storage Capsule.
+

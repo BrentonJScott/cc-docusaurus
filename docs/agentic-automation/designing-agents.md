@@ -4,25 +4,19 @@ description: >-
   How to design agents that do one thing well — choosing the right model for
   each task, defining clean boundaries, and applying microservice principles to
   AI automation.
-title: "Design agents that actually work"
+title: "How to Design AI Agents for Business Automation"
 sidebar_label: "Designing Agents"
-doc_type: explanation
-relates_to: [] # Design guidance. No code repo found in BrentonJScott/codecaps-site.
 ---
 
-import DocCardList from '@theme/DocCardList';
+# Design Agents That Actually Work
 
-# Design agents that actually work
+The most common mistake when building agentic automation systems is making agents too large. An agent that fetches data, cleans it, analyses it, formats it, and sends it is not an agent — it is a monolith with an AI API call in the middle. It has all the problems described in [The Problem](../the-problem) section, just with a more modern technology stack.
 
-How to design agents that do one thing well: choosing the right model for each task, defining clean boundaries, and applying microservice principles to AI automation.
+This page describes how to think about agent design: how to draw boundaries, how to choose models, and how to build agents that are genuinely reusable across workflows.
 
-## Overview
+---
 
-An agent should do exactly one thing. The most common mistake in agentic automation is making agents too large. An agent that fetches data, cleans it, analyses it, formats it, and sends it is a monolith with an AI API call in the middle. It has all the problems described in [The Problem](/docs/agentic-automation/the-problem/), with a more modern technology stack.
-
-## Why it matters
-
-### The single responsibility principle for agents
+## The single responsibility principle for agents
 
 Every agent should answer yes to the question: *does this agent do exactly one thing?*
 
@@ -38,13 +32,13 @@ Not "one category of things." One thing.
 - `seo-analyser` — takes raw GSC data and produces a structured SEO report using Claude
 - `slack-notifier` — posts a formatted message to a Slack channel
 
-The correctly scoped agents are not opinionated about what comes before or after them. The `gsc-fetcher` does not know that its output will be analysed. The `seo-analyser` does not know whether its input came from `gsc-fetcher` or from a CSV file. The `slack-notifier` does not know it is sending an SEO report, and sends whatever structured content it receives.
+Notice that the correctly scoped agents are not opinionated about what comes before or after them. The `gsc-fetcher` does not know that its output will be analysed. The `seo-analyser` does not know whether its input came from `gsc-fetcher` or from a CSV file. The `slack-notifier` does not know it is sending an SEO report — it sends whatever structured content it receives.
 
 This is what makes them reusable. The `slack-notifier` can be the last step of an SEO workflow, a revenue alert workflow, or a deployment notification workflow. It does not need to be rewritten for each one.
 
-## How it works
+---
 
-### Drawing the right boundaries
+## Drawing the right boundaries
 
 A useful heuristic for finding agent boundaries: **one agent per external system or per model call**.
 
@@ -62,7 +56,9 @@ Applying both heuristics to the SEO workflow:
 
 Three external interactions, three agents. The boundary lines draw themselves.
 
-### Choosing the right model for each task
+---
+
+## Choosing the right model for each task
 
 One of the structural advantages of the microservice agent pattern is that each agent can use the best model for its specific task. There is no reason to use the same model for every step.
 
@@ -87,13 +83,15 @@ A rough guide for the Code Capsules agent platform:
 
 The point is not to always use the cheapest model. It is to match the model to the task, and to make that decision per-agent rather than globally.
 
-### The language does not matter
+---
+
+## The language does not matter
 
 An agent is a process that receives a JSON payload, does work, and POSTs a JSON result. The language it is written in is an implementation detail.
 
 This is worth stating explicitly because one of the consequences of AI-assisted development is that your team may now have agents written in Python, TypeScript, Go, and Ruby — because different team members are comfortable with different languages, and AI made all of them productive enough to ship something.
 
-This is fine. The orchestrator does not care whether the agent is a Node.js Express server or a Flask app. It sends an HTTP request and receives an HTTP response. The `Procfile` and the environment variables are the only interface that matters.
+This is fine. The orchestrator does not care whether the agent is a Node.js Express server or a Flask app. It sends an HTTP request and receives an HTTP response. The Procfile and the environment variables are the only interface that matters.
 
 What this means in practice:
 
@@ -103,7 +101,9 @@ What this means in practice:
 
 The contract is the interface. The language is an internal detail of the implementation. As long as the agent speaks `AgentRunRequest` in and `AgentRunResult` out, it belongs in the system.
 
-### The agent contract as a design discipline
+---
+
+## The agent contract as a design discipline
 
 The fixed input/output contract (`AgentRunRequest` / `AgentRunResult`) is not just a technical requirement — it is a design discipline that forces clarity.
 
@@ -116,7 +116,9 @@ Before writing a single line of code for a new agent, you should be able to answ
 
 If you cannot answer all four questions clearly, the agent is not well-designed yet. The contract forces you to think about the agent as a component in a system, not just as a script that solves an immediate problem.
 
-### Keeping agents thin
+---
+
+## Keeping agents thin
 
 A well-designed agent has very little code that is specific to *being an agent*. Most of the code should be business logic — the actual work the agent does.
 
@@ -131,7 +133,9 @@ When adding a new agent, the process is:
 
 The scaffolding should never need to change. If you find yourself modifying the base server or queue code for a specific agent, that is a signal that something belongs in the orchestrator or in a shared library — not in the agent itself.
 
-### An example: designing the SEO audit agent system
+---
+
+## An example: designing the SEO audit agent system
 
 To make this concrete, here is the full design process for the SEO audit agent system, showing how the principles above translate into specific decisions.
 
@@ -162,17 +166,3 @@ Three agents: `gsc-fetcher`, `seo-analyser`, `slack-notifier`
 - `slack-notifier`: no LLM, format the report and call the Slack API
 
 **Result:** three focused agents, each replaceable independently, each testable in isolation, total scaffolding shared across all three.
-
-## When to use it
-
-Apply these principles whenever you add an agent to a workflow. Split an agent when it touches a second external system or makes a second kind of model call. Choose a smaller model when the task is extraction, classification, or routing. Keep the agent thin, and keep its contract written down before you write the code. For the architecture these agents plug into, see [The Framework](/docs/agentic-automation/the-framework/).
-
-## Related
-
-<DocCardList
-  items={[
-    {type: 'link', href: '/docs/agentic-automation/the-framework/', label: '💡 The Framework', description: 'The orchestrator that runs these agents.'},
-    {type: 'link', href: '/docs/agentic-automation/the-problem/', label: '💡 The Problem', description: 'Why large agents and scripts fail.'},
-    {type: 'link', href: '/docs/agentic-automation/deployment/', label: '🛠️ Deploy a new agent', description: 'Deploy an agent from git to a running capsule.'},
-  ]}
-/>

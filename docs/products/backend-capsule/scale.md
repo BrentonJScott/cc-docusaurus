@@ -1,53 +1,20 @@
 ---
 slug: "/products/backend-capsule/scale"
 description: "Scale your Backend Capsule on Code Capsules by allocating more CPU and memory as your app traffic grows."
-title: "How to scale a backend application"
+title: "How to Scale a Backend Application"
 sidebar_label: "Scale"
-doc_type: how-to
-relates_to:
-  - repo: BrentonJScott/codecaps-site
-    paths:
-      - src/app/features-legacy/dashboard/capsules/components/capsule-scale/**
-      - src/app/shared/legacy-components/capsule-plan/standard-capsule-plan/**
 ---
 
-import DocCardList from '@theme/DocCardList';
+# Scale Your Backend Application Without Downtime
 
-# How to scale a backend application
+You can allocate more resources to a Capsule as your application's traffic and computational needs change.
 
-Scale your Backend Capsule on Code Capsules by allocating more CPU and memory as your app traffic grows.
+View the scaling options available for your Capsule in the **Scale** tab of the Capsule dashboard. To adjust the allocated resources, click **Edit** in the **Capsule Capacity** section.
 
-## Prerequisites
+![Scale a Capsule](/gitbook-assets/products/backend-capsule/scale/backend-scale-edit.png)
 
-<DocCardList
-  items={[
-    {type: 'link', href: '/docs/products/backend-capsule/deploy/', label: '🛠️ A deployed backend app', description: 'Deploy your application as a Backend Capsule first.'},
-  ]}
-/>
+Select a plan, or choose **Custom** to adjust resources to your requirements, then click **Save**.
 
-## Steps
+Saving redeploys the capsule with the new resources. It does not start a new build.
 
-1. **Open the Scale tab**
-
-   On the Capsule dashboard, open the **Scale** tab to view the scaling options for your Capsule.
-
-2. **Edit the Capsule Capacity**
-
-   In the **Capsule Capacity** section, select **Edit**.
-
-3. **Choose a plan or custom resources**
-
-   Select a plan, or select **Custom** to adjust the resources to your requirements.
-
-4. **Save the changes**
-
-   Select **Save**. Saving redeploys the capsule with the new resources. It doesn't start a new build.
-
-## Troubleshooting
-
-<details>
-<summary>I can't find the Capsule Capacity section</summary>
-
-The **Capsule Capacity** section is on the **Scale** tab of the Capsule dashboard. Open that tab, then select **Edit** in the **Capsule Capacity** section.
-
-</details>
+![Configure Capsule Capacity](/gitbook-assets/products/backend-capsule/scale/backend-scale-custom.png)

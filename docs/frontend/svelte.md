@@ -1,17 +1,15 @@
 ---
 slug: "/frontend/svelte"
 description: "Deploy a Svelte application to Code Capsules from a GitHub repo. Host your frontend in production with automatic deploys on every push, step by step."
-title: "Host Your Svelte Application in Minutes"
+title: "How to Host a Svelte Application"
 sidebar_label: "Svelte"
-doc_type: how-to
-relates_to: [] # Platform UI steps only. The example app is in the codecapsules-io demo-svelte repo.
 ---
 
 # Host Your Svelte Application in Minutes
 
 Deploy a Svelte application and learn how to host frontend code on Code Capsules.
 
-## Prerequisites
+## Setup
 
 Code Capsules connects to GitHub repositories to deploy applications. To follow this guide, you'll need a [Code Capsules](https://www.codecapsules.io/) account and a [GitHub](https://github.com/) account.
 
@@ -19,7 +17,7 @@ To demonstrate how to deploy a Svelte application with Code Capsules, we've prov
 
 Sign in to GitHub, and fork the example application by clicking **Fork** at the top-right of your screen and selecting your GitHub account as the destination.
 
-### Create a Space
+## Create an Account with Code Capsules
 
 Log in to your Code Capsules account and navigate to the **Spaces** tab. Once there, click the yellow `+` icon on the bottom left of the screen to add a new Space.
 
@@ -27,13 +25,16 @@ Follow the prompts, choosing your region and giving your Space a name, then clic
 
 ![Create a Space](/gitbook-assets/get-started/space-name-1.png)
 
+
 1. Choose a Team — you can use a default **personal** Team if you're the only person working on this project, or a named Team if you're collaborating with others
 2. This should remind you of the project, for example, **customer-api** or **notetaking-app**
 3. Choose a country close to where most of your users will be
 
-A [Capsule](/docs/platform/capsules/what-is-a-capsule/) provides the server for hosting an application on Code Capsules.
+## Create the Capsule
 
-## Steps
+A [Capsule](/platform/capsules/what-is-a-capsule/) provides the server for hosting an application on Code Capsules.
+
+To create a new Capsule for your Space, follow the instructions below:
 
 1. Choose **Frontend Capsule**, your Team, and Space.
 2. Choose your payment plan.
@@ -53,4 +54,4 @@ Once the build is complete, a URL link will appear in the URL section in the **D
 
 ![Deployed App](/gitbook-assets/get-started/svelte-app.png)
 
-If you’d like to deploy another application in a different language or framework, take a look at our other [deployment guides](/docs/frontend/).
+If you’d like to deploy another application in a different language or framework, take a look at our other [deployment guides](/frontend/).
