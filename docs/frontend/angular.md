@@ -1,75 +1,41 @@
 ---
 slug: "/frontend/angular"
+doc_type: how-to
 description: >-
   Deploy an Angular application on Code Capsules with auto-deployments from a
   specified branch on your GitHub repository.
 title: "How to Host an Angular Application"
 sidebar_label: "Angular"
+relates_to:
+  - repo: codecapsules-io/demo-angular
+    paths:
+      - angular.json
+      - package.json
+      - src/**
 ---
 
-# Host Your Angular Application in Minutes
+# How to Host an Angular Application
 
-Deploy an Angular application and learn how to host frontend code on Code Capsules. At the end of the guide, you would have deployed the application in the screenshot below and can adapt it to meet your unique needs.
+Deploy an Angular application and learn how to host frontend code on Code Capsules. At the end of the guide, you will have deployed the application and can adapt it to meet your unique needs.
 
-![Deployed App](/gitbook-assets/get-started/cc-angular-app.png)
+## Prerequisites
 
-## Setup
+- A [Code Capsules](https://www.codecapsules.io/) account and a [GitHub](https://github.com/) account.
+- The example application forked to your GitHub account. Sign in to GitHub, open the [demo-angular repository](https://github.com/codecapsules-io/demo-angular), and click **Fork** at the top-right of your screen. Select your GitHub account as the destination.
 
-Code Capsules connects to GitHub repositories to deploy applications. To follow this guide, you’ll need a [Code Capsules](https://www.codecapsules.io/) account and a [GitHub](https://github.com/) account.
+## Steps
 
-To demonstrate how to deploy an Angular application with Code Capsules, we’ve provided an example application, which you can find on the [Code Capsules GitHub repository](https://github.com/codecapsules-io/demo-angular).
+1. Go to the [Code Capsules](https://www.codecapsules.io/) site and click **Sign Up** in the top-right corner of the screen. Enter your details to create an account, or log in to an existing one.
+2. On your first login, click **Go To Personal Team** on the welcome page. If you are signing in again, click the **Spaces** tab instead. Code Capsules gives every account a Personal Team by default. A Team is an environment for managing your Spaces and Capsules. To learn more about Teams, Spaces, and Capsules, see [our explanation](/platform/platform/).
+3. Navigate to the **Spaces** tab and click the yellow `+` icon at the bottom left of the screen to add a new Space.
+4. Choose a Team. Use the default personal Team if you are the only person working on this project, or a named Team if you are collaborating with others. Choose your region, and give the Space a name that reminds you of the project, for example **customer-api** or **notetaking-app**. Choose a country close to where most of your users will be. Then click **Create Space**.
+5. Navigate to the Space you created and click the yellow `+` icon at the bottom left of the screen. A [Capsule](/platform/capsules/what-is-a-capsule/) provides the server for hosting an application on Code Capsules. Choose **Frontend Capsule**, your Team, and your Space. Then choose your payment plan.
+6. Click the GitHub button and give Code Capsules access to the repository you forked. Choose the forked GitHub repository, then press **Next**.
+7. Type `npm run build` in **Build Command** and `dist/ng4-complete-guide` in **Build Output Directory**. Click **Create Capsule**. Code Capsules builds your application automatically.
+8. To follow the build, click **View Build Progress** next to the **Building Capsule** message. Once your application is live, select the **Deploy** tab and click the **View build log** link in the **Builds** section.
+9. When the build is complete, click the **URL** link in the **Details** tab. Your deployed Angular application opens in the browser.
 
-Sign in to GitHub, and fork the example application by clicking **Fork** at the top-right of your screen and selecting your GitHub account as the destination.
+## Related
 
-## Create an Account with Code Capsules
-
-If you don’t already have an account, navigate to the [Code Capsules](https://www.codecapsules.io/) site and click the **Sign Up** button in the top right corner of the screen. Enter your details to create an account, or log in to an existing one.
-
-If you’ve just signed up for an account, you’ll be directed to a welcome page on your first login. Click on the **Go To Personal Team** button.
-
-Alternatively, if you’re signing in again, click on the **Spaces** tab.
-
-Code Capsules gives every account a Personal Team by default. A Team is an environment for you to manage your Spaces and Capsules. For a better understanding of Teams, Spaces, and Capsules, take a look at [our explanation](/platform/platform/).
-
-## Create a Space for Your App
-
-Log in to your Code Capsules account and navigate to the **Spaces** tab. Once there, click the yellow `+` icon on the bottom left of the screen to add a new Space.
-
-Follow the prompts, choosing your region and giving your Space a name, then click **Create Space**.
-
-![Create a New Space](/gitbook-assets/get-started/space-name-1.png)
-
-
-1. Choose a Team — you can use a default “personal” Team if you’re the only person working on this project, or a named Team if you’re collaborating with others
-2. This should remind you of the project, for example, “customer-api” or “notetaking-app”
-3. Choose a country close to where most of your users will be
-
-## Create the Capsule
-
-A [Capsule](/platform/capsules/what-is-a-capsule/) provides the server for hosting an application on Code Capsules.
-
-Navigate to the Space containing your recently created Data Capsule and click the yellow `+` icon on the bottom left of the screen. Follow the instructions below to create a Frontend Capsule:
-
-1. Choose **Frontend Capsule**, your Team, and Space.
-2. Choose your payment plan.
-3. Click the GitHub button and give access to the repository you forked at the start of the tutorial.
-4. Choose the GitHub repository you forked.
-5. Press **Next**.
-6. Type `npm run build` in **Build Command** and `dist/ng4-complete-guide` in **Build Output Directory**.
-7. Click **Create Capsule**.
-
-Code Capsules will automatically build your application when you’ve finished creating the Capsule. While the build is in progress, you can view the log by clicking **View Build Progress** next to the **Building Capsule** message.
-
-Once your application is live, you can view the build log by selecting the **Deploy** tab and clicking the **View build log** link in the **Builds** section.
-
-![Build Logs](/gitbook-assets/get-started/angular-build-logs.png)
-
-Once the build is complete, click the **URL** link in the **Details** tab, and you should see your deployed application.
-
-![Deployed App](/gitbook-assets/get-started/cc-angular-app.png)
-
-If you’d like to deploy another application in a different language or framework, take a look at our other [deployment guides](/frontend/).
-
-:::tip[Video Guides]
-If you prefer watching videos to reading text, check out our [Video Guides](/tutorials/video-guides/).
-:::
+- [Other frontend deployment guides](/frontend/)
+- [Video Guides](/tutorials/video-guides/), if you prefer watching videos to reading text
